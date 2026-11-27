@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0B4F3B">
+<title>안심 파일럿: 검진 결과 정리와 영문 노트</title>
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="app.css">
+</head>
+<body class="member">
+<header><img src="logo.svg" alt="ansim.ai" class="logo"><span>파일럿</span></header>
+<main>
+  <section id="s-load"><p class="mut">불러오고 있어요...</p></section>
+
+  <section id="s-bad" class="hidden">
+    <h1 id="bad-title">링크를 열 수 없어요</h1>
+    <p id="bad-msg">링크가 만료되었거나 잘못되었어요.</p>
+    <button class="btn" id="bad-retry">다시 해 보기</button>
+    <button class="btn sec" id="bad-link">휴대폰 번호로 새 링크 받기</button>
+  </section>
+
+  <section id="s-intro" class="hidden">
+    <p class="kicker" id="i-center">검진센터 안내문의 QR로 여셨어요</p>
+    <h1>검진 결과를 미국 주치의가 읽을 수 있게 영어로 정리해 드려요</h1>
+    <p class="lead">결과지를 올리시면 한국어로 정리한 요약과, 미국 주치의께 보여 드릴 영문 노트를 드려요.</p>
+    <ol class="steps">
+      <li><b>지금, 등록</b><span>이름, 휴대폰 번호, 동의만 받아요. 1분이면 돼요.</span></li>
+      <li><b>결과가 나오면 결과지 올리기</b><span>사진이나 PDF로 올리시면 돼요. 그날 문자로 알려 드려요.</span></li>
+      <li><b>정리와 영문 노트 받기</b><span>담당자가 원본과 한 줄씩 대조한 뒤 보내 드려요. 보통 영업일 2일 걸려요.</span></li>
+    </ol>
+    <div class="note-box">
+      <p>검진센터의 서비스가 아니라 하버드 학생 팀이 운영하는 <b>무료 파일럿</b>이에요. 검진센터는 이 안내만 드리고, 결과를 저희에게 보내지 않아요.</p>
+      <p>결과지를 옮기고 정리할 뿐, 의료 진단이나 상담이 아니에요.</p>
+    </div>
+    <button class="btn" id="i-go">등록하고 알림 받기</button>
+    <button class="btn sec" id="i-now">결과지가 벌써 있어요</button>
+    <p class="center"><button class="link" id="i-lost">이미 등록했는데 링크를 잃어버렸어요</button></p>
+  </section>
+
+  <section id="s-consent" class="hidden">
+    <h1 id="c-head">결과가 나오면 알려 드릴게요</h1>
+    <div id="c-who" class="card hidden">
+      <div class="field"><label for="c-name">이름</label><input id="c-name" autocomplete="name" maxlength="60" placeholder="홍길동"></div>
+      <div class="field"><label for="c-name-en">영문 이름 (선택)</label><input id="c-name-en" autocomplete="off" autocapitalize="characters" maxlength="60" placeholder="SOONJA KIM"><p class="mut hint">미국 병원에 등록된 이름 그대로 적어 주시면 영문 노트에 함께 적어요.</p></div>
+      <div class="field"><label for="c-phone">휴대폰 번호</label><input id="c-phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" placeholder="617-555-0101 또는 010-1234-5678"><p class="mut hint">미국 번호와 한국 번호 모두 돼요. 안내 문자와 영문 노트의 이름 칸에만 써요.</p></div>
+    </div>
+    <div id="c-when" class="card hidden">
+      <p class="q">결과는 언제쯤 받으실 것 같아요?</p>
+      <div class="chips" id="c-due">
+        <button type="button" data-d="7">1주 뒤</button><button type="button" data-d="14">2주 뒤</button><button type="button" data-d="21">3주 뒤</button><button type="button" data-d="pick">날짜 고르기</button><button type="button" data-d="unk">잘 모르겠어요</button>
+      </div>
+      <input type="date" id="c-date" class="hidden" aria-label="결과를 받으실 날짜">
+      <p class="mut hint" id="c-due-msg">그날 아침 결과지 올리기 링크를 문자로 보내 드려요.</p>
+    </div>
+    <h2 id="c-title" class="sub"></h2>
+    <p id="c-intro" class="mut"></p>
+    <label class="ck card all"><input type="checkbox" id="c-all"><span><b>모두 동의</b><br><span class="mut">선택 항목까지 모두 동의해요</span></span></label>
+    <div id="c-items"></div>
+    <p id="c-withdraw" class="mut"></p>
+    <p id="c-err" class="err hidden" role="alert"></p>
+    <button class="btn" id="c-go" disabled>동의하고 알림 받기</button>
+  </section>
+
+  <section id="s-done" class="hidden">
+    <h1>등록됐어요</h1>
+    <div class="card ok">
+      <p id="d-when"><b>결과가 나오면 문자로 알려 드릴게요.</b></p>
+      <p class="mut">이 휴대폰으로는 같은 화면에 다시 들어오실 수 있어요. 문자로 받으신 링크도 30일 동안 쓸 수 있어요.</p>
+    </div>
+    <button class="btn" id="d-now">결과지가 나왔어요, 지금 올리기</button>
+    <p class="mut">다른 휴대폰이나 다른 브라우저에서는 문자로 받으신 링크를 눌러 들어오세요.</p>
+    <p class="center"><button class="link x-new hidden">가족 등 다른 분 등록하기</button></p>
+  </section>
+
+  <section id="s-profile" class="hidden">
+    <h1>본인 결과지인지 확인할게요</h1>
+    <p class="mut">결과지에 적힌 출생 연도와 성별이 같은지 담당자가 확인해요. 가족 결과지가 섞이지 않게 하려는 거예요.</p>
+    <div class="card">
+      <div class="field"><label for="p-by">출생 연도</label><input id="p-by" inputmode="numeric" maxlength="4" placeholder="예: 1965"></div>
+      <div class="field"><label>성별</label><div class="seg" id="p-sex"><button type="button" data-v="F">여성</button><button type="button" data-v="M">남성</button></div></div>
+    </div>
+    <p id="p-err" class="err hidden" role="alert"></p>
+    <button class="btn" id="p-go">다음</button>
+  </section>
+
+  <section id="s-upload" class="hidden">
+    <h1>검진 결과지를 올려 주세요</h1>
+    <ul class="tips">
+      <li>종이 결과지는 한 장씩, 밝은 곳에서 평평하게 놓고 찍어 주세요</li>
+      <li>결과지의 <b>모든 장</b>을 올려 주세요. 앞 장의 안내문은 빼셔도 돼요</li>
+      <li>검진센터 홈페이지나 앱에서 받은 PDF도 괜찮아요</li>
+    </ul>
+    <div class="card">
+      <input type="file" id="f-cam" accept="image/*" capture="environment" class="hidden">
+      <input type="file" id="f-pick" accept="image/*,application/pdf" multiple class="hidden">
+      <button class="btn" id="u-cam">사진 찍기</button>
+      <button class="btn sec" id="u-pick">사진이나 PDF 고르기</button>
+      <div class="thumbs" id="u-thumbs"></div>
+      <p class="mut" id="u-count"></p>
+    </div>
+    <div id="u-prog" class="hidden"><p id="u-step" class="mut"></p><div class="bar"><i id="u-bar"></i></div></div>
+    <div id="u-fail" class="card warn hidden" role="alert">
+      <p id="u-err"></p>
+      <button class="btn sec" id="u-retry">다시 해 보기</button>
+      <button class="btn sec" id="u-help">안심팀에 맡기기</button>
+      <p class="mut">맡기시면 담당자가 영업일 하루 안에 문자나 전화로 연락드려요.</p>
+    </div>
+    <button class="btn o" id="u-go" disabled>올리기</button>
+    <button class="btn sec small hidden" id="u-clear">다시 고르기</button>
+    <button class="btn sec hidden" id="u-back">돌아가기</button>
+  </section>
+
+  <section id="s-helped" class="hidden">
+    <h1>안심팀에 맡겼어요</h1>
+    <p>담당자가 영업일 하루 안에 등록하신 번호로 연락드려요. 결과지 사진을 문자로 받아 대신 올려 드릴 수도 있어요.</p>
+    <button class="btn sec" id="h-back">처음 화면으로</button>
+  </section>
+
+  <section id="s-status" class="hidden">
+    <div id="st-survey"></div>
+    <div id="st-list"></div>
+    <button class="btn sec" id="st-more">결과지 더 올리기</button>
+    <p class="center"><button class="link x-new hidden">가족 등 다른 분 등록하기</button></p>
+  </section>
+
+  <section id="s-survey" class="hidden">
+    <h1>노트는 도움이 됐나요?</h1>
+    <p class="mut">1분이면 돼요. 파일럿을 더 낫게 만드는 데 써요. 이름 없이 숫자로만 모아요.</p>
+    <div class="card" id="sv-q"></div>
+    <p id="sv-err" class="err hidden" role="alert"></p>
+    <button class="btn" id="sv-go">보내기</button>
+    <button class="btn sec" id="sv-later">나중에 할게요</button>
+  </section>
+
+  <section id="s-link" class="hidden">
+    <h1>새 링크 받기</h1>
+    <p class="mut">등록하실 때 넣은 휴대폰 번호를 입력해 주세요. 등록된 번호라면 문자로 새 링크를 보내 드려요.</p>
+    <div class="card"><div class="field"><label for="l-phone">휴대폰 번호</label><input id="l-phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" placeholder="617-555-0101 또는 010-1234-5678"></div></div>
+    <p id="l-msg" class="hidden" role="status"></p>
+    <button class="btn" id="l-go">링크 보내 주세요</button>
+    <button class="btn sec" id="l-back">돌아가기</button>
+  </section>
+</main>
+
+<div id="note-ov" class="overlay hidden" role="dialog" aria-modal="true" aria-label="영문 노트">
+  <div class="ov-bar">
+    <button class="btn small" id="nv-print">인쇄하거나 PDF로 저장</button>
+    <button class="btn sec small" id="nv-share">보내기</button>
+    <button class="btn sec small" id="nv-close">닫기</button>
+  </div>
+  <p id="nv-hint" class="ov-hint hidden">카카오톡 같은 앱 안에서는 인쇄가 안 될 수 있어요. 메뉴의 "다른 브라우저로 열기"를 눌러 Safari나 Chrome에서 열어 주세요.</p>
+  <iframe id="nv-frame" title="영문 노트" sandbox="allow-same-origin allow-popups allow-popups-to-escape-sandbox"></iframe>
+</div>
+
+<footer id="foot">
+  <p>올리신 결과지는 암호화해 미국 서버에 보관하고, 담당자 두 명만 볼 수 있어요. 원본 사진과 PDF는 노트를 보내 드리고 30일 안에 지워요.</p>
+  <p><a href="/privacy/" target="_blank" rel="noopener">개인정보 처리방침</a><span id="f-contact"></span></p>
+  <p class="foot-act hidden" id="f-act"><button id="w-go">동의 철회하고 내 정보 지우기</button><button id="w-forget">이 휴대폰에서 링크 지우기</button></p>
+</footer>
+<script src="reader_core.js"></script>
+<script src="upload.js"></script>
+</body>
+</html>

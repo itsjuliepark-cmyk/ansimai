@@ -1,0 +1,25 @@
+# /etc/caddy/Caddyfile: HTTPS in front of the pilot server. Caddy gets and renews the certificate on its own once the
+# domain's DNS A record points at this machine. setup.sh fills in the domain.
+{DOMAIN} {
+	encode gzip
+	request_body {
+		max_size 8MB
+	}
+	reverse_proxy 127.0.0.1:8780
+	header -Server
+	log {
+		output file /var/log/caddy/access.log {
+			roll_size 20MiB
+			roll_keep 5
+		}
+		# no query strings or bodies are logged; member links keep their token in the fragment, which never reaches a server
+		format filter {
+			wrap json
+			fields {
+				request>headers>Authorization delete
+				request>headers>X-Ansim-Token delete
+				request>headers>Cookie delete
+			}
+		}
+	}
+}

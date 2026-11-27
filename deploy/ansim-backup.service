@@ -1,0 +1,14 @@
+# /etc/systemd/system/ansim-backup.service: a consistent copy of the database and the encrypted page files.
+# Fields and files stay encrypted; the keys are not in the backup. Keeps the last 7 copies, so an erased record
+# leaves the last backup within 7 days (the privacy page says so).
+[Unit]
+Description=Ansim pilot backup
+
+[Service]
+Type=oneshot
+User=ansim
+Group=ansim
+WorkingDirectory=/opt/ansim
+EnvironmentFile=/etc/ansim/ansim.env
+ExecStart=/usr/bin/node server/main.js backup /var/backups/ansim
+ExecStartPost=/bin/sh -c 'ls -1dt /var/backups/ansim/ansim-* | tail -n +8 | xargs -r rm -rf'

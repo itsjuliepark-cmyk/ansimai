@@ -1,0 +1,19 @@
+# build output (regenerate with ./build.sh)
+index.html
+evals/page/
+
+# local
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+.env
+.env.*
+
+# never keep real member data in the repository (see the privacy principles in CLAUDE.md)
+data/real/
+.data/
+**/.data/
+**/*.phi.*
+**/real_reports/

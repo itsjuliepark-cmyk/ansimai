@@ -1,0 +1,40 @@
+member_id,hedis_measure,status,evidence
+H5521-0004417,COL-E,open,no colonoscopy/FIT in lookback
+H5521-0004417,BCS-E,closed,mammogram 2025-03-12
+EMP-88231-02,COL-E,open,no colonoscopy/FIT in lookback
+H5521-0019830,COL-E,closed,colonoscopy 2019-05-10
+H5521-0007731,COL-E,open,no colonoscopy/FIT in lookback
+H5521-0007731,BCS-E,open,no mammogram since 2024-10-01
+H5521-0011208,COL-E,open,no colonoscopy/FIT in lookback
+EMP-90377-01,COL-E,open,no colonoscopy/FIT in lookback
+H5521-0020114,COL-E,open,no colonoscopy/FIT in lookback
+H5521-0020114,BCS-E,open,no mammogram since 2024-10-01
+H5521-0013377,COL-E,open,no colonoscopy/FIT in lookback
+H5521-0013377,GSD,open,no 2026 HbA1c on file
+H5521-0016620,COL-E,open,no colonoscopy/FIT in lookback
+H5521-0016620,BCS-E,open,no mammogram since 2024-10-01
+H5521-0018042,COL-E,open,no colonoscopy/FIT in lookback
+H5521-0018042,BCS-E,open,no mammogram since 2024-10-01
+H5521-0021955,COL-E,open,no colonoscopy/FIT in lookback
+H5521-0009302,COL-E,open,no colonoscopy/FIT in lookback
+H5521-0009302,BCS-E,open,no mammogram since 2024-10-01
+H5521-0009302,GSD,open,no 2026 HbA1c on file
+H5521-0012760,COL-E,open,no colonoscopy/FIT in lookback
+H5521-0014481,COL-E,open,no colonoscopy/FIT in lookback
+H5521-0014481,GSD,open,no 2026 HbA1c on file
+EMP-91002-01,COL-E,open,no colonoscopy/FIT in lookback
+H5521-0022310,COL-E,open,no colonoscopy/FIT in lookback
+H5521-0022310,BCS-E,open,no mammogram since 2024-10-01
+H5521-0006044,COL-E,closed,colonoscopy 2022-10-10
+H5521-0006044,BCS-E,open,no mammogram since 2024-10-01
+H5521-0003310,COL-E,closed,colonoscopy 2024-02-02
+H5521-0003871,COL-E,open,no colonoscopy/FIT in lookback
+H5521-0003871,BCS-E,closed,mammogram 2025-04-14
+H5521-0015529,COL-E,open,no colonoscopy/FIT in lookback
+H5521-0017706,COL-E,open,no colonoscopy/FIT in lookback
+H5521-0019211,COL-E,open,no colonoscopy/FIT in lookback
+H5521-0019211,BCS-E,open,no mammogram since 2024-10-01
+H5521-0001127,COL-E,closed,colonoscopy 2023-03-03
+H5521-0010505,COL-E,open,no colonoscopy/FIT in lookback
+H5521-0010505,BCS-E,open,no mammogram since 2024-10-01
+EMP-90655-01,COL-E,open,no colonoscopy/FIT in lookback

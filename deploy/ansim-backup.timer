@@ -1,0 +1,10 @@
+# /etc/systemd/system/ansim-backup.timer: daily backup at 09:30 UTC (early morning in the US)
+[Unit]
+Description=Daily Ansim pilot backup
+
+[Timer]
+OnCalendar=*-*-* 09:30:00 UTC
+Persistent=true
+
+[Install]
+WantedBy=timers.target

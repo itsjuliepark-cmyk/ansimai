@@ -1,0 +1,34 @@
+{
+ "version": "v1",
+ "about": "Reading phrases and result labels the engine does not code, mapped to US codes. Draft for the physician advisor: every entry is pending until reviewed. Codes reuse the engine's choice where the engine already codes the same condition in a plan item. Verify every code against the CMS ICD-10-CM FY2026 code file (ICD10CM_FILE) before approval.",
+ "findings": [
+  { "id": "gastritis_superficial", "keys": ["egd", "ugi"], "match": "만성\\s*표재성\\s*위염|chronic\\s+superficial\\s+gastritis", "icd": "K29.30", "display": "Chronic superficial gastritis without bleeding", "status": "pending" },
+  { "id": "liver_chronic", "keys": ["abd_us", "liver_mri"], "match": "만성\\s*간\\s*질환|chronic\\s+liver\\s+disease", "icd": "K76.9", "display": "Liver disease, unspecified", "status": "pending" },
+  { "id": "gallstone", "keys": ["abd_us"], "match": "담낭\\s*결석|담석|gallstones?|cholelithiasis", "icd": "K80.20", "display": "Calculus of gallbladder without cholecystitis without obstruction", "status": "pending" },
+  { "id": "renal_cyst", "keys": ["abd_us"], "match": "신장?\\s*낭종|renal\\s+cyst|kidney\\s+cyst", "icd": "N28.1", "display": "Cyst of kidney, acquired", "status": "pending" },
+  { "id": "aaa", "keys": ["abd_us"], "match": "대동맥류|aortic\\s+aneurysm", "icd": "I71.40", "display": "Abdominal aortic aneurysm, without rupture, unspecified", "status": "pending" },
+  { "id": "taa", "keys": ["ldct", "cxr"], "match": "대동맥류|aortic\\s+aneurysm", "icd": "I71.20", "display": "Thoracic aortic aneurysm, without rupture, unspecified", "status": "pending", "note": "A chest scan shows the thoracic aorta; the abdominal code I71.40 was used here before (code audit 2026-11-25)." },
+  { "id": "av_block_1", "keys": ["ecg"], "match": "1도\\s*방실\\s*차단|first[-\\s]degree\\s+(AV|atrioventricular)\\s+block", "icd": "I44.0", "display": "Atrioventricular block, first degree", "status": "pending" },
+  { "id": "ecg_lvh", "keys": ["ecg"], "match": "좌심실\\s*비대|left\\s+ventricular\\s+hypertrophy|\\bLVH\\b", "icd": "R94.31", "display": "Abnormal electrocardiogram [ECG] [EKG]", "status": "pending", "note": "Suspected LVH on ECG alone is coded as an abnormal ECG, not as I51.7." },
+  { "id": "aortic_sclerosis", "keys": ["cxr"], "match": "대동맥\\s*경화|aortic\\s+(sclerosis|atherosclerosis)", "icd": "I70.0", "display": "Atherosclerosis of aorta", "status": "pending" },
+  { "id": "scoliosis", "keys": ["cxr"], "match": "척추\\s*측만|scoliosis", "icd": "M41.9", "display": "Scoliosis, unspecified", "status": "pending" },
+  { "id": "old_tb", "keys": ["cxr", "ldct"], "match": "비활동성\\s*결핵|과거\\s*결핵|결핵\\s*(흔적|반흔)|old\\s+(healed\\s+)?(TB|tuberculosis)", "icd": "R91.8", "display": "Other nonspecific abnormal finding of lung field", "status": "pending" },
+  { "id": "lung_nodule", "keys": ["ldct", "cxr"], "match": "고형\\s*결절|폐\\s*결절|(pulmonary|lung|solid)\\s+nodule", "not": "다발성|multiple", "icd": "R91.1", "display": "Solitary pulmonary nodule", "status": "pending" },
+  { "id": "lung_nodules_multi", "keys": ["ldct", "cxr"], "match": "다발성\\s*(폐\\s*)?결절|multiple\\s+(pulmonary|lung)\\s+nodules", "icd": "R91.8", "display": "Other nonspecific abnormal finding of lung field", "status": "pending" },
+  { "id": "emphysema", "keys": ["ldct", "cxr"], "match": "폐기종|emphysema", "icd": "J43.9", "display": "Emphysema, unspecified", "status": "pending" },
+  { "id": "cac_positive", "keys": ["cac"], "match": "석회화\\s*점수\\s*[1-9]\\d*|calcium\\s+score\\s*(of\\s*)?[1-9]\\d*", "icd": "I25.10", "display": "Atherosclerotic heart disease of native coronary artery without angina pectoris", "status": "pending" },
+  { "id": "osteoporosis", "keys": ["dxa"], "match": "골다공증|osteoporosis", "icd": "M81.0", "display": "Age-related osteoporosis without current pathological fracture", "status": "pending" },
+  { "id": "osteopenia", "keys": ["dxa"], "match": "골감소증|osteopenia", "icd": "M85.80", "display": "Other specified disorders of bone density and structure, unspecified site", "status": "pending" },
+  { "id": "ascus", "keys": ["pap"], "match": "ASC-?US|비정형\\s*편평\\s*세포", "icd": "R87.610", "display": "Atypical squamous cells of undetermined significance on cytologic smear of cervix (ASC-US)", "status": "pending" },
+  { "id": "hpv_hr_pos", "keys": ["pap", "hpv"], "match": "HPV[^.;]*양성|HPV[^.;]*positive|고위험군\\s*양성|(16|18)\\s*형\\s*양성", "icd": "R87.810", "display": "Cervical high risk human papillomavirus (HPV) DNA test positive", "status": "pending" },
+  { "id": "birads_0", "keys": ["mammo", "breast_us"], "match": "BI-?RADS\\s*0", "icd": "R92.8", "display": "Other abnormal and inconclusive findings on diagnostic imaging of breast", "status": "pending" },
+  { "id": "breast_lump", "keys": ["breast_us", "mammo"], "match": "(종괴|결절)[^.;]*(BI-?RADS\\s*[345]|\\bC[345]\\b)|(BI-?RADS\\s*[345]|\\bC[345]\\b)[^.;]*(종괴|결절)|저에코\\s*(종괴|결절)", "icd": "N63.0", "display": "Unspecified lump in unspecified breast", "status": "pending" },
+  { "id": "breast_dense", "keys": ["mammo"], "match": "치밀\\s*유방|극치밀|dense\\s+breast|heterogeneously\\s+dense|extremely\\s+dense", "icd": "R92.30", "display": "Dense breasts, unspecified", "status": "pending" },
+  { "id": "breast_calc_benign", "keys": ["mammo"], "match": "양성\\s*석회화|benign\\s+calcifications?", "icd": "R92.1", "display": "Mammographic calcification found on diagnostic imaging of breast", "status": "pending" },
+  { "id": "colon_adenoma", "keys": ["colo"], "match": "관상\\s*(융모\\s*)?선종|선종성\\s*용종|톱니\\s*모양|tubular\\s+adenoma|adenomatous|sessile\\s+serrated", "icd": "Z86.0101", "display": "Personal history of adenomatous and serrated colon polyps", "status": "pending", "note": "Polyps removed at the checkup; coded as history for surveillance." }
+ ],
+ "observations": [
+  { "id": "bmi", "match": "BMI|체질량\\s*지수|body\\s+mass\\s+index", "loinc": "39156-5", "display": "Body mass index (BMI) [Ratio]", "status": "pending" },
+  { "id": "ca125", "match": "CA\\s*-?\\s*125", "loinc": "10334-1", "display": "Cancer Ag 125 [Units/volume] in Serum or Plasma", "status": "pending" }
+ ]
+}

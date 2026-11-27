@@ -1,0 +1,28 @@
+{
+ "center": "Hanbit Network Olympic GI & Endoscopy",
+ "exam_type": "EGD with biopsy, surgical pathology",
+ "exam_date": "2026-12-15",
+ "result_date": "2026-12-18",
+ "origin": "us",
+ "marks_abnormal": false,
+ "summary": "Incomplete-type intestinal metaplasia with a family history of gastric cancer: surveillance EGD in 3 years is suggested (ACG 2025). Complete H. pylori treatment and confirm eradication 4 or more weeks after the last dose.",
+ "items": [
+  {
+   "key": "egd",
+   "label": "EGD with biopsy",
+   "value": "Esophagus normal. Stomach: intestinal metaplasia pattern in the antrum and body, no mass or ulcer. Biopsies (updated Sydney, 5 sites): antrum chronic active gastritis with incomplete intestinal metaplasia, H. pylori present; incisura incomplete intestinal metaplasia; body focal intestinal metaplasia, H. pylori present. No dysplasia. OLGIM stage II, OLGA stage II.",
+   "value_ko": "식도 정상. 위: 전정부와 체부 장상피화생 소견, 종괴나 궤양 없음. 조직검사 시행 (시드니 프로토콜 5곳): 전정부 만성 활동성 위염과 불완전형 장상피화생, 헬리코박터 양성. 위각부 불완전형 장상피화생. 체부 국소 장상피화생, 헬리코박터 양성. 이형성 없음. OLGIM 2기, OLGA 2기.",
+   "unit": "",
+   "ref": "",
+   "flag": "",
+   "date": "",
+   "past": [],
+   "page": 1,
+   "img": 1,
+   "y": 0.55,
+   "source": "detail",
+   "confidence": 0.96
+  }
+ ],
+ "unreadable": []
+}

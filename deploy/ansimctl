@@ -1,0 +1,7 @@
+#!/bin/sh
+# Run a server command with the production settings, as the ansim user:
+#   sudo /opt/ansim/deploy/ansimctl check
+#   sudo /opt/ansim/deploy/ansimctl staff "Name" admin
+#   sudo /opt/ansim/deploy/ansimctl center-qr center1
+# (any command of server/main.js; Node reads /etc/ansim/ansim.env itself)
+exec sudo -u ansim /usr/bin/node --env-file=/etc/ansim/ansim.env /opt/ansim/server/main.js "$@"

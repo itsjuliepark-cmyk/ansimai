@@ -1,0 +1,142 @@
+{
+ "version": "ko.v3",
+ "status": "draft",
+ "about": "Draft consent for the pilot run without a corporation (decided 2026-11-25). Changes from ko.v2: collected items match what the member page now asks (name, phone, birth year, sex, expected result date; no birth month, arrival year or insurance); messages about progress named as part of the purpose; Twilio listed as the text-message company (delete that row and the 'twilio' recipient if the team sends messages by hand with ANSIM_NOTIFY=manual); survey channel set to text message or KakaoTalk. Not for production until Korean privacy counsel reviews it (status must become 'approved') and every [placeholder] is filled: contact email, pilot end date, server region, cloud provider and its contact, the AI provider's contact and retention wording (check Anthropic's current commercial terms). The server refuses to start in production while any [ ] remains. 'recipients' lists who receives data abroad; member data goes to an LLM or text-message provider only if its id is listed here and its name is printed in the overseas item.",
+ "title": "안심 파일럿 이용 동의",
+ "intro": "안심은 검진센터의 서비스가 아니라 하버드 학생 팀이 운영하는 무료 파일럿이에요. 검진 결과지를 영어로 옮기고 미국 의료 용어로 정리해서, 미국 주치의께 보여 드릴 노트를 만들어 드려요. 의료 진단이나 상담이 아니에요. 동의는 언제든 철회하실 수 있고, 철회하시면 올리신 자료를 모두 지워 드려요. 필수 항목에 동의하지 않으시면 이용하실 수 없지만, 세브란스 검진이나 진료에는 아무 영향이 없어요.",
+ "items": [
+  {
+   "id": "collect",
+   "required": true,
+   "title": "개인정보 수집 및 이용 동의 (필수)",
+   "rows": [
+    [
+     "처리하는 곳",
+     "안심 파일럿 팀, [연락처 이메일]"
+    ],
+    [
+     "수집 항목",
+     "이름, 휴대전화 번호, 출생 연도, 성별, 검진 결과를 받으실 예정일"
+    ],
+    [
+     "이용 목적",
+     "본인 확인, 결과지 정리와 번역, 미국 주치의께 보여 드릴 영문 노트 작성, 진행 상황 안내(결과지 올리기 알림, 노트 준비 알림), 옮겨 적은 내용의 오류 확인 (오류 건수는 개인을 알아볼 수 없는 숫자로만 집계해요)"
+    ],
+    [
+     "보유 기간",
+     "결과지 원본(사진, PDF)은 노트를 보내 드린 뒤 30일 안에 파기해요. 나머지는 파일럿이 끝나면([파일럿 종료일]) 모두 파기해요. 그 전에 동의를 철회하시면 지체 없이 파기해요"
+    ],
+    [
+     "거부 권리와 불이익",
+     "동의하지 않으셔도 돼요. 다만 이 정보 없이는 노트를 만들 수 없어서 서비스를 이용하실 수 없어요"
+    ]
+   ]
+  },
+  {
+   "id": "sensitive",
+   "required": true,
+   "title": "건강정보(민감정보) 처리 동의 (필수)",
+   "rows": [
+    [
+     "처리 항목",
+     "건강검진 결과지 사진 또는 PDF와 그 내용 (검사 수치, 판독 소견, 검진 기관 의사 소견)"
+    ],
+    [
+     "이용 목적",
+     "결과지 정리와 번역, 영문 노트 작성에만 써요. 질병 위험을 예측하거나 진단하지 않고, 특정 검사나 치료를 권하지 않아요"
+    ],
+    [
+     "보유 기간",
+     "위 개인정보 수집 및 이용 동의와 같아요"
+    ],
+    [
+     "거부 권리와 불이익",
+     "동의하지 않으셔도 돼요. 다만 결과지를 다룰 수 없어서 서비스를 이용하실 수 없어요"
+    ]
+   ]
+  },
+  {
+   "id": "overseas",
+   "required": true,
+   "title": "개인정보 국외 이전 동의 (필수)",
+   "rows": [
+    [
+     "이전되는 항목",
+     "위 두 동의의 모든 항목 (결과지 사진에 인쇄된 이름 등 포함). 문자 발송 업체에는 휴대전화 번호와 안내 문자 내용만 가요 (건강정보는 문자에 넣지 않아요)"
+    ],
+    [
+     "이전되는 국가, 시기, 방법",
+     "미국. 결과지를 올리실 때, 노트를 만드는 동안, 안내 문자를 보낼 때 보내요. 암호화된 통신으로 보내고, 미국 [리전]의 서버에 암호화해 저장해요"
+    ],
+    [
+     "이전받는 자",
+     "안심 파일럿 팀, [연락처 이메일]. 일을 맡기는 곳: Anthropic, PBC (AI로 결과지를 읽고 영어로 옮김, [Anthropic 연락처]), [클라우드 제공자명] (서버와 암호화 저장, [클라우드 연락처]), Twilio Inc. (안내 문자 발송, [Twilio 연락처])"
+    ],
+    [
+     "이용 목적과 보유 기간",
+     "결과지 정리와 번역, 영문 노트 작성, 안내 문자 발송. 보유 기간은 위와 같아요. Anthropic은 받은 내용을 AI 학습에 쓰지 않아요. Anthropic의 보관 기간은 [Anthropic 약관 확인 후 기재]"
+    ],
+    [
+     "거부 방법과 효과",
+     "동의하지 않으셔도 돼요. 다만 노트를 미국에서 만들어서 동의하지 않으시면 서비스를 이용하실 수 없어요. 동의 후에도 화면의 '동의 철회' 또는 [연락처 이메일]로 언제든 철회하실 수 있어요"
+    ]
+   ]
+  },
+  {
+   "id": "followup",
+   "required": false,
+   "title": "사후 연락과 설문 동의 (선택)",
+   "rows": [
+    [
+     "내용",
+     "노트를 받으시고 4주 뒤에 미국 주치의를 만나셨는지, 노트가 도움이 됐는지 묻는 짧은 설문을 문자 메시지(또는 카카오톡)로 보내 드려요"
+    ],
+    [
+     "보유 기간",
+     "파일럿이 끝나면 파기해요"
+    ],
+    [
+     "거부 효과",
+     "동의하지 않으셔도 서비스 이용에는 아무 차이가 없어요"
+    ]
+   ]
+  }
+ ],
+ "recipients": [
+  {
+   "id": "team",
+   "name": "안심 파일럿 팀",
+   "country": "미국",
+   "task": "노트 작성과 확인"
+  },
+  {
+   "id": "anthropic",
+   "name": "Anthropic, PBC",
+   "country": "미국",
+   "task": "AI 판독과 번역"
+  },
+  {
+   "id": "cloud",
+   "name": "[클라우드 제공자명]",
+   "country": "미국",
+   "task": "서버와 암호화 저장"
+  },
+  {
+   "id": "twilio",
+   "name": "Twilio Inc.",
+   "country": "미국",
+   "task": "안내 문자 발송 (휴대전화 번호와 문자 내용만)"
+  }
+ ],
+ "purposes": {
+  "process": [
+   "collect",
+   "sensitive",
+   "overseas"
+  ],
+  "followup": [
+   "followup"
+  ]
+ },
+ "withdraw": "동의를 철회하시면 올리신 결과지, 판독 결과, 노트를 지체 없이 파기해요. 동의와 철회 사실의 기록은 법에서 정한 기간 동안 보관해요."
+}

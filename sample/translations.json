@@ -1,0 +1,19 @@
+{
+ "about": "English for the Korean passages in the synthetic samples (sample/c10, c28, c37, c38). The development server's replay model answers translation calls from this dictionary, so the screens can be tried end to end without a live model. Fictional data only.",
+ "translate": {
+  "가온의료재단 강북검진센터": "Gaon Medical Foundation Gangbuk Health Screening Center",
+  "철결핍성 빈혈 (혈색소 9.8, 페리틴 6): 소화기내과 진료 (위, 대장 내시경) 권유. 골감소증.": "Iron deficiency anemia (hemoglobin 9.8, ferritin 6): gastroenterology visit (upper endoscopy and colonoscopy) recommended. Osteopenia.",
+  "만성 표재성 위염. 조직검사 미시행.": "Chronic superficial gastritis. Biopsy not performed.",
+  "특이 소견 없음.": "No significant findings.",
+  "특이 소견 없음. BI-RADS 2 (양성 석회화).": "No significant findings. BI-RADS 2 (benign calcifications).",
+  "요추 T-score -1.8. 골감소증.": "Lumbar spine T-score -1.8. Osteopenia.",
+  "정상. 용종 없음.": "Normal. No polyps.",
+  "B형간염, 간 결절 1.6 cm, AFP 11.2: 소화기내과 진료와 조영 CT 또는 MRI 권유.": "Hepatitis B; liver nodule 1.6 cm; AFP 11.2: gastroenterology visit and contrast-enhanced CT or MRI recommended.",
+  "간 실질 거침, 만성 간질환. 간 우엽 1.6 cm 저에코 고형 결절. 추가 검사 권유.": "Coarse liver parenchyma, chronic liver disease. 1.6 cm hypoechoic solid nodule in the right lobe of the liver. Further evaluation recommended.",
+  "좌측 유방 1.1 cm 종괴 (BI-RADS 4A): 조직검사 권유.": "Left breast 1.1 cm mass (BI-RADS 4A): biopsy recommended.",
+  "치밀유방 (D). BI-RADS 0, 추가 검사 필요.": "Extremely dense breasts (D). BI-RADS 0, additional evaluation needed.",
+  "좌측 1시 방향 1.1 cm 불규칙한 저에코 종괴, BI-RADS 4A. 조직검사 권유.": "Left, 1 o'clock position: 1.1 cm irregular hypoechoic mass, BI-RADS 4A. Biopsy recommended.",
+  "신기능 저하 (eGFR 72 → 51), 단백뇨: 신장내과 진료 권유.": "Decreased kidney function (eGFR 72 → 51), proteinuria: nephrology visit recommended.",
+  "양측 신장 실질 에코 증가. 경도 지방간.": "Increased parenchymal echogenicity of both kidneys. Mild fatty liver."
+ }
+}

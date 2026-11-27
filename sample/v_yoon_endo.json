@@ -1,0 +1,44 @@
+{
+ "center": "Hanbit Network Olympic GI & Endoscopy",
+ "exam_type": "EGD and colonoscopy, surgical pathology",
+ "exam_date": "2026-12-10",
+ "result_date": "2026-12-14",
+ "origin": "us",
+ "marks_abnormal": false,
+ "summary": "Treat H. pylori (bismuth quadruple therapy, 14 days) and confirm eradication. Continue oral iron and recheck CBC and ferritin. Surveillance colonoscopy in 7 to 10 years (USMSTF 2020).",
+ "items": [
+  {
+   "key": "egd",
+   "label": "EGD",
+   "value": "Erythematous antral mucosa, no ulcer. Biopsies: chronic active gastritis, H. pylori present, no intestinal metaplasia, no dysplasia. Duodenal biopsies normal (no celiac pattern).",
+   "value_ko": "전정부 만성 위염, 궤양 없음. 조직검사 시행: 전정부와 체부 만성 활동성 위염, 헬리코박터 양성, 장상피화생 없음, 이형성 없음. 십이지장 조직검사 정상 (셀리악병 아님).",
+   "unit": "",
+   "ref": "",
+   "flag": "",
+   "date": "",
+   "past": [],
+   "page": 1,
+   "img": 1,
+   "y": 0.35,
+   "source": "detail",
+   "confidence": 0.95
+  },
+  {
+   "key": "colo",
+   "label": "Colonoscopy",
+   "value": "Cecum reached, prep good. Transverse colon 7 mm and sigmoid 4 mm polyps removed with cold snare: both tubular adenoma, low grade. No blood, angioectasia or mass.",
+   "value_ko": "맹장까지 삽입, 장 정결 양호. 횡행결장 관상선종 7 mm, S상결장 관상선종 4 mm, 2개 모두 냉올가미로 절제. 출혈 병변 없음. 고도 이형성 없음.",
+   "unit": "",
+   "ref": "",
+   "flag": "",
+   "date": "",
+   "past": [],
+   "page": 1,
+   "img": 1,
+   "y": 0.6,
+   "source": "detail",
+   "confidence": 0.95
+  }
+ ],
+ "unreadable": []
+}

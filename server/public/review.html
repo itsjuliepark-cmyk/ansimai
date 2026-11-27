@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>안심 파일럿 검토 콘솔</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body class="wide">
+<header><img src="logo.svg" alt="ansim.ai" class="logo"><span>검토 콘솔</span><span class="who" id="who"></span></header>
+<main>
+  <section id="login" class="hidden">
+    <h1>담당자 로그인</h1>
+    <div class="card" style="max-width:460px">
+      <div class="field"><label for="tok">담당자 토큰</label><input id="tok" type="password" autocomplete="off"></div>
+      <div class="field"><label for="otp">인증 앱의 6자리 코드</label><input id="otp" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="123456"></div>
+      <p class="mut">세션은 이 브라우저 탭에만 보관되며, 12시간이 지나거나 30분 동안 쓰지 않으면 끝납니다. 인증 앱이 없는 개발용 계정은 코드를 비워 두면 됩니다.</p>
+      <p id="login-err" class="err hidden" role="alert"></p>
+      <button class="btn" id="login-go">들어가기</button>
+    </div>
+  </section>
+  <section id="app" class="hidden">
+    <nav class="tabs" id="tabs"></nav>
+    <div id="view"></div>
+  </section>
+</main>
+<script src="review.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Liberation Sans','DejaVu Sans',Arial,sans-serif;color:#1b1f24;background:#fff}
+.pg{width:1240px;height:1750px;padding:64px 78px;position:relative;overflow:hidden}
+.hd{display:flex;justify-content:space-between;align-items:flex-start;border-bottom:3px solid #2b5d8a;padding-bottom:16px}
+.hd .org{font-size:30px;font-weight:700;color:#2b5d8a}.hd .org small{display:block;font-size:16px;font-weight:400;color:#5b6670;margin-top:6px}
+.hd .doc{text-align:right;font-size:17px;color:#5b6670;line-height:1.6}.hd .doc b{display:block;font-size:26px;color:#1b1f24}
+.pt{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:22px;border:1px solid #c9d2db;font-size:18px}
+.pt div{padding:10px 14px;border-right:1px solid #c9d2db}.pt div:last-child{border-right:0}.pt span{display:block;font-size:14px;color:#6b7680;margin-bottom:3px}
+h3{font-size:22px;margin:30px 0 10px;color:#2b5d8a}
+table{width:100%;border-collapse:collapse;font-size:19px}
+th,td{padding:9px 12px;text-align:left;border-bottom:1px solid #dde3e9;vertical-align:top}
+th{background:#eef3f8;font-weight:700;font-size:16px;color:#3a4652;text-transform:none}
+td.v{font-weight:700;white-space:nowrap}td.f{color:#b3261e;font-weight:700;width:60px}td.r{color:#4a5560;white-space:nowrap}
+.note{border:1px solid #c9d2db;border-radius:8px;padding:14px 18px;font-size:18.5px;line-height:1.65;margin-top:8px}
+.note b{display:block;font-size:17px;color:#3a4652;margin-bottom:4px}
+.ft{position:absolute;bottom:40px;left:78px;right:78px;display:flex;justify-content:space-between;font-size:14px;color:#7a858f;border-top:1px solid #dde3e9;padding-top:10px}
+.red{background:#1b1f24;color:#1b1f24;border-radius:3px}
+</style></head><body>
+<div class="pg">
+ <div class="hd"><div class="org">Bayside Family Medicine<small>Fictional clinic for this demo. Patient portal printout</small></div><div class="doc"><b>Test Results Summary</b>Printed 11/18/2026</div></div>
+ <div class="pt"><div><span>Patient</span><span class="red">XXXXXXXXXXXX</span></div><div><span>Date of birth</span><span class="red">XXXXXXXX</span></div><div><span>MRN</span><span class="red">XXXXXXX</span></div><div><span>Collected</span>09/12/2025</div></div>
+ <h3>Vitals (09/12/2025)</h3>
+ <table><tr><th>Measure</th><th>Result</th><th></th><th>Reference</th></tr>
+ <tr><td>Blood pressure</td><td class="v">126 / 78 mmHg</td><td class="f"></td><td class="r">&lt; 130 / 80</td></tr>
+ <tr><td>Height</td><td class="v">158 cm</td><td class="f"></td><td class="r"></td></tr>
+ <tr><td>Weight</td><td class="v">61 kg</td><td class="f"></td><td class="r">BMI 24.4</td></tr></table>
+ <h3>Lab results</h3>
+ <table><tr><th>Test</th><th>Result</th><th>Flag</th><th>Reference range</th></tr>
+ <tr><td>Hemoglobin A1c</td><td class="v">5.9 %</td><td class="f">H</td><td class="r">4.0 - 5.6</td></tr>
+ <tr><td>Glucose, fasting</td><td class="v">104 mg/dL</td><td class="f">H</td><td class="r">70 - 99</td></tr>
+ <tr><td>Cholesterol, total</td><td class="v">212 mg/dL</td><td class="f">H</td><td class="r">&lt; 200</td></tr>
+ <tr><td>HDL cholesterol</td><td class="v">54 mg/dL</td><td class="f"></td><td class="r">&gt; 39</td></tr>
+ <tr><td>LDL cholesterol (calc)</td><td class="v">131 mg/dL</td><td class="f">H</td><td class="r">&lt; 100</td></tr>
+ <tr><td>Triglycerides</td><td class="v">136 mg/dL</td><td class="f"></td><td class="r">&lt; 150</td></tr>
+ <tr><td>ALT</td><td class="v">21 U/L</td><td class="f"></td><td class="r">7 - 35</td></tr>
+ <tr><td>AST</td><td class="v">23 U/L</td><td class="f"></td><td class="r">10 - 35</td></tr>
+ <tr><td>Creatinine</td><td class="v">0.78 mg/dL</td><td class="f"></td><td class="r">0.50 - 1.10</td></tr>
+ <tr><td>eGFR</td><td class="v">92 mL/min/1.73m2</td><td class="f"></td><td class="r">&gt; 59</td></tr>
+ <tr><td>Hemoglobin</td><td class="v">12.9 g/dL</td><td class="f"></td><td class="r">11.7 - 15.5</td></tr>
+ <tr><td>Platelet count</td><td class="v">236 x10E3/uL</td><td class="f"></td><td class="r">140 - 400</td></tr>
+ <tr><td>TSH</td><td class="v">2.3 mIU/L</td><td class="f"></td><td class="r">0.40 - 4.50</td></tr>
+ <tr><td>Hepatitis B surface antigen</td><td class="v">Non-reactive</td><td class="f"></td><td class="r">Non-reactive</td></tr>
+ <tr><td>Hepatitis B surface antibody</td><td class="v">Reactive (&gt;10 mIU/mL)</td><td class="f"></td><td class="r"></td></tr>
+ <tr><td>Hepatitis C antibody</td><td class="v">Non-reactive</td><td class="f"></td><td class="r">Non-reactive</td></tr></table>
+ <h3>Procedures</h3>
+ <div class="note"><b>Colonoscopy, 05/14/2021 (Gastroenterology)</b>Two tubular adenomas, 4 mm and 6 mm, in the sigmoid colon, removed by cold snare. Pathology: tubular adenoma, no high-grade dysplasia. Recommend repeat colonoscopy in 7 years.</div>
+ <div class="ft"><span>Results shown as released to the patient portal. Talk with your care team about what they mean.</span><span>Page 1 of 1</span></div>
+</div></body></html>

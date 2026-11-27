@@ -1,0 +1,99 @@
+{
+ "version": "public.v1",
+ "about": "CDC and USPSTF statements the note may quote. Each entry shows only when the member's own report marked a listed result (mark P = positive, H = high). Sources opened and checked on the 'checked' date; re-check the USPSTF 'Recommendations in Progress' page before each release (the Task Force was reorganized in 2026). status stays 'pending' until the clinical advisor approves the wording; released notes and member summaries show approved entries only.",
+ "checked": "2026-11-25",
+ "entries": [
+  {
+   "id": "cdc_hbv_2023",
+   "when": {
+    "keys": [
+     "hbsag"
+    ],
+    "mark": "P"
+   },
+   "org": "CDC",
+   "year": 2023,
+   "title": "Screening and Testing for Hepatitis B Virus Infection: CDC Recommendations, United States, 2023 (MMWR Recomm Rep 72(RR-1)); Clinical Testing and Diagnosis for Hepatitis B",
+   "en": "CDC recommends that people who test positive for hepatitis B surface antigen (HBsAg) be linked to hepatitis B care, including medical evaluation by a primary care clinician or liver specialist that covers treatment and monitoring.",
+   "ko": "미국 CDC는 B형간염 표면항원(HBsAg) 검사에서 양성이 나온 사람은 B형간염 진료로 연결되어, 일차진료의나 간 전문의에게 치료와 경과 관찰을 포함한 평가를 받도록 권고해요.",
+   "url": "https://www.cdc.gov/hepatitis-b/hcp/diagnosis-testing/index.html",
+   "also": [
+    "https://www.cdc.gov/mmwr/volumes/72/rr/rr7201a1.htm"
+   ],
+   "quote": "Medical evaluation (by either a primary care clinician or specialist for chronic liver diseases) including treatment and monitoring.",
+   "status": "pending"
+  },
+  {
+   "id": "cdc_hcv_2020",
+   "when": {
+    "keys": [
+     "hcv"
+    ],
+    "mark": "P"
+   },
+   "org": "CDC",
+   "year": 2020,
+   "title": "CDC Recommendations for Hepatitis C Screening Among Adults, United States, 2020 (MMWR Recomm Rep 69(RR-2)); Clinical Screening and Diagnosis for Hepatitis C",
+   "en": "CDC recommends that people with a reactive hepatitis C antibody test receive follow-up HCV RNA (nucleic acid) testing to determine current infection, and that those with current infection be linked to care and treatment.",
+   "ko": "미국 CDC는 C형간염 항체 검사에서 양성(반응)이 나온 사람은 현재 감염 여부를 확인하는 HCV RNA(핵산) 검사를 추가로 받고, 현재 감염이 확인되면 진료와 치료로 연결되도록 권고해요.",
+   "url": "https://www.cdc.gov/hepatitis-c/hcp/diagnosis-testing/index.html",
+   "also": [
+    "https://www.cdc.gov/mmwr/volumes/69/rr/rr6902a1.htm"
+   ],
+   "quote": "Persons testing anti-HCV positive should have follow-up testing with an FDA-approved nucleic acid test (NAT) for detection of HCV RNA.",
+   "status": "pending"
+  },
+  {
+   "id": "uspstf_dm_2021",
+   "when": {
+    "keys": [
+     "fpg",
+     "a1c"
+    ],
+    "mark": "H"
+   },
+   "org": "USPSTF",
+   "year": 2021,
+   "title": "Prediabetes and Type 2 Diabetes: Screening (grade B)",
+   "en": "The USPSTF recommends screening adults aged 35 to 70 years who have overweight or obesity for prediabetes and type 2 diabetes; it notes that screening at an earlier age may be considered for some groups, including Asian American persons, and that a BMI of 23 or greater may be an appropriate cut point for Asian American persons.",
+   "ko": "미국 USPSTF는 과체중이나 비만인 35~70세 성인에게 당뇨 전단계와 제2형 당뇨 선별검사를 권고해요. 아시아계 미국인을 포함한 일부 집단은 더 이른 나이에 검사를 고려할 수 있고, 아시아계는 체질량지수(BMI) 23 이상이 적절한 기준일 수 있다고 적고 있어요.",
+   "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/screening-for-prediabetes-and-type-2-diabetes",
+   "quote": "Data suggest that a BMI of 23 or greater may be an appropriate cut point in Asian American persons.",
+   "status": "pending"
+  },
+  {
+   "id": "uspstf_htn_2021",
+   "when": {
+    "keys": [
+     "bp"
+    ],
+    "mark": "H"
+   },
+   "org": "USPSTF",
+   "year": 2021,
+   "title": "Hypertension in Adults: Screening (grade A)",
+   "en": "The USPSTF recommends screening adults 18 years or older for high blood pressure with office measurement, and obtaining measurements outside the clinical setting for diagnostic confirmation before starting treatment.",
+   "ko": "미국 USPSTF는 18세 이상 성인에게 진료실 혈압 측정으로 고혈압 선별검사를 권고하고, 치료를 시작하기 전에는 진료실 밖에서 잰 혈압으로 진단을 확인하도록 권고해요.",
+   "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/hypertension-in-adults-screening",
+   "quote": "The USPSTF recommends obtaining blood pressure measurements outside of the clinical setting for diagnostic confirmation before starting treatment.",
+   "status": "pending"
+  },
+  {
+   "id": "uspstf_crc_2021",
+   "when": {
+    "keys": [
+     "fit"
+    ],
+    "mark": "P"
+   },
+   "org": "USPSTF",
+   "year": 2021,
+   "title": "Colorectal Cancer: Screening",
+   "en": "The USPSTF states that positive results on stool-based screening tests, such as FIT, require follow-up with colonoscopy for the benefits of screening to be achieved.",
+   "ko": "미국 USPSTF는 분변잠혈검사(FIT) 같은 대변 선별검사에서 양성이 나오면, 선별검사의 이득을 얻으려면 대장내시경으로 확인해야 한다고 적고 있어요.",
+   "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/colorectal-cancer-screening",
+   "quote": "Positive results on stool-based screening tests require follow-up with colonoscopy for the screening benefits to be achieved.",
+   "status": "pending"
+  }
+ ]
+}

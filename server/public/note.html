@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>영문 노트</title>
+<style>
+  .bar{position:sticky;top:0;background:#0B4F3B;color:#fff;padding:10px 12px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;font:16px -apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif}
+  .bar button{font:inherit;font-weight:600;border:0;border-radius:10px;padding:10px 14px;background:#fff;color:#0B4F3B;cursor:pointer}
+  .bar p{margin:0;flex-basis:100%;font-size:14px}
+  @media print{.bar{display:none}}
+</style>
+</head>
+<body style="margin:0">
+<div class="bar"><button id="p">인쇄하거나 PDF로 저장</button><button id="x">닫기</button><p id="msg"></p></div>
+<div id="note" style="padding:0 4px"><p style="font:16px sans-serif;padding:16px">불러오고 있어요...</p></div>
+<script src="note.js"></script>
+</body>
+</html>

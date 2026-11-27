@@ -1,0 +1,12147 @@
+[
+ {
+  "id": "c01",
+  "name": "박서윤",
+  "photo": false,
+  "style": "gc",
+  "sex": "F",
+  "birth": 1995,
+  "bm": 7,
+  "date": "2026-05-20",
+  "prior": [
+   "2025-12-10",
+   "2023-12-12"
+  ],
+  "kind": "종합검진 (여성 정밀)",
+  "meas": {
+   "height": 163,
+   "weight": 51,
+   "waist": 66,
+   "bp": "96/66"
+  },
+  "lab": [
+   {
+    "k": "hb",
+    "label": "혈색소 (Hb)",
+    "unit": "g/dL",
+    "ref": "12~16",
+    "vals": [
+     13.1,
+     13.4,
+     12.9
+    ],
+    "flags": [
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "k": "wbc",
+    "label": "백혈구 (WBC)",
+    "unit": "10³/µL",
+    "ref": "4~10",
+    "vals": [
+     5.2
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "plt",
+    "label": "혈소판 (PLT)",
+    "unit": "10³/µL",
+    "ref": "150~370",
+    "vals": [
+     397,
+     362,
+     351
+    ],
+    "flags": [
+     "H",
+     "",
+     ""
+    ]
+   },
+   {
+    "k": "ast",
+    "label": "AST (SGOT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     18,
+     20,
+     17
+    ],
+    "flags": [
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "k": "alt",
+    "label": "ALT (SGPT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     12,
+     14,
+     11
+    ],
+    "flags": [
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "k": "ggt",
+    "label": "감마지티피 (γ-GTP)",
+    "unit": "U/L",
+    "ref": "8~35",
+    "vals": [
+     11
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tc",
+    "label": "총콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤199",
+    "vals": [
+     205,
+     233,
+     251
+    ],
+    "flags": [
+     "H",
+     "H",
+     "H"
+    ]
+   },
+   {
+    "k": "hdl",
+    "label": "HDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≥41",
+    "vals": [
+     62,
+     60,
+     64
+    ],
+    "flags": [
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "k": "ldl",
+    "label": "LDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤129",
+    "vals": [
+     138,
+     166,
+     174
+    ],
+    "flags": [
+     "H",
+     "H",
+     "H"
+    ]
+   },
+   {
+    "k": "tg",
+    "label": "중성지방",
+    "unit": "mg/dL",
+    "ref": "≤149",
+    "vals": [
+     65,
+     72,
+     70
+    ],
+    "flags": [
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "k": "fpg",
+    "label": "공복혈당 (FBS)",
+    "unit": "mg/dL",
+    "ref": "70~99",
+    "vals": [
+     92,
+     99,
+     85
+    ],
+    "flags": [
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "k": "a1c",
+    "label": "당화혈색소 (HbA1c)",
+    "unit": "%",
+    "ref": "4~5.6",
+    "vals": [
+     5.7,
+     5.8,
+     5.6
+    ],
+    "flags": [
+     "H",
+     "H",
+     ""
+    ]
+   },
+   {
+    "k": "cr",
+    "label": "크레아티닌",
+    "unit": "mg/dL",
+    "ref": "0.5~0.9",
+    "vals": [
+     0.68
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "egfr",
+    "label": "신사구체여과율 (eGFR)",
+    "unit": "mL/min/1.73m²",
+    "ref": "≥60",
+    "vals": [
+     112
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "uric",
+    "label": "요산",
+    "unit": "mg/dL",
+    "ref": "2.5~6.2",
+    "vals": [
+     4.1
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tsh",
+    "label": "TSH (갑상선자극호르몬)",
+    "unit": "µIU/mL",
+    "ref": "0.35~4.94",
+    "vals": [
+     1.92
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "tm": [
+   {
+    "k": "afp",
+    "label": "AFP",
+    "unit": "ng/mL",
+    "ref": "≤7",
+    "vals": [
+     2.1
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cea",
+    "label": "CEA",
+    "unit": "ng/mL",
+    "ref": "≤5",
+    "vals": [
+     0.9
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ca199",
+    "label": "CA19-9",
+    "unit": "U/mL",
+    "ref": "≤37",
+    "vals": [
+     6
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ca125",
+    "label": "CA125",
+    "unit": "U/mL",
+    "ref": "≤35",
+    "vals": [
+     14
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "sero": [
+   {
+    "k": "hbsag",
+    "label": "HBs Ag (B형간염 표면항원)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.32)",
+     "음성",
+     "음성"
+    ],
+    "flags": [
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "k": "antihbs",
+    "label": "Anti-HBs (B형간염 표면항체)",
+    "unit": "mIU/mL",
+    "ref": "≥10 양성",
+    "vals": [
+     "양성 (19.7)",
+     "양성 (23.4)",
+     "양성 (21.0)"
+    ],
+    "flags": [
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "k": "hcv",
+    "label": "Anti-HCV (C형간염 항체)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.08)",
+     "음성",
+     "음성"
+    ],
+    "flags": [
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "k": "hav",
+    "label": "HAV IgG (A형간염 항체)",
+    "unit": "",
+    "ref": "음성",
+    "vals": [
+     "양성"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "uprot",
+    "label": "요단백",
+    "unit": "",
+    "ref": "음성",
+    "vals": [
+     "음성"
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "text": [
+   {
+    "k": "egd",
+    "label": "위내시경",
+    "text": "식도: 정상. 위: 만성 표재성 위염, 전정부 미란성 위염. 십이지장: 정상. 조직검사 미시행. CLO 검사 미시행."
+   },
+   {
+    "k": "breast_us",
+    "label": "유방초음파",
+    "text": "양측 유방에 다발성 고형 결절. 가장 큰 결절은 우측 10시 방향 0.81 cm 저에코 결절 (C3, 이전 0.70 cm). 좌측 다발성 낭종 (C2). 6개월 후 추적 유방초음파 권유."
+   },
+   {
+    "k": "mammo",
+    "label": "유방촬영",
+    "text": "치밀유방 (불균질 치밀, C). 종괴나 미세석회화 없음. BI-RADS 1."
+   },
+   {
+    "k": "pap",
+    "label": "자궁경부세포검사",
+    "text": "Negative for intraepithelial lesion or malignancy, reactive cellular changes (반응성 세포 변화)."
+   },
+   {
+    "k": "pelvic_us",
+    "label": "골반초음파 (부인과)",
+    "text": "자궁 근종 0.68 cm. 양측 난소 정상."
+   },
+   {
+    "k": "abd_us",
+    "label": "복부초음파",
+    "text": "간, 담낭, 췌장, 비장, 신장 특이 소견 없음."
+   },
+   {
+    "k": "thy_us",
+    "label": "갑상선초음파",
+    "text": "양측 갑상선 특이 소견 없음."
+   },
+   {
+    "k": "cxr",
+    "label": "흉부 X선",
+    "text": "특이 소견 없음."
+   },
+   {
+    "k": "ecg",
+    "label": "심전도",
+    "text": "정상 동리듬."
+   },
+   {
+    "k": "brain_mri",
+    "label": "뇌 MRI",
+    "text": "특이 소견 없음."
+   }
+  ],
+  "past": [],
+  "summary": [
+   "유방초음파: 양측 다발성 결절 (최대 0.81 cm, C3). 6개월 후 추적 검사 권유.",
+   "당화혈색소 5.7% 경계: 식이 조절과 운동, 1년 후 재검.",
+   "위내시경: 만성 표재성 위염, 미란성 위염. 1년 후 위내시경 권유.",
+   "혈소판 397 경도 상승: 6개월 후 재검.",
+   "B형간염 항체 양성 (면역), C형간염 음성."
+  ]
+ },
+ {
+  "id": "c02",
+  "name": "정민호",
+  "photo": true,
+  "style": "gc",
+  "sex": "M",
+  "birth": 1974,
+  "bm": 2,
+  "date": "2026-03-10",
+  "prior": [],
+  "kind": "종합검진",
+  "meas": {
+   "height": 171,
+   "weight": 72,
+   "waist": 88,
+   "bp": "134/86"
+  },
+  "lab": [
+   {
+    "k": "hb",
+    "label": "혈색소 (Hb)",
+    "unit": "g/dL",
+    "ref": "13~17",
+    "vals": [
+     15.2
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "wbc",
+    "label": "백혈구 (WBC)",
+    "unit": "10³/µL",
+    "ref": "4~10",
+    "vals": [
+     7.1
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "plt",
+    "label": "혈소판 (PLT)",
+    "unit": "10³/µL",
+    "ref": "150~370",
+    "vals": [
+     182
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ast",
+    "label": "AST (SGOT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     41
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "alt",
+    "label": "ALT (SGPT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     58
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "ggt",
+    "label": "감마지티피 (γ-GTP)",
+    "unit": "U/L",
+    "ref": "11~63",
+    "vals": [
+     72
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "tc",
+    "label": "총콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤199",
+    "vals": [
+     196
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hdl",
+    "label": "HDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≥41",
+    "vals": [
+     44
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ldl",
+    "label": "LDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤129",
+    "vals": [
+     121
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tg",
+    "label": "중성지방",
+    "unit": "mg/dL",
+    "ref": "≤149",
+    "vals": [
+     158
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "fpg",
+    "label": "공복혈당 (FBS)",
+    "unit": "mg/dL",
+    "ref": "70~99",
+    "vals": [
+     97
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "a1c",
+    "label": "당화혈색소 (HbA1c)",
+    "unit": "%",
+    "ref": "4~5.6",
+    "vals": [
+     5.5
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cr",
+    "label": "크레아티닌",
+    "unit": "mg/dL",
+    "ref": "0.7~1.2",
+    "vals": [
+     0.95
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "egfr",
+    "label": "신사구체여과율 (eGFR)",
+    "unit": "mL/min/1.73m²",
+    "ref": "≥60",
+    "vals": [
+     90
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "uric",
+    "label": "요산",
+    "unit": "mg/dL",
+    "ref": "3.4~7",
+    "vals": [
+     6.4
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tsh",
+    "label": "TSH (갑상선자극호르몬)",
+    "unit": "µIU/mL",
+    "ref": "0.35~4.94",
+    "vals": [
+     2.3
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "tm": [
+   {
+    "k": "afp",
+    "label": "AFP",
+    "unit": "ng/mL",
+    "ref": "≤7",
+    "vals": [
+     3.2
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cea",
+    "label": "CEA",
+    "unit": "ng/mL",
+    "ref": "≤5",
+    "vals": [
+     2.9
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ca199",
+    "label": "CA19-9",
+    "unit": "U/mL",
+    "ref": "≤37",
+    "vals": [
+     11
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "psa",
+    "label": "PSA",
+    "unit": "ng/mL",
+    "ref": "≤4",
+    "vals": [
+     0.9
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "sero": [
+   {
+    "k": "hbsag",
+    "label": "HBs Ag (B형간염 표면항원)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "양성 (2,418.0)"
+    ],
+    "flags": [
+     "P"
+    ]
+   },
+   {
+    "k": "antihbs",
+    "label": "Anti-HBs (B형간염 표면항체)",
+    "unit": "mIU/mL",
+    "ref": "≥10 양성",
+    "vals": [
+     "음성 (2.0)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hcv",
+    "label": "Anti-HCV (C형간염 항체)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.11)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "uprot",
+    "label": "요단백",
+    "unit": "",
+    "ref": "음성",
+    "vals": [
+     "음성"
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "text": [
+   {
+    "k": "egd",
+    "label": "위내시경",
+    "text": "만성 위축성 위염 (전정부, 경도). 조직검사 미시행."
+   },
+   {
+    "k": "hp_direct",
+    "label": "헬리코박터 (CLO) 검사",
+    "text": "CLO 검사 양성."
+   },
+   {
+    "k": "abd_us",
+    "label": "복부초음파",
+    "text": "간 실질 에코 증가, 경도 지방간. 간 내 결절 없음. 담낭 용종 0.3 cm."
+   },
+   {
+    "k": "cxr",
+    "label": "흉부 X선",
+    "text": "특이 소견 없음."
+   },
+   {
+    "k": "ecg",
+    "label": "심전도",
+    "text": "정상 동리듬."
+   }
+  ],
+  "past": [],
+  "summary": [
+   "B형간염 표면항원 양성: 소화기내과(간) 진료와 HBV DNA, 간초음파 정기 검사 필요.",
+   "간기능 수치(ALT 58) 경도 상승, 경도 지방간.",
+   "만성 위축성 위염, 헬리코박터 양성: 제균 치료 권유."
+  ]
+ },
+ {
+  "id": "c03",
+  "name": "최영숙",
+  "photo": false,
+  "style": "gc",
+  "sex": "F",
+  "birth": 1963,
+  "bm": 4,
+  "date": "2025-09-18",
+  "prior": [
+   "2023-09-20"
+  ],
+  "kind": "종합검진",
+  "meas": {
+   "height": 155,
+   "weight": 53,
+   "waist": 78,
+   "bp": "128/78"
+  },
+  "lab": [
+   {
+    "k": "hb",
+    "label": "혈색소 (Hb)",
+    "unit": "g/dL",
+    "ref": "12~16",
+    "vals": [
+     12.8,
+     12.9
+    ],
+    "flags": [
+     "",
+     ""
+    ]
+   },
+   {
+    "k": "wbc",
+    "label": "백혈구 (WBC)",
+    "unit": "10³/µL",
+    "ref": "4~10",
+    "vals": [
+     5.8
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "plt",
+    "label": "혈소판 (PLT)",
+    "unit": "10³/µL",
+    "ref": "150~370",
+    "vals": [
+     241
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ast",
+    "label": "AST (SGOT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     22
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "alt",
+    "label": "ALT (SGPT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     17
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ggt",
+    "label": "감마지티피 (γ-GTP)",
+    "unit": "U/L",
+    "ref": "8~35",
+    "vals": [
+     19
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tc",
+    "label": "총콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤199",
+    "vals": [
+     214,
+     222
+    ],
+    "flags": [
+     "H",
+     "H"
+    ]
+   },
+   {
+    "k": "hdl",
+    "label": "HDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≥41",
+    "vals": [
+     58,
+     55
+    ],
+    "flags": [
+     "",
+     ""
+    ]
+   },
+   {
+    "k": "ldl",
+    "label": "LDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤129",
+    "vals": [
+     128,
+     139
+    ],
+    "flags": [
+     "",
+     "H"
+    ]
+   },
+   {
+    "k": "tg",
+    "label": "중성지방",
+    "unit": "mg/dL",
+    "ref": "≤149",
+    "vals": [
+     140,
+     150
+    ],
+    "flags": [
+     "",
+     "H"
+    ]
+   },
+   {
+    "k": "fpg",
+    "label": "공복혈당 (FBS)",
+    "unit": "mg/dL",
+    "ref": "70~99",
+    "vals": [
+     104,
+     101
+    ],
+    "flags": [
+     "H",
+     "H"
+    ]
+   },
+   {
+    "k": "a1c",
+    "label": "당화혈색소 (HbA1c)",
+    "unit": "%",
+    "ref": "4~5.6",
+    "vals": [
+     5.9,
+     5.8
+    ],
+    "flags": [
+     "H",
+     "H"
+    ]
+   },
+   {
+    "k": "cr",
+    "label": "크레아티닌",
+    "unit": "mg/dL",
+    "ref": "0.5~0.9",
+    "vals": [
+     0.71
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "egfr",
+    "label": "신사구체여과율 (eGFR)",
+    "unit": "mL/min/1.73m²",
+    "ref": "≥60",
+    "vals": [
+     86
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "uric",
+    "label": "요산",
+    "unit": "mg/dL",
+    "ref": "2.5~6.2",
+    "vals": [
+     4.6
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tsh",
+    "label": "TSH (갑상선자극호르몬)",
+    "unit": "µIU/mL",
+    "ref": "0.35~4.94",
+    "vals": [
+     2.4
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "tm": [
+   {
+    "k": "afp",
+    "label": "AFP",
+    "unit": "ng/mL",
+    "ref": "≤7",
+    "vals": [
+     2
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cea",
+    "label": "CEA",
+    "unit": "ng/mL",
+    "ref": "≤5",
+    "vals": [
+     1.4
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ca199",
+    "label": "CA19-9",
+    "unit": "U/mL",
+    "ref": "≤37",
+    "vals": [
+     10
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ca125",
+    "label": "CA125",
+    "unit": "U/mL",
+    "ref": "≤35",
+    "vals": [
+     9
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "sero": [
+   {
+    "k": "hbsag",
+    "label": "HBs Ag (B형간염 표면항원)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.41)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "antihbs",
+    "label": "Anti-HBs (B형간염 표면항체)",
+    "unit": "mIU/mL",
+    "ref": "≥10 양성",
+    "vals": [
+     "양성 (45.2)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hcv",
+    "label": "Anti-HCV (C형간염 항체)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.05)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "uprot",
+    "label": "요단백",
+    "unit": "",
+    "ref": "음성",
+    "vals": [
+     "음성"
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "text": [
+   {
+    "k": "egd",
+    "label": "위내시경",
+    "text": "만성 위축성 위염, 장상피화생 (전정부 및 체부). 조직검사: 장상피화생 확인 (완전형과 불완전형 혼재), 이형성 없음."
+   },
+   {
+    "k": "hp_direct",
+    "label": "헬리코박터 (CLO) 검사",
+    "text": "CLO 검사 양성."
+   },
+   {
+    "k": "colo",
+    "label": "대장내시경",
+    "text": "S상결장 0.6 cm 용종 1개, 횡행결장 0.4 cm 용종 1개 절제. 조직검사: 관상선종 2개, 고도 이형성 없음."
+   },
+   {
+    "k": "mammo",
+    "label": "유방촬영",
+    "text": "치밀유방 (C). 특이 소견 없음. BI-RADS 1."
+   },
+   {
+    "k": "dxa",
+    "label": "골밀도검사 (DXA)",
+    "text": "요추 T-score -2.6, 대퇴골 경부 T-score -2.1. 골다공증."
+   },
+   {
+    "k": "pap",
+    "label": "자궁경부세포검사",
+    "text": "Negative for intraepithelial lesion or malignancy."
+   },
+   {
+    "k": "abd_us",
+    "label": "복부초음파",
+    "text": "특이 소견 없음."
+   },
+   {
+    "k": "cxr",
+    "label": "흉부 X선",
+    "text": "특이 소견 없음."
+   }
+  ],
+  "past": [],
+  "summary": [
+   "위: 장상피화생 (전정부, 체부), 헬리코박터 양성. 제균 치료 후 1년 뒤 위내시경 권유.",
+   "대장 관상선종 2개 절제. 3~5년 후 대장내시경 권유.",
+   "골다공증 (요추 T-score -2.6): 내분비내과 진료 권유.",
+   "공복혈당장애 (공복혈당 104, 당화혈색소 5.9)."
+  ]
+ },
+ {
+  "id": "c04",
+  "name": "한지은",
+  "photo": false,
+  "style": "gc",
+  "sex": "F",
+  "birth": 1981,
+  "bm": 9,
+  "date": "2026-06-02",
+  "prior": [
+   "2024-06-11"
+  ],
+  "kind": "종합검진",
+  "meas": {
+   "height": 160,
+   "weight": 67.5,
+   "waist": 86,
+   "bp": "126/80"
+  },
+  "lab": [
+   {
+    "k": "hb",
+    "label": "혈색소 (Hb)",
+    "unit": "g/dL",
+    "ref": "12~16",
+    "vals": [
+     13.4
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "wbc",
+    "label": "백혈구 (WBC)",
+    "unit": "10³/µL",
+    "ref": "4~10",
+    "vals": [
+     6.6
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "plt",
+    "label": "혈소판 (PLT)",
+    "unit": "10³/µL",
+    "ref": "150~370",
+    "vals": [
+     288
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ast",
+    "label": "AST (SGOT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     24
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "alt",
+    "label": "ALT (SGPT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     31
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ggt",
+    "label": "감마지티피 (γ-GTP)",
+    "unit": "U/L",
+    "ref": "8~35",
+    "vals": [
+     28
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tc",
+    "label": "총콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤199",
+    "vals": [
+     252,
+     231
+    ],
+    "flags": [
+     "H",
+     "H"
+    ]
+   },
+   {
+    "k": "hdl",
+    "label": "HDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≥41",
+    "vals": [
+     41,
+     44
+    ],
+    "flags": [
+     "",
+     ""
+    ]
+   },
+   {
+    "k": "ldl",
+    "label": "LDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤129",
+    "vals": [
+     172,
+     158
+    ],
+    "flags": [
+     "H",
+     "H"
+    ]
+   },
+   {
+    "k": "tg",
+    "label": "중성지방",
+    "unit": "mg/dL",
+    "ref": "≤149",
+    "vals": [
+     210,
+     176
+    ],
+    "flags": [
+     "H",
+     "H"
+    ]
+   },
+   {
+    "k": "fpg",
+    "label": "공복혈당 (FBS)",
+    "unit": "mg/dL",
+    "ref": "70~99",
+    "vals": [
+     131,
+     109
+    ],
+    "flags": [
+     "H",
+     "H"
+    ]
+   },
+   {
+    "k": "a1c",
+    "label": "당화혈색소 (HbA1c)",
+    "unit": "%",
+    "ref": "4~5.6",
+    "vals": [
+     6.7,
+     6.1
+    ],
+    "flags": [
+     "H",
+     "H"
+    ]
+   },
+   {
+    "k": "cr",
+    "label": "크레아티닌",
+    "unit": "mg/dL",
+    "ref": "0.5~0.9",
+    "vals": [
+     0.66
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "egfr",
+    "label": "신사구체여과율 (eGFR)",
+    "unit": "mL/min/1.73m²",
+    "ref": "≥60",
+    "vals": [
+     104
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "uric",
+    "label": "요산",
+    "unit": "mg/dL",
+    "ref": "2.5~6.2",
+    "vals": [
+     5.1
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tsh",
+    "label": "TSH (갑상선자극호르몬)",
+    "unit": "µIU/mL",
+    "ref": "0.35~4.94",
+    "vals": [
+     1.6
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "tm": [
+   {
+    "k": "afp",
+    "label": "AFP",
+    "unit": "ng/mL",
+    "ref": "≤7",
+    "vals": [
+     1.9
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cea",
+    "label": "CEA",
+    "unit": "ng/mL",
+    "ref": "≤5",
+    "vals": [
+     1.2
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ca199",
+    "label": "CA19-9",
+    "unit": "U/mL",
+    "ref": "≤37",
+    "vals": [
+     14
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ca125",
+    "label": "CA125",
+    "unit": "U/mL",
+    "ref": "≤35",
+    "vals": [
+     18
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "sero": [
+   {
+    "k": "hbsag",
+    "label": "HBs Ag (B형간염 표면항원)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.29)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "antihbs",
+    "label": "Anti-HBs (B형간염 표면항체)",
+    "unit": "mIU/mL",
+    "ref": "≥10 양성",
+    "vals": [
+     "양성 (88.4)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hcv",
+    "label": "Anti-HCV (C형간염 항체)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.07)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hp_igg",
+    "label": "H. pylori IgG 항체",
+    "unit": "U/mL",
+    "ref": "<10 음성",
+    "vals": [
+     "음성 (3.1)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "uprot",
+    "label": "요단백",
+    "unit": "",
+    "ref": "음성",
+    "vals": [
+     "음성"
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "text": [
+   {
+    "k": "egd",
+    "label": "위내시경",
+    "text": "만성 표재성 위염. 조직검사 미시행."
+   },
+   {
+    "k": "mammo",
+    "label": "유방촬영",
+    "text": "산재성 섬유선 조직 (B). 양측 양성 석회화. BI-RADS 2."
+   },
+   {
+    "k": "pap",
+    "label": "자궁경부세포검사",
+    "text": "ASC-US (비정형 편평세포). HPV 고위험군 양성 (기타 고위험형, 16/18형 음성)."
+   },
+   {
+    "k": "abd_us",
+    "label": "복부초음파",
+    "text": "경도 지방간."
+   },
+   {
+    "k": "cxr",
+    "label": "흉부 X선",
+    "text": "특이 소견 없음."
+   }
+  ],
+  "past": [],
+  "summary": [
+   "당뇨병 의심 (공복혈당 131, 당화혈색소 6.7%): 내과 진료 권유.",
+   "고콜레스테롤혈증 (LDL 172).",
+   "자궁경부세포검사 ASC-US, HPV 고위험군 양성: 산부인과 진료 (질확대경) 권유."
+  ]
+ },
+ {
+  "id": "c05",
+  "name": "이준혁",
+  "photo": false,
+  "style": "gc",
+  "sex": "M",
+  "birth": 1988,
+  "bm": 11,
+  "date": "2025-11-07",
+  "prior": [],
+  "kind": "직장 종합검진",
+  "meas": {
+   "height": 175,
+   "weight": 75,
+   "waist": 84,
+   "bp": "128/82"
+  },
+  "lab": [
+   {
+    "k": "hb",
+    "label": "혈색소 (Hb)",
+    "unit": "g/dL",
+    "ref": "13~17",
+    "vals": [
+     15.6
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "wbc",
+    "label": "백혈구 (WBC)",
+    "unit": "10³/µL",
+    "ref": "4~10",
+    "vals": [
+     6
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "plt",
+    "label": "혈소판 (PLT)",
+    "unit": "10³/µL",
+    "ref": "150~370",
+    "vals": [
+     254
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ast",
+    "label": "AST (SGOT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     26
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "alt",
+    "label": "ALT (SGPT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     33
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ggt",
+    "label": "감마지티피 (γ-GTP)",
+    "unit": "U/L",
+    "ref": "11~63",
+    "vals": [
+     40
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tc",
+    "label": "총콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤199",
+    "vals": [
+     238
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "hdl",
+    "label": "HDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≥41",
+    "vals": [
+     49
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ldl",
+    "label": "LDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤129",
+    "vals": [
+     165
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "tg",
+    "label": "중성지방",
+    "unit": "mg/dL",
+    "ref": "≤149",
+    "vals": [
+     118
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "fpg",
+    "label": "공복혈당 (FBS)",
+    "unit": "mg/dL",
+    "ref": "70~99",
+    "vals": [
+     94
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "a1c",
+    "label": "당화혈색소 (HbA1c)",
+    "unit": "%",
+    "ref": "4~5.6",
+    "vals": [
+     5.4
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cr",
+    "label": "크레아티닌",
+    "unit": "mg/dL",
+    "ref": "0.7~1.2",
+    "vals": [
+     0.98
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "egfr",
+    "label": "신사구체여과율 (eGFR)",
+    "unit": "mL/min/1.73m²",
+    "ref": "≥60",
+    "vals": [
+     96
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "uric",
+    "label": "요산",
+    "unit": "mg/dL",
+    "ref": "3.4~7",
+    "vals": [
+     6.8
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tsh",
+    "label": "TSH (갑상선자극호르몬)",
+    "unit": "µIU/mL",
+    "ref": "0.35~4.94",
+    "vals": [
+     1.8
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "tm": [
+   {
+    "k": "afp",
+    "label": "AFP",
+    "unit": "ng/mL",
+    "ref": "≤7",
+    "vals": [
+     1.8
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cea",
+    "label": "CEA",
+    "unit": "ng/mL",
+    "ref": "≤5",
+    "vals": [
+     1.5
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ca199",
+    "label": "CA19-9",
+    "unit": "U/mL",
+    "ref": "≤37",
+    "vals": [
+     7
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "sero": [
+   {
+    "k": "hbsag",
+    "label": "HBs Ag (B형간염 표면항원)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.36)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "antihbs",
+    "label": "Anti-HBs (B형간염 표면항체)",
+    "unit": "mIU/mL",
+    "ref": "≥10 양성",
+    "vals": [
+     "음성 (2.1)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "uprot",
+    "label": "요단백",
+    "unit": "",
+    "ref": "음성",
+    "vals": [
+     "음성"
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "text": [
+   {
+    "k": "egd",
+    "label": "위내시경",
+    "text": "정상 위 점막. 조직검사 미시행."
+   },
+   {
+    "k": "abd_us",
+    "label": "복부초음파",
+    "text": "특이 소견 없음."
+   },
+   {
+    "k": "cxr",
+    "label": "흉부 X선",
+    "text": "특이 소견 없음."
+   },
+   {
+    "k": "ecg",
+    "label": "심전도",
+    "text": "정상 동리듬."
+   }
+  ],
+  "past": [],
+  "summary": [
+   "B형간염 항체 음성: 예방접종 권유.",
+   "고콜레스테롤혈증 (LDL 165): 식이 조절과 운동."
+  ]
+ },
+ {
+  "id": "c06",
+  "name": "김태식",
+  "photo": false,
+  "style": "gc",
+  "sex": "M",
+  "birth": 1956,
+  "bm": 1,
+  "date": "2026-04-14",
+  "prior": [],
+  "kind": "종합검진 (귀국 검진)",
+  "meas": {
+   "height": 166,
+   "weight": 64,
+   "waist": 87,
+   "bp": "138/84"
+  },
+  "lab": [
+   {
+    "k": "hb",
+    "label": "혈색소 (Hb)",
+    "unit": "g/dL",
+    "ref": "13~17",
+    "vals": [
+     14.1
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "wbc",
+    "label": "백혈구 (WBC)",
+    "unit": "10³/µL",
+    "ref": "4~10",
+    "vals": [
+     8.2
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "plt",
+    "label": "혈소판 (PLT)",
+    "unit": "10³/µL",
+    "ref": "150~370",
+    "vals": [
+     214
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ast",
+    "label": "AST (SGOT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     25
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "alt",
+    "label": "ALT (SGPT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     21
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ggt",
+    "label": "감마지티피 (γ-GTP)",
+    "unit": "U/L",
+    "ref": "11~63",
+    "vals": [
+     44
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tc",
+    "label": "총콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤199",
+    "vals": [
+     188
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hdl",
+    "label": "HDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≥41",
+    "vals": [
+     46
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ldl",
+    "label": "LDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤129",
+    "vals": [
+     112
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tg",
+    "label": "중성지방",
+    "unit": "mg/dL",
+    "ref": "≤149",
+    "vals": [
+     150
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "fpg",
+    "label": "공복혈당 (FBS)",
+    "unit": "mg/dL",
+    "ref": "70~99",
+    "vals": [
+     108
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "a1c",
+    "label": "당화혈색소 (HbA1c)",
+    "unit": "%",
+    "ref": "4~5.6",
+    "vals": [
+     6.1
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "cr",
+    "label": "크레아티닌",
+    "unit": "mg/dL",
+    "ref": "0.7~1.2",
+    "vals": [
+     1.02
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "egfr",
+    "label": "신사구체여과율 (eGFR)",
+    "unit": "mL/min/1.73m²",
+    "ref": "≥60",
+    "vals": [
+     74
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "uric",
+    "label": "요산",
+    "unit": "mg/dL",
+    "ref": "3.4~7",
+    "vals": [
+     5.9
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tsh",
+    "label": "TSH (갑상선자극호르몬)",
+    "unit": "µIU/mL",
+    "ref": "0.35~4.94",
+    "vals": [
+     3.1
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "tm": [
+   {
+    "k": "afp",
+    "label": "AFP",
+    "unit": "ng/mL",
+    "ref": "≤7",
+    "vals": [
+     3
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cea",
+    "label": "CEA",
+    "unit": "ng/mL",
+    "ref": "≤5",
+    "vals": [
+     3.8
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ca199",
+    "label": "CA19-9",
+    "unit": "U/mL",
+    "ref": "≤37",
+    "vals": [
+     12
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "psa",
+    "label": "PSA",
+    "unit": "ng/mL",
+    "ref": "≤4",
+    "vals": [
+     5.8
+    ],
+    "flags": [
+     "H"
+    ]
+   }
+  ],
+  "sero": [
+   {
+    "k": "hbsag",
+    "label": "HBs Ag (B형간염 표면항원)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.44)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "antihbs",
+    "label": "Anti-HBs (B형간염 표면항체)",
+    "unit": "mIU/mL",
+    "ref": "≥10 양성",
+    "vals": [
+     "양성 (31.0)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "antihbc",
+    "label": "Anti-HBc (B형간염 코어항체)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "양성 (8.20)"
+    ],
+    "flags": [
+     "P"
+    ]
+   },
+   {
+    "k": "hcv",
+    "label": "Anti-HCV (C형간염 항체)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.12)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "uprot",
+    "label": "요단백",
+    "unit": "",
+    "ref": "음성",
+    "vals": [
+     "음성"
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "text": [
+   {
+    "k": "fit",
+    "label": "분변잠혈검사 (FIT)",
+    "text": "양성."
+   },
+   {
+    "k": "ldct",
+    "label": "저선량 흉부 CT",
+    "text": "우상엽 5 mm 고형 결절, Lung-RADS 2. 경도 폐기종. 12개월 후 저선량 CT 권유."
+   },
+   {
+    "k": "egd",
+    "label": "위내시경",
+    "text": "만성 위축성 위염 (전정부). 조직검사 미시행."
+   },
+   {
+    "k": "abd_us",
+    "label": "복부초음파",
+    "text": "좌신장 낭종 1.2 cm. 그 외 특이 소견 없음."
+   },
+   {
+    "k": "ecg",
+    "label": "심전도",
+    "text": "1도 방실차단."
+   }
+  ],
+  "past": [],
+  "summary": [
+   "분변잠혈 양성: 대장내시경 권유.",
+   "PSA 5.8 상승: 비뇨의학과 진료 권유.",
+   "흉부 CT 우상엽 5 mm 결절 (Lung-RADS 2): 1년 후 추적 CT. 금연 권유.",
+   "공복혈당장애, 당화혈색소 6.1%."
+  ]
+ },
+ {
+  "id": "c07",
+  "name": "응우옌 티 란",
+  "photo": false,
+  "style": "gc",
+  "sex": "F",
+  "birth": 1968,
+  "bm": 5,
+  "date": "2021-10-26",
+  "prior": [],
+  "kind": "국가건강검진 + 암검진",
+  "meas": {
+   "height": 152,
+   "weight": 49,
+   "waist": 74,
+   "bp": "118/72"
+  },
+  "lab": [
+   {
+    "k": "hb",
+    "label": "혈색소 (Hb)",
+    "unit": "g/dL",
+    "ref": "12~16",
+    "vals": [
+     12.4
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "plt",
+    "label": "혈소판 (PLT)",
+    "unit": "10³/µL",
+    "ref": "150~370",
+    "vals": [
+     221
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ast",
+    "label": "AST (SGOT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     33
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "alt",
+    "label": "ALT (SGPT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     29
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ggt",
+    "label": "감마지티피 (γ-GTP)",
+    "unit": "U/L",
+    "ref": "8~35",
+    "vals": [
+     21
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tc",
+    "label": "총콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤199",
+    "vals": [
+     192
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hdl",
+    "label": "HDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≥41",
+    "vals": [
+     57
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ldl",
+    "label": "LDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤129",
+    "vals": [
+     118
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tg",
+    "label": "중성지방",
+    "unit": "mg/dL",
+    "ref": "≤149",
+    "vals": [
+     86
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "fpg",
+    "label": "공복혈당 (FBS)",
+    "unit": "mg/dL",
+    "ref": "70~99",
+    "vals": [
+     93
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "a1c",
+    "label": "당화혈색소 (HbA1c)",
+    "unit": "%",
+    "ref": "4~5.6",
+    "vals": [
+     5.6
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cr",
+    "label": "크레아티닌",
+    "unit": "mg/dL",
+    "ref": "0.5~0.9",
+    "vals": [
+     0.62
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "egfr",
+    "label": "신사구체여과율 (eGFR)",
+    "unit": "mL/min/1.73m²",
+    "ref": "≥60",
+    "vals": [
+     99
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "tm": [],
+  "sero": [
+   {
+    "k": "hbsag",
+    "label": "HBs Ag (B형간염 표면항원)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.30)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "antihbs",
+    "label": "Anti-HBs (B형간염 표면항체)",
+    "unit": "mIU/mL",
+    "ref": "≥10 양성",
+    "vals": [
+     "음성 (1.4)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hcv",
+    "label": "Anti-HCV (C형간염 항체)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "양성 (11.62)"
+    ],
+    "flags": [
+     "P"
+    ]
+   },
+   {
+    "k": "hp_igg",
+    "label": "H. pylori IgG 항체",
+    "unit": "U/mL",
+    "ref": "<10 음성",
+    "vals": [
+     "양성 (48.0)"
+    ],
+    "flags": [
+     "P"
+    ]
+   },
+   {
+    "k": "uprot",
+    "label": "요단백",
+    "unit": "",
+    "ref": "음성",
+    "vals": [
+     "음성"
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "text": [
+   {
+    "k": "egd",
+    "label": "위내시경",
+    "text": "만성 표재성 위염. 조직검사 미시행."
+   },
+   {
+    "k": "mammo",
+    "label": "유방촬영",
+    "text": "특이 소견 없음. BI-RADS 1."
+   },
+   {
+    "k": "pap",
+    "label": "자궁경부세포검사",
+    "text": "정상 (NILM)."
+   }
+  ],
+  "past": [],
+  "summary": [
+   "C형간염 항체 양성: 소화기내과 진료와 HCV RNA 검사 권유.",
+   "헬리코박터 항체 양성.",
+   "B형간염 항체 음성: 예방접종 권유."
+  ]
+ },
+ {
+  "id": "c08",
+  "name": "오하린",
+  "photo": false,
+  "style": "gc",
+  "sex": "F",
+  "birth": 1997,
+  "bm": 3,
+  "date": "2025-08-21",
+  "prior": [],
+  "kind": "직장 종합검진",
+  "meas": {
+   "height": 165,
+   "weight": 56.6,
+   "waist": 68,
+   "bp": "108/70"
+  },
+  "lab": [
+   {
+    "k": "hb",
+    "label": "혈색소 (Hb)",
+    "unit": "g/dL",
+    "ref": "12~16",
+    "vals": [
+     13.5
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "wbc",
+    "label": "백혈구 (WBC)",
+    "unit": "10³/µL",
+    "ref": "4~10",
+    "vals": [
+     5.5
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "plt",
+    "label": "혈소판 (PLT)",
+    "unit": "10³/µL",
+    "ref": "150~370",
+    "vals": [
+     262
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ast",
+    "label": "AST (SGOT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     17
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "alt",
+    "label": "ALT (SGPT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     11
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ggt",
+    "label": "감마지티피 (γ-GTP)",
+    "unit": "U/L",
+    "ref": "8~35",
+    "vals": [
+     13
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tc",
+    "label": "총콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤199",
+    "vals": [
+     176
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hdl",
+    "label": "HDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≥41",
+    "vals": [
+     68
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ldl",
+    "label": "LDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤129",
+    "vals": [
+     96
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tg",
+    "label": "중성지방",
+    "unit": "mg/dL",
+    "ref": "≤149",
+    "vals": [
+     62
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "fpg",
+    "label": "공복혈당 (FBS)",
+    "unit": "mg/dL",
+    "ref": "70~99",
+    "vals": [
+     86
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "a1c",
+    "label": "당화혈색소 (HbA1c)",
+    "unit": "%",
+    "ref": "4~5.6",
+    "vals": [
+     5.2
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cr",
+    "label": "크레아티닌",
+    "unit": "mg/dL",
+    "ref": "0.5~0.9",
+    "vals": [
+     0.7
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "egfr",
+    "label": "신사구체여과율 (eGFR)",
+    "unit": "mL/min/1.73m²",
+    "ref": "≥60",
+    "vals": [
+     115
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "uric",
+    "label": "요산",
+    "unit": "mg/dL",
+    "ref": "2.5~6.2",
+    "vals": [
+     3.9
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tsh",
+    "label": "TSH (갑상선자극호르몬)",
+    "unit": "µIU/mL",
+    "ref": "0.35~4.94",
+    "vals": [
+     2
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "tm": [
+   {
+    "k": "afp",
+    "label": "AFP",
+    "unit": "ng/mL",
+    "ref": "≤7",
+    "vals": [
+     1.7
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cea",
+    "label": "CEA",
+    "unit": "ng/mL",
+    "ref": "≤5",
+    "vals": [
+     0.8
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ca199",
+    "label": "CA19-9",
+    "unit": "U/mL",
+    "ref": "≤37",
+    "vals": [
+     5
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ca125",
+    "label": "CA125",
+    "unit": "U/mL",
+    "ref": "≤35",
+    "vals": [
+     16
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "sero": [
+   {
+    "k": "hbsag",
+    "label": "HBs Ag (B형간염 표면항원)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.31)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "antihbs",
+    "label": "Anti-HBs (B형간염 표면항체)",
+    "unit": "mIU/mL",
+    "ref": "≥10 양성",
+    "vals": [
+     "양성 (112.5)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hcv",
+    "label": "Anti-HCV (C형간염 항체)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.06)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "uprot",
+    "label": "요단백",
+    "unit": "",
+    "ref": "음성",
+    "vals": [
+     "음성"
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "text": [
+   {
+    "k": "egd",
+    "label": "위내시경",
+    "text": "정상 위 점막."
+   },
+   {
+    "k": "pap",
+    "label": "자궁경부세포검사",
+    "text": "Negative for intraepithelial lesion or malignancy."
+   },
+   {
+    "k": "abd_us",
+    "label": "복부초음파",
+    "text": "특이 소견 없음."
+   },
+   {
+    "k": "thy_us",
+    "label": "갑상선초음파",
+    "text": "특이 소견 없음."
+   },
+   {
+    "k": "cxr",
+    "label": "흉부 X선",
+    "text": "특이 소견 없음."
+   }
+  ],
+  "past": [],
+  "summary": [
+   "특이 소견 없음. 1~2년마다 정기 검진 권유."
+  ]
+ },
+ {
+  "id": "c09",
+  "name": "강동현",
+  "photo": false,
+  "style": "gc",
+  "sex": "M",
+  "birth": 1979,
+  "bm": 8,
+  "date": "2025-10-15",
+  "prior": [],
+  "kind": "대학병원 종합검진",
+  "meas": {
+   "height": 178,
+   "weight": 79,
+   "waist": 89,
+   "bp": "124/80"
+  },
+  "lab": [
+   {
+    "k": "hb",
+    "label": "혈색소 (Hb)",
+    "unit": "g/dL",
+    "ref": "13~17",
+    "vals": [
+     15
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "plt",
+    "label": "혈소판 (PLT)",
+    "unit": "10³/µL",
+    "ref": "150~370",
+    "vals": [
+     233
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ast",
+    "label": "AST (SGOT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     24
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "alt",
+    "label": "ALT (SGPT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     29
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ggt",
+    "label": "감마지티피 (γ-GTP)",
+    "unit": "U/L",
+    "ref": "11~63",
+    "vals": [
+     35
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tc",
+    "label": "총콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤199",
+    "vals": [
+     201
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "hdl",
+    "label": "HDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≥41",
+    "vals": [
+     47
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ldl",
+    "label": "LDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤129",
+    "vals": [
+     126
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tg",
+    "label": "중성지방",
+    "unit": "mg/dL",
+    "ref": "≤149",
+    "vals": [
+     139
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "fpg",
+    "label": "공복혈당 (FBS)",
+    "unit": "mg/dL",
+    "ref": "70~99",
+    "vals": [
+     99
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "a1c",
+    "label": "당화혈색소 (HbA1c)",
+    "unit": "%",
+    "ref": "4~5.6",
+    "vals": [
+     5.6
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cr",
+    "label": "크레아티닌",
+    "unit": "mg/dL",
+    "ref": "0.7~1.2",
+    "vals": [
+     1
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "egfr",
+    "label": "신사구체여과율 (eGFR)",
+    "unit": "mL/min/1.73m²",
+    "ref": "≥60",
+    "vals": [
+     91
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "tm": [
+   {
+    "k": "afp",
+    "label": "AFP",
+    "unit": "ng/mL",
+    "ref": "≤7",
+    "vals": [
+     2.2
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cea",
+    "label": "CEA",
+    "unit": "ng/mL",
+    "ref": "≤5",
+    "vals": [
+     2
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ca199",
+    "label": "CA19-9",
+    "unit": "U/mL",
+    "ref": "≤37",
+    "vals": [
+     8
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "sero": [
+   {
+    "k": "hbsag",
+    "label": "HBs Ag (B형간염 표면항원)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.27)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "antihbs",
+    "label": "Anti-HBs (B형간염 표면항체)",
+    "unit": "mIU/mL",
+    "ref": "≥10 양성",
+    "vals": [
+     "양성 (62.0)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hcv",
+    "label": "Anti-HCV (C형간염 항체)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.10)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "uprot",
+    "label": "요단백",
+    "unit": "",
+    "ref": "음성",
+    "vals": [
+     "음성"
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "text": [
+   {
+    "k": "egd",
+    "label": "위내시경",
+    "text": "2025년 4월 위 전정부 1.2 cm 저도 이형성 선종, 내시경 점막하 박리술(ESD) 완전 절제. 이번 검사: ESD 반흔, 재발 소견 없음. 1년 후 추적 위내시경 권유."
+   },
+   {
+    "k": "hp_direct",
+    "label": "헬리코박터 (CLO) 검사",
+    "text": "제균 치료 후 요소호기검사 음성."
+   },
+   {
+    "k": "colo",
+    "label": "대장내시경",
+    "text": "정상. 용종 없음."
+   },
+   {
+    "k": "abd_us",
+    "label": "복부초음파",
+    "text": "특이 소견 없음."
+   },
+   {
+    "k": "cxr",
+    "label": "흉부 X선",
+    "text": "특이 소견 없음."
+   }
+  ],
+  "past": [],
+  "summary": [
+   "위 선종 ESD 후 6개월 추적: 재발 없음. 1년 후 위내시경.",
+   "헬리코박터 제균 확인.",
+   "대장내시경 정상."
+  ]
+ },
+ {
+  "id": "c10",
+  "name": "윤복희",
+  "photo": true,
+  "style": "gc",
+  "sex": "F",
+  "birth": 1960,
+  "bm": 10,
+  "date": "2026-08-05",
+  "prior": [],
+  "kind": "종합검진 (귀국 검진)",
+  "meas": {
+   "height": 157,
+   "weight": 55,
+   "waist": 79,
+   "bp": "122/74"
+  },
+  "lab": [
+   {
+    "k": "hb",
+    "label": "혈색소 (Hb)",
+    "unit": "g/dL",
+    "ref": "12~16",
+    "vals": [
+     9.8
+    ],
+    "flags": [
+     "L"
+    ]
+   },
+   {
+    "k": "mcv",
+    "label": "평균적혈구용적 (MCV)",
+    "unit": "fL",
+    "ref": "80~100",
+    "vals": [
+     71
+    ],
+    "flags": [
+     "L"
+    ]
+   },
+   {
+    "k": "ferritin",
+    "label": "페리틴 (Ferritin)",
+    "unit": "ng/mL",
+    "ref": "13~150",
+    "vals": [
+     6
+    ],
+    "flags": [
+     "L"
+    ]
+   },
+   {
+    "k": "wbc",
+    "label": "백혈구 (WBC)",
+    "unit": "10³/µL",
+    "ref": "4~10",
+    "vals": [
+     6.1
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "plt",
+    "label": "혈소판 (PLT)",
+    "unit": "10³/µL",
+    "ref": "150~370",
+    "vals": [
+     412
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "ast",
+    "label": "AST (SGOT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     19
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "alt",
+    "label": "ALT (SGPT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     14
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ggt",
+    "label": "감마지티피 (γ-GTP)",
+    "unit": "U/L",
+    "ref": "8~35",
+    "vals": [
+     16
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tc",
+    "label": "총콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤199",
+    "vals": [
+     189
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hdl",
+    "label": "HDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≥41",
+    "vals": [
+     61
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ldl",
+    "label": "LDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤129",
+    "vals": [
+     104
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tg",
+    "label": "중성지방",
+    "unit": "mg/dL",
+    "ref": "≤149",
+    "vals": [
+     92
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "fpg",
+    "label": "공복혈당 (FBS)",
+    "unit": "mg/dL",
+    "ref": "70~99",
+    "vals": [
+     96
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "a1c",
+    "label": "당화혈색소 (HbA1c)",
+    "unit": "%",
+    "ref": "4~5.6",
+    "vals": [
+     5.5
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cr",
+    "label": "크레아티닌",
+    "unit": "mg/dL",
+    "ref": "0.5~0.9",
+    "vals": [
+     0.64
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "egfr",
+    "label": "신사구체여과율 (eGFR)",
+    "unit": "mL/min/1.73m²",
+    "ref": "≥60",
+    "vals": [
+     92
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tsh",
+    "label": "TSH (갑상선자극호르몬)",
+    "unit": "µIU/mL",
+    "ref": "0.35~4.94",
+    "vals": [
+     2.2
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "tm": [
+   {
+    "k": "afp",
+    "label": "AFP",
+    "unit": "ng/mL",
+    "ref": "≤7",
+    "vals": [
+     2.6
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cea",
+    "label": "CEA",
+    "unit": "ng/mL",
+    "ref": "≤5",
+    "vals": [
+     1.7
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ca199",
+    "label": "CA19-9",
+    "unit": "U/mL",
+    "ref": "≤37",
+    "vals": [
+     9
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ca125",
+    "label": "CA125",
+    "unit": "U/mL",
+    "ref": "≤35",
+    "vals": [
+     11
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "sero": [
+   {
+    "k": "hbsag",
+    "label": "HBs Ag (B형간염 표면항원)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.33)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "antihbs",
+    "label": "Anti-HBs (B형간염 표면항체)",
+    "unit": "mIU/mL",
+    "ref": "≥10 양성",
+    "vals": [
+     "양성 (24.0)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hcv",
+    "label": "Anti-HCV (C형간염 항체)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.09)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "uprot",
+    "label": "요단백",
+    "unit": "",
+    "ref": "음성",
+    "vals": [
+     "음성"
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "text": [
+   {
+    "k": "egd",
+    "label": "위내시경",
+    "text": "만성 표재성 위염. 조직검사 미시행."
+   },
+   {
+    "k": "mammo",
+    "label": "유방촬영",
+    "text": "특이 소견 없음. BI-RADS 2 (양성 석회화)."
+   },
+   {
+    "k": "dxa",
+    "label": "골밀도검사 (DXA)",
+    "text": "요추 T-score -1.8. 골감소증."
+   },
+   {
+    "k": "abd_us",
+    "label": "복부초음파",
+    "text": "특이 소견 없음."
+   }
+  ],
+  "past": [
+   {
+    "k": "colo",
+    "label": "대장내시경",
+    "date": "2018-05-09",
+    "text": "정상. 용종 없음."
+   }
+  ],
+  "summary": [
+   "철결핍성 빈혈 (혈색소 9.8, 페리틴 6): 소화기내과 진료 (위, 대장 내시경) 권유.",
+   "골감소증."
+  ]
+ },
+ {
+  "id": "c11",
+  "name": "서병철",
+  "photo": false,
+  "style": "gc",
+  "sex": "M",
+  "birth": 1971,
+  "bm": 6,
+  "date": "2026-02-12",
+  "prior": [],
+  "kind": "종합검진",
+  "meas": {
+   "height": 170,
+   "weight": 78,
+   "waist": 95,
+   "bp": "152/96"
+  },
+  "lab": [
+   {
+    "k": "hb",
+    "label": "혈색소 (Hb)",
+    "unit": "g/dL",
+    "ref": "13~17",
+    "vals": [
+     14.6
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "plt",
+    "label": "혈소판 (PLT)",
+    "unit": "10³/µL",
+    "ref": "150~370",
+    "vals": [
+     226
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ast",
+    "label": "AST (SGOT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     28
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "alt",
+    "label": "ALT (SGPT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     34
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ggt",
+    "label": "감마지티피 (γ-GTP)",
+    "unit": "U/L",
+    "ref": "11~63",
+    "vals": [
+     58
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tc",
+    "label": "총콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤199",
+    "vals": [
+     220
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "hdl",
+    "label": "HDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≥41",
+    "vals": [
+     38
+    ],
+    "flags": [
+     "L"
+    ]
+   },
+   {
+    "k": "ldl",
+    "label": "LDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤129",
+    "vals": [
+     142
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "tg",
+    "label": "중성지방",
+    "unit": "mg/dL",
+    "ref": "≤149",
+    "vals": [
+     260
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "fpg",
+    "label": "공복혈당 (FBS)",
+    "unit": "mg/dL",
+    "ref": "70~99",
+    "vals": [
+     118
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "a1c",
+    "label": "당화혈색소 (HbA1c)",
+    "unit": "%",
+    "ref": "4~5.6",
+    "vals": [
+     6.2
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "cr",
+    "label": "크레아티닌",
+    "unit": "mg/dL",
+    "ref": "0.7~1.2",
+    "vals": [
+     1.42
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "egfr",
+    "label": "신사구체여과율 (eGFR)",
+    "unit": "mL/min/1.73m²",
+    "ref": "≥60",
+    "vals": [
+     52
+    ],
+    "flags": [
+     "L"
+    ]
+   },
+   {
+    "k": "uric",
+    "label": "요산",
+    "unit": "mg/dL",
+    "ref": "3.4~7",
+    "vals": [
+     8.4
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "tsh",
+    "label": "TSH (갑상선자극호르몬)",
+    "unit": "µIU/mL",
+    "ref": "0.35~4.94",
+    "vals": [
+     1.4
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "tm": [
+   {
+    "k": "afp",
+    "label": "AFP",
+    "unit": "ng/mL",
+    "ref": "≤7",
+    "vals": [
+     2.4
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cea",
+    "label": "CEA",
+    "unit": "ng/mL",
+    "ref": "≤5",
+    "vals": [
+     2.2
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ca199",
+    "label": "CA19-9",
+    "unit": "U/mL",
+    "ref": "≤37",
+    "vals": [
+     13
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "psa",
+    "label": "PSA",
+    "unit": "ng/mL",
+    "ref": "≤4",
+    "vals": [
+     1.1
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "sero": [
+   {
+    "k": "hbsag",
+    "label": "HBs Ag (B형간염 표면항원)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.25)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "antihbs",
+    "label": "Anti-HBs (B형간염 표면항체)",
+    "unit": "mIU/mL",
+    "ref": "≥10 양성",
+    "vals": [
+     "양성 (16.0)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hcv",
+    "label": "Anti-HCV (C형간염 항체)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.04)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "uprot",
+    "label": "요단백",
+    "unit": "",
+    "ref": "음성",
+    "vals": [
+     "양성 (2+)"
+    ],
+    "flags": [
+     "P"
+    ]
+   }
+  ],
+  "text": [
+   {
+    "k": "egd",
+    "label": "위내시경",
+    "text": "만성 표재성 위염. 조직검사 미시행."
+   },
+   {
+    "k": "abd_us",
+    "label": "복부초음파",
+    "text": "경도 지방간. 양측 신장 크기 정상."
+   },
+   {
+    "k": "cxr",
+    "label": "흉부 X선",
+    "text": "특이 소견 없음."
+   },
+   {
+    "k": "ecg",
+    "label": "심전도",
+    "text": "좌심실 비대 의심."
+   }
+  ],
+  "past": [
+   {
+    "k": "colo",
+    "label": "대장내시경",
+    "date": "2022-03-17",
+    "text": "정상. 용종 없음."
+   }
+  ],
+  "summary": [
+   "고혈압 의심 (152/96): 내과 진료.",
+   "신기능 저하 (eGFR 52), 단백뇨 2+: 신장내과 진료 권유.",
+   "공복혈당장애, 고중성지방혈증, 고요산혈증."
+  ]
+ },
+ {
+  "id": "c12",
+  "name": "문소라",
+  "photo": false,
+  "style": "gc",
+  "sex": "F",
+  "birth": 1985,
+  "bm": 12,
+  "date": "2026-07-08",
+  "prior": [],
+  "kind": "종합검진 (여성 정밀)",
+  "meas": {
+   "height": 162,
+   "weight": 54,
+   "waist": 70,
+   "bp": "112/72"
+  },
+  "lab": [
+   {
+    "k": "hb",
+    "label": "혈색소 (Hb)",
+    "unit": "g/dL",
+    "ref": "12~16",
+    "vals": [
+     12.9
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "plt",
+    "label": "혈소판 (PLT)",
+    "unit": "10³/µL",
+    "ref": "150~370",
+    "vals": [
+     255
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ast",
+    "label": "AST (SGOT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     19
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "alt",
+    "label": "ALT (SGPT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     15
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ggt",
+    "label": "감마지티피 (γ-GTP)",
+    "unit": "U/L",
+    "ref": "8~35",
+    "vals": [
+     14
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tc",
+    "label": "총콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤199",
+    "vals": [
+     184
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hdl",
+    "label": "HDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≥41",
+    "vals": [
+     66
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ldl",
+    "label": "LDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤129",
+    "vals": [
+     102
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tg",
+    "label": "중성지방",
+    "unit": "mg/dL",
+    "ref": "≤149",
+    "vals": [
+     71
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "fpg",
+    "label": "공복혈당 (FBS)",
+    "unit": "mg/dL",
+    "ref": "70~99",
+    "vals": [
+     88
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "a1c",
+    "label": "당화혈색소 (HbA1c)",
+    "unit": "%",
+    "ref": "4~5.6",
+    "vals": [
+     5.3
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cr",
+    "label": "크레아티닌",
+    "unit": "mg/dL",
+    "ref": "0.5~0.9",
+    "vals": [
+     0.69
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "egfr",
+    "label": "신사구체여과율 (eGFR)",
+    "unit": "mL/min/1.73m²",
+    "ref": "≥60",
+    "vals": [
+     108
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tsh",
+    "label": "TSH (갑상선자극호르몬)",
+    "unit": "µIU/mL",
+    "ref": "0.35~4.94",
+    "vals": [
+     2.1
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "tm": [
+   {
+    "k": "afp",
+    "label": "AFP",
+    "unit": "ng/mL",
+    "ref": "≤7",
+    "vals": [
+     1.5
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cea",
+    "label": "CEA",
+    "unit": "ng/mL",
+    "ref": "≤5",
+    "vals": [
+     0.7
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ca199",
+    "label": "CA19-9",
+    "unit": "U/mL",
+    "ref": "≤37",
+    "vals": [
+     7
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ca125",
+    "label": "CA125",
+    "unit": "U/mL",
+    "ref": "≤35",
+    "vals": [
+     15
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "sero": [
+   {
+    "k": "hbsag",
+    "label": "HBs Ag (B형간염 표면항원)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.28)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "antihbs",
+    "label": "Anti-HBs (B형간염 표면항체)",
+    "unit": "mIU/mL",
+    "ref": "≥10 양성",
+    "vals": [
+     "양성 (54.1)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hcv",
+    "label": "Anti-HCV (C형간염 항체)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.06)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "uprot",
+    "label": "요단백",
+    "unit": "",
+    "ref": "음성",
+    "vals": [
+     "음성"
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "text": [
+   {
+    "k": "breast_us",
+    "label": "유방초음파",
+    "text": "좌측 2시 방향 1.4 cm 불규칙한 경계의 저에코 종괴, BI-RADS 4A. 조직검사 권유."
+   },
+   {
+    "k": "mammo",
+    "label": "유방촬영",
+    "text": "극치밀유방 (D). 좌측 상외측 비대칭 음영. BI-RADS 0, 추가 검사 필요."
+   },
+   {
+    "k": "thy_us",
+    "label": "갑상선초음파",
+    "text": "우엽 1.2 cm 저에코 고형 결절, 미세석회화 동반. K-TIRADS 4. 세침흡인검사 권유."
+   },
+   {
+    "k": "pap",
+    "label": "자궁경부세포검사",
+    "text": "Negative for intraepithelial lesion or malignancy."
+   },
+   {
+    "k": "egd",
+    "label": "위내시경",
+    "text": "정상 위 점막."
+   },
+   {
+    "k": "abd_us",
+    "label": "복부초음파",
+    "text": "특이 소견 없음."
+   }
+  ],
+  "past": [],
+  "summary": [
+   "좌측 유방 1.4 cm 종괴 (BI-RADS 4A): 유방외과 진료, 조직검사 권유.",
+   "갑상선 우엽 결절 1.2 cm (K-TIRADS 4): 세침흡인검사 권유."
+  ]
+ },
+ {
+  "id": "c13",
+  "name": "장말순",
+  "photo": false,
+  "style": "gc",
+  "sex": "F",
+  "birth": 1952,
+  "bm": 2,
+  "date": "2025-05-13",
+  "prior": [],
+  "kind": "종합검진 (귀국 검진)",
+  "meas": {
+   "height": 150,
+   "weight": 52,
+   "waist": 80,
+   "bp": "132/78"
+  },
+  "lab": [
+   {
+    "k": "hb",
+    "label": "혈색소 (Hb)",
+    "unit": "g/dL",
+    "ref": "12~16",
+    "vals": [
+     12.3
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "plt",
+    "label": "혈소판 (PLT)",
+    "unit": "10³/µL",
+    "ref": "150~370",
+    "vals": [
+     208
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ast",
+    "label": "AST (SGOT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     23
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "alt",
+    "label": "ALT (SGPT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     18
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ggt",
+    "label": "감마지티피 (γ-GTP)",
+    "unit": "U/L",
+    "ref": "8~35",
+    "vals": [
+     17
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tc",
+    "label": "총콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤199",
+    "vals": [
+     207
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "hdl",
+    "label": "HDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≥41",
+    "vals": [
+     59
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ldl",
+    "label": "LDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤129",
+    "vals": [
+     121
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tg",
+    "label": "중성지방",
+    "unit": "mg/dL",
+    "ref": "≤149",
+    "vals": [
+     133
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "fpg",
+    "label": "공복혈당 (FBS)",
+    "unit": "mg/dL",
+    "ref": "70~99",
+    "vals": [
+     101
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "a1c",
+    "label": "당화혈색소 (HbA1c)",
+    "unit": "%",
+    "ref": "4~5.6",
+    "vals": [
+     5.8
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "cr",
+    "label": "크레아티닌",
+    "unit": "mg/dL",
+    "ref": "0.5~0.9",
+    "vals": [
+     0.81
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "egfr",
+    "label": "신사구체여과율 (eGFR)",
+    "unit": "mL/min/1.73m²",
+    "ref": "≥60",
+    "vals": [
+     69
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tsh",
+    "label": "TSH (갑상선자극호르몬)",
+    "unit": "µIU/mL",
+    "ref": "0.35~4.94",
+    "vals": [
+     6.8
+    ],
+    "flags": [
+     "H"
+    ]
+   }
+  ],
+  "tm": [
+   {
+    "k": "afp",
+    "label": "AFP",
+    "unit": "ng/mL",
+    "ref": "≤7",
+    "vals": [
+     2.9
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cea",
+    "label": "CEA",
+    "unit": "ng/mL",
+    "ref": "≤5",
+    "vals": [
+     2.4
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ca199",
+    "label": "CA19-9",
+    "unit": "U/mL",
+    "ref": "≤37",
+    "vals": [
+     15
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ca125",
+    "label": "CA125",
+    "unit": "U/mL",
+    "ref": "≤35",
+    "vals": [
+     8
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "sero": [
+   {
+    "k": "hbsag",
+    "label": "HBs Ag (B형간염 표면항원)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.37)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "antihbs",
+    "label": "Anti-HBs (B형간염 표면항체)",
+    "unit": "mIU/mL",
+    "ref": "≥10 양성",
+    "vals": [
+     "음성 (5.2)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hcv",
+    "label": "Anti-HCV (C형간염 항체)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.08)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "uprot",
+    "label": "요단백",
+    "unit": "",
+    "ref": "음성",
+    "vals": [
+     "음성"
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "text": [
+   {
+    "k": "egd",
+    "label": "위내시경",
+    "text": "만성 위축성 위염 (전정부). 조직검사 미시행."
+   },
+   {
+    "k": "mammo",
+    "label": "유방촬영",
+    "text": "지방형 유방 (A). BI-RADS 2."
+   },
+   {
+    "k": "dxa",
+    "label": "골밀도검사 (DXA)",
+    "text": "요추 T-score -2.0, 대퇴골 경부 T-score -1.9. 골감소증."
+   },
+   {
+    "k": "abd_us",
+    "label": "복부초음파",
+    "text": "담낭 결석 0.8 cm."
+   },
+   {
+    "k": "cxr",
+    "label": "흉부 X선",
+    "text": "대동맥 경화."
+   }
+  ],
+  "past": [
+   {
+    "k": "colo",
+    "label": "대장내시경",
+    "date": "2019-06-20",
+    "text": "정상. 용종 없음."
+   }
+  ],
+  "summary": [
+   "갑상선자극호르몬 경도 상승 (6.8): 3개월 후 재검.",
+   "골감소증.",
+   "공복혈당장애 (당화혈색소 5.8)."
+  ]
+ },
+ {
+  "id": "c14",
+  "name": "왕리",
+  "photo": false,
+  "style": "gc",
+  "sex": "M",
+  "birth": 1993,
+  "bm": 4,
+  "date": "2024-05-22",
+  "prior": [],
+  "kind": "직장 일반검진 + 간기능 정밀",
+  "meas": {
+   "height": 174,
+   "weight": 68,
+   "waist": 81,
+   "bp": "122/78"
+  },
+  "lab": [
+   {
+    "k": "hb",
+    "label": "혈색소 (Hb)",
+    "unit": "g/dL",
+    "ref": "13~17",
+    "vals": [
+     15.4
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "plt",
+    "label": "혈소판 (PLT)",
+    "unit": "10³/µL",
+    "ref": "150~370",
+    "vals": [
+     196
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ast",
+    "label": "AST (SGOT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     78
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "alt",
+    "label": "ALT (SGPT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     112
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "ggt",
+    "label": "감마지티피 (γ-GTP)",
+    "unit": "U/L",
+    "ref": "11~63",
+    "vals": [
+     64
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "tc",
+    "label": "총콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤199",
+    "vals": [
+     174
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hdl",
+    "label": "HDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≥41",
+    "vals": [
+     52
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ldl",
+    "label": "LDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤129",
+    "vals": [
+     101
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tg",
+    "label": "중성지방",
+    "unit": "mg/dL",
+    "ref": "≤149",
+    "vals": [
+     104
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "fpg",
+    "label": "공복혈당 (FBS)",
+    "unit": "mg/dL",
+    "ref": "70~99",
+    "vals": [
+     91
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "a1c",
+    "label": "당화혈색소 (HbA1c)",
+    "unit": "%",
+    "ref": "4~5.6",
+    "vals": [
+     5.3
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cr",
+    "label": "크레아티닌",
+    "unit": "mg/dL",
+    "ref": "0.7~1.2",
+    "vals": [
+     0.88
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "egfr",
+    "label": "신사구체여과율 (eGFR)",
+    "unit": "mL/min/1.73m²",
+    "ref": "≥60",
+    "vals": [
+     109
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "tm": [
+   {
+    "k": "afp",
+    "label": "AFP",
+    "unit": "ng/mL",
+    "ref": "≤7",
+    "vals": [
+     4.1
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "sero": [
+   {
+    "k": "hbsag",
+    "label": "HBs Ag (B형간염 표면항원)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "양성 (5,210.0)"
+    ],
+    "flags": [
+     "P"
+    ]
+   },
+   {
+    "k": "hbeag",
+    "label": "HBe Ag (B형간염 e항원)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "양성 (96.4)"
+    ],
+    "flags": [
+     "P"
+    ]
+   },
+   {
+    "k": "antihbs",
+    "label": "Anti-HBs (B형간염 표면항체)",
+    "unit": "mIU/mL",
+    "ref": "≥10 양성",
+    "vals": [
+     "음성 (0.5)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hcv",
+    "label": "Anti-HCV (C형간염 항체)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.09)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "uprot",
+    "label": "요단백",
+    "unit": "",
+    "ref": "음성",
+    "vals": [
+     "음성"
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "text": [
+   {
+    "k": "abd_us",
+    "label": "복부초음파",
+    "text": "간 실질 에코 거침, 만성 간질환 소견. 간 내 결절 없음. 비장 크기 정상."
+   },
+   {
+    "k": "cxr",
+    "label": "흉부 X선",
+    "text": "특이 소견 없음."
+   }
+  ],
+  "past": [],
+  "summary": [
+   "만성 B형간염 (HBsAg 양성, HBeAg 양성), ALT 112: 소화기내과 (간) 진료와 항바이러스 치료 상담 필요."
+  ]
+ },
+ {
+  "id": "c15",
+  "name": "송미경",
+  "photo": false,
+  "style": "old",
+  "sex": "F",
+  "birth": 1967,
+  "bm": 9,
+  "date": "2017-09-04",
+  "prior": [],
+  "kind": "국가건강검진 + 암검진",
+  "meas": {
+   "height": 158,
+   "weight": 55,
+   "waist": 76,
+   "bp": "124/76"
+  },
+  "lab": [
+   {
+    "k": "hb",
+    "label": "혈색소 (Hb)",
+    "unit": "g/dL",
+    "ref": "12~16",
+    "vals": [
+     13
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ast",
+    "label": "AST (SGOT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     21
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "alt",
+    "label": "ALT (SGPT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     19
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ggt",
+    "label": "감마지티피 (γ-GTP)",
+    "unit": "U/L",
+    "ref": "8~35",
+    "vals": [
+     18
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tc",
+    "label": "총콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤199",
+    "vals": [
+     228
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "hdl",
+    "label": "HDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≥41",
+    "vals": [
+     56
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ldl",
+    "label": "LDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤129",
+    "vals": [
+     150
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "tg",
+    "label": "중성지방",
+    "unit": "mg/dL",
+    "ref": "≤149",
+    "vals": [
+     110
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "fpg",
+    "label": "공복혈당 (FBS)",
+    "unit": "mg/dL",
+    "ref": "70~99",
+    "vals": [
+     95
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cr",
+    "label": "크레아티닌",
+    "unit": "mg/dL",
+    "ref": "0.5~0.9",
+    "vals": [
+     0.7
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "egfr",
+    "label": "신사구체여과율 (eGFR)",
+    "unit": "mL/min/1.73m²",
+    "ref": "≥60",
+    "vals": [
+     93
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "tm": [],
+  "sero": [
+   {
+    "k": "hbsag",
+    "label": "HBs Ag (B형간염 표면항원)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "antihbs",
+    "label": "Anti-HBs (B형간염 표면항체)",
+    "unit": "mIU/mL",
+    "ref": "≥10 양성",
+    "vals": [
+     "양성"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "uprot",
+    "label": "요단백",
+    "unit": "",
+    "ref": "음성",
+    "vals": [
+     "음성"
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "text": [
+   {
+    "k": "egd",
+    "label": "위내시경",
+    "text": "정상. 이상 소견 없음."
+   },
+   {
+    "k": "mammo",
+    "label": "유방촬영",
+    "text": "특이 소견 없음. BI-RADS 1."
+   },
+   {
+    "k": "pap",
+    "label": "자궁경부세포검사",
+    "text": "정상 (NILM)."
+   },
+   {
+    "k": "cxr",
+    "label": "흉부 X선",
+    "text": "정상."
+   }
+  ],
+  "past": [],
+  "summary": [
+   "정상 B (경계): 이상지질혈증 관리 필요."
+  ]
+ },
+ {
+  "id": "c16",
+  "name": "배성훈",
+  "photo": true,
+  "style": "gc",
+  "sex": "M",
+  "birth": 1966,
+  "bm": 3,
+  "date": "2023-06-28",
+  "prior": [],
+  "kind": "종합검진 (귀국 검진)",
+  "meas": {
+   "height": 169,
+   "weight": 70,
+   "waist": 86,
+   "bp": "126/80"
+  },
+  "lab": [
+   {
+    "k": "hb",
+    "label": "혈색소 (Hb)",
+    "unit": "g/dL",
+    "ref": "13~17",
+    "vals": [
+     14.8
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "plt",
+    "label": "혈소판 (PLT)",
+    "unit": "10³/µL",
+    "ref": "150~370",
+    "vals": [
+     219
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ast",
+    "label": "AST (SGOT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     23
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "alt",
+    "label": "ALT (SGPT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     22
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ggt",
+    "label": "감마지티피 (γ-GTP)",
+    "unit": "U/L",
+    "ref": "11~63",
+    "vals": [
+     31
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tc",
+    "label": "총콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤199",
+    "vals": [
+     172
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hdl",
+    "label": "HDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≥41",
+    "vals": [
+     50
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ldl",
+    "label": "LDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤129",
+    "vals": [
+     98
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tg",
+    "label": "중성지방",
+    "unit": "mg/dL",
+    "ref": "≤149",
+    "vals": [
+     121
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "fpg",
+    "label": "공복혈당 (FBS)",
+    "unit": "mg/dL",
+    "ref": "70~99",
+    "vals": [
+     98
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "a1c",
+    "label": "당화혈색소 (HbA1c)",
+    "unit": "%",
+    "ref": "4~5.6",
+    "vals": [
+     5.6
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cr",
+    "label": "크레아티닌",
+    "unit": "mg/dL",
+    "ref": "0.7~1.2",
+    "vals": [
+     0.97
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "egfr",
+    "label": "신사구체여과율 (eGFR)",
+    "unit": "mL/min/1.73m²",
+    "ref": "≥60",
+    "vals": [
+     84
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "tm": [
+   {
+    "k": "afp",
+    "label": "AFP",
+    "unit": "ng/mL",
+    "ref": "≤7",
+    "vals": [
+     2.5
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cea",
+    "label": "CEA",
+    "unit": "ng/mL",
+    "ref": "≤5",
+    "vals": [
+     2.3
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ca199",
+    "label": "CA19-9",
+    "unit": "U/mL",
+    "ref": "≤37",
+    "vals": [
+     10
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "psa",
+    "label": "PSA",
+    "unit": "ng/mL",
+    "ref": "≤4",
+    "vals": [
+     1.4
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "sero": [
+   {
+    "k": "hbsag",
+    "label": "HBs Ag (B형간염 표면항원)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.35)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "antihbs",
+    "label": "Anti-HBs (B형간염 표면항체)",
+    "unit": "mIU/mL",
+    "ref": "≥10 양성",
+    "vals": [
+     "양성 (38.0)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hcv",
+    "label": "Anti-HCV (C형간염 항체)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.07)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "uprot",
+    "label": "요단백",
+    "unit": "",
+    "ref": "음성",
+    "vals": [
+     "음성"
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "text": [
+   {
+    "k": "colo",
+    "label": "대장내시경",
+    "text": "상행결장 12 mm 용종 및 S상결장 5 mm, 4 mm 용종 절제 (총 3개). 조직검사: 관상선종 3개, 12 mm 용종은 고도 이형성 동반."
+   },
+   {
+    "k": "egd",
+    "label": "위내시경",
+    "text": "정상 위 점막."
+   },
+   {
+    "k": "hp_direct",
+    "label": "헬리코박터 (CLO) 검사",
+    "text": "요소호기검사 음성."
+   },
+   {
+    "k": "abd_us",
+    "label": "복부초음파",
+    "text": "특이 소견 없음."
+   }
+  ],
+  "past": [],
+  "summary": [
+   "대장 선종 3개 절제 (12 mm 고도 이형성): 3년 후 대장내시경 권유."
+  ]
+ },
+ {
+  "id": "c17",
+  "name": "임가영",
+  "photo": false,
+  "style": "gc",
+  "sex": "F",
+  "birth": 1990,
+  "bm": 6,
+  "date": "2026-01-20",
+  "prior": [],
+  "kind": "종합검진 (여성)",
+  "meas": {
+   "height": 161,
+   "weight": 52,
+   "waist": 67,
+   "bp": "110/70"
+  },
+  "lab": [
+   {
+    "k": "hb",
+    "label": "혈색소 (Hb)",
+    "unit": "g/dL",
+    "ref": "12~16",
+    "vals": [
+     12.7
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "plt",
+    "label": "혈소판 (PLT)",
+    "unit": "10³/µL",
+    "ref": "150~370",
+    "vals": [
+     244
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ast",
+    "label": "AST (SGOT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     16
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "alt",
+    "label": "ALT (SGPT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     12
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ggt",
+    "label": "감마지티피 (γ-GTP)",
+    "unit": "U/L",
+    "ref": "8~35",
+    "vals": [
+     12
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tc",
+    "label": "총콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤199",
+    "vals": [
+     181
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hdl",
+    "label": "HDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≥41",
+    "vals": [
+     70
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ldl",
+    "label": "LDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤129",
+    "vals": [
+     99
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tg",
+    "label": "중성지방",
+    "unit": "mg/dL",
+    "ref": "≤149",
+    "vals": [
+     58
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "fpg",
+    "label": "공복혈당 (FBS)",
+    "unit": "mg/dL",
+    "ref": "70~99",
+    "vals": [
+     84
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "a1c",
+    "label": "당화혈색소 (HbA1c)",
+    "unit": "%",
+    "ref": "4~5.6",
+    "vals": [
+     5.3
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cr",
+    "label": "크레아티닌",
+    "unit": "mg/dL",
+    "ref": "0.5~0.9",
+    "vals": [
+     0.66
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "egfr",
+    "label": "신사구체여과율 (eGFR)",
+    "unit": "mL/min/1.73m²",
+    "ref": "≥60",
+    "vals": [
+     114
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tsh",
+    "label": "TSH (갑상선자극호르몬)",
+    "unit": "µIU/mL",
+    "ref": "0.35~4.94",
+    "vals": [
+     1.7
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "tm": [
+   {
+    "k": "afp",
+    "label": "AFP",
+    "unit": "ng/mL",
+    "ref": "≤7",
+    "vals": [
+     1.4
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cea",
+    "label": "CEA",
+    "unit": "ng/mL",
+    "ref": "≤5",
+    "vals": [
+     0.6
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ca199",
+    "label": "CA19-9",
+    "unit": "U/mL",
+    "ref": "≤37",
+    "vals": [
+     6
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ca125",
+    "label": "CA125",
+    "unit": "U/mL",
+    "ref": "≤35",
+    "vals": [
+     19
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "sero": [
+   {
+    "k": "hbsag",
+    "label": "HBs Ag (B형간염 표면항원)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.30)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "antihbs",
+    "label": "Anti-HBs (B형간염 표면항체)",
+    "unit": "mIU/mL",
+    "ref": "≥10 양성",
+    "vals": [
+     "양성 (73.0)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hcv",
+    "label": "Anti-HCV (C형간염 항체)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.05)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "uprot",
+    "label": "요단백",
+    "unit": "",
+    "ref": "음성",
+    "vals": [
+     "음성"
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "text": [
+   {
+    "k": "breast_us",
+    "label": "유방초음파",
+    "text": "양측 유방 특이 소견 없음. BI-RADS 1."
+   },
+   {
+    "k": "pap",
+    "label": "자궁경부세포검사",
+    "text": "Negative for intraepithelial lesion or malignancy. HPV 음성."
+   },
+   {
+    "k": "egd",
+    "label": "위내시경",
+    "text": "정상 위 점막."
+   },
+   {
+    "k": "abd_us",
+    "label": "복부초음파",
+    "text": "특이 소견 없음."
+   },
+   {
+    "k": "thy_us",
+    "label": "갑상선초음파",
+    "text": "특이 소견 없음."
+   }
+  ],
+  "past": [],
+  "summary": [
+   "유방초음파 정상. 가족력이 있어 매년 유방 검진 권유."
+  ]
+ },
+ {
+  "id": "c18",
+  "name": "노영길",
+  "photo": false,
+  "style": "gc",
+  "sex": "M",
+  "birth": 1958,
+  "bm": 7,
+  "date": "2024-10-02",
+  "prior": [],
+  "kind": "종합검진 (귀국 검진)",
+  "meas": {
+   "height": 167,
+   "weight": 66,
+   "waist": 88,
+   "bp": "130/80"
+  },
+  "lab": [
+   {
+    "k": "hb",
+    "label": "혈색소 (Hb)",
+    "unit": "g/dL",
+    "ref": "13~17",
+    "vals": [
+     14.2
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "plt",
+    "label": "혈소판 (PLT)",
+    "unit": "10³/µL",
+    "ref": "150~370",
+    "vals": [
+     198
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ast",
+    "label": "AST (SGOT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     26
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "alt",
+    "label": "ALT (SGPT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     24
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ggt",
+    "label": "감마지티피 (γ-GTP)",
+    "unit": "U/L",
+    "ref": "11~63",
+    "vals": [
+     37
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tc",
+    "label": "총콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤199",
+    "vals": [
+     190
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hdl",
+    "label": "HDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≥41",
+    "vals": [
+     48
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ldl",
+    "label": "LDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤129",
+    "vals": [
+     117
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tg",
+    "label": "중성지방",
+    "unit": "mg/dL",
+    "ref": "≤149",
+    "vals": [
+     128
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "fpg",
+    "label": "공복혈당 (FBS)",
+    "unit": "mg/dL",
+    "ref": "70~99",
+    "vals": [
+     103
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "a1c",
+    "label": "당화혈색소 (HbA1c)",
+    "unit": "%",
+    "ref": "4~5.6",
+    "vals": [
+     5.7
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "cr",
+    "label": "크레아티닌",
+    "unit": "mg/dL",
+    "ref": "0.7~1.2",
+    "vals": [
+     0.99
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "egfr",
+    "label": "신사구체여과율 (eGFR)",
+    "unit": "mL/min/1.73m²",
+    "ref": "≥60",
+    "vals": [
+     76
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "tm": [
+   {
+    "k": "afp",
+    "label": "AFP",
+    "unit": "ng/mL",
+    "ref": "≤7",
+    "vals": [
+     3.1
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cea",
+    "label": "CEA",
+    "unit": "ng/mL",
+    "ref": "≤5",
+    "vals": [
+     3.2
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ca199",
+    "label": "CA19-9",
+    "unit": "U/mL",
+    "ref": "≤37",
+    "vals": [
+     14
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "psa",
+    "label": "PSA",
+    "unit": "ng/mL",
+    "ref": "≤4",
+    "vals": [
+     1.2
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "sero": [
+   {
+    "k": "hbsag",
+    "label": "HBs Ag (B형간염 표면항원)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.39)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "antihbs",
+    "label": "Anti-HBs (B형간염 표면항체)",
+    "unit": "mIU/mL",
+    "ref": "≥10 양성",
+    "vals": [
+     "양성 (22.0)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hcv",
+    "label": "Anti-HCV (C형간염 항체)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.11)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "uprot",
+    "label": "요단백",
+    "unit": "",
+    "ref": "음성",
+    "vals": [
+     "음성"
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "text": [
+   {
+    "k": "egd",
+    "label": "위내시경",
+    "text": "만성 위축성 위염, 장상피화생 (전정부). 조직검사 미시행."
+   },
+   {
+    "k": "cxr",
+    "label": "흉부 X선",
+    "text": "양측 폐 특이 소견 없음."
+   },
+   {
+    "k": "abd_us",
+    "label": "복부초음파",
+    "text": "특이 소견 없음."
+   }
+  ],
+  "past": [
+   {
+    "k": "colo",
+    "label": "대장내시경",
+    "date": "2020-04-08",
+    "text": "정상. 용종 없음."
+   }
+  ],
+  "summary": [
+   "위 장상피화생: 1년 후 위내시경.",
+   "공복혈당장애."
+  ]
+ },
+ {
+  "id": "c19",
+  "name": "홍재원",
+  "photo": false,
+  "style": "gc",
+  "sex": "M",
+  "birth": 1982,
+  "bm": 1,
+  "date": "2026-09-15",
+  "prior": [],
+  "kind": "종합검진",
+  "meas": {
+   "height": 172,
+   "weight": 86,
+   "waist": 98,
+   "bp": "132/84"
+  },
+  "lab": [
+   {
+    "k": "hb",
+    "label": "혈색소 (Hb)",
+    "unit": "g/dL",
+    "ref": "13~17",
+    "vals": [
+     15.8
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "plt",
+    "label": "혈소판 (PLT)",
+    "unit": "10³/µL",
+    "ref": "150~370",
+    "vals": [
+     230
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ast",
+    "label": "AST (SGOT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     44
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "alt",
+    "label": "ALT (SGPT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     65
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "ggt",
+    "label": "감마지티피 (γ-GTP)",
+    "unit": "U/L",
+    "ref": "11~63",
+    "vals": [
+     88
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "tc",
+    "label": "총콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤199",
+    "vals": [
+     268
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "hdl",
+    "label": "HDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≥41",
+    "vals": [
+     41
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ldl",
+    "label": "LDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤129",
+    "vals": [
+     192
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "tg",
+    "label": "중성지방",
+    "unit": "mg/dL",
+    "ref": "≤149",
+    "vals": [
+     180
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "fpg",
+    "label": "공복혈당 (FBS)",
+    "unit": "mg/dL",
+    "ref": "70~99",
+    "vals": [
+     97
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "a1c",
+    "label": "당화혈색소 (HbA1c)",
+    "unit": "%",
+    "ref": "4~5.6",
+    "vals": [
+     5.4
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cr",
+    "label": "크레아티닌",
+    "unit": "mg/dL",
+    "ref": "0.7~1.2",
+    "vals": [
+     0.92
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "egfr",
+    "label": "신사구체여과율 (eGFR)",
+    "unit": "mL/min/1.73m²",
+    "ref": "≥60",
+    "vals": [
+     100
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "uric",
+    "label": "요산",
+    "unit": "mg/dL",
+    "ref": "3.4~7",
+    "vals": [
+     7.6
+    ],
+    "flags": [
+     "H"
+    ]
+   }
+  ],
+  "tm": [
+   {
+    "k": "afp",
+    "label": "AFP",
+    "unit": "ng/mL",
+    "ref": "≤7",
+    "vals": [
+     2.7
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cea",
+    "label": "CEA",
+    "unit": "ng/mL",
+    "ref": "≤5",
+    "vals": [
+     2.6
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ca199",
+    "label": "CA19-9",
+    "unit": "U/mL",
+    "ref": "≤37",
+    "vals": [
+     12
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "sero": [
+   {
+    "k": "hbsag",
+    "label": "HBs Ag (B형간염 표면항원)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.31)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "antihbs",
+    "label": "Anti-HBs (B형간염 표면항체)",
+    "unit": "mIU/mL",
+    "ref": "≥10 양성",
+    "vals": [
+     "양성 (15.3)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hcv",
+    "label": "Anti-HCV (C형간염 항체)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.08)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hp_igg",
+    "label": "H. pylori IgG 항체",
+    "unit": "U/mL",
+    "ref": "<10 음성",
+    "vals": [
+     "양성 (36.2)"
+    ],
+    "flags": [
+     "P"
+    ]
+   },
+   {
+    "k": "uprot",
+    "label": "요단백",
+    "unit": "",
+    "ref": "음성",
+    "vals": [
+     "음성"
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "text": [
+   {
+    "k": "abd_us",
+    "label": "복부초음파",
+    "text": "중등도 지방간. 담낭 용종 0.4 cm."
+   },
+   {
+    "k": "cxr",
+    "label": "흉부 X선",
+    "text": "특이 소견 없음."
+   },
+   {
+    "k": "ecg",
+    "label": "심전도",
+    "text": "정상 동리듬."
+   }
+  ],
+  "past": [],
+  "summary": [
+   "고콜레스테롤혈증 (LDL 192): 약물 치료 상담 권유.",
+   "중등도 지방간, 간기능 수치 상승: 체중 감량 권유.",
+   "헬리코박터 항체 양성."
+  ]
+ },
+ {
+  "id": "c20",
+  "name": "조순례",
+  "photo": false,
+  "style": "gc",
+  "sex": "F",
+  "birth": 1945,
+  "bm": 3,
+  "date": "2025-04-17",
+  "prior": [],
+  "kind": "종합검진 (귀국 검진)",
+  "meas": {
+   "height": 148,
+   "weight": 46,
+   "waist": 77,
+   "bp": "136/76"
+  },
+  "lab": [
+   {
+    "k": "hb",
+    "label": "혈색소 (Hb)",
+    "unit": "g/dL",
+    "ref": "12~16",
+    "vals": [
+     12.1
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "plt",
+    "label": "혈소판 (PLT)",
+    "unit": "10³/µL",
+    "ref": "150~370",
+    "vals": [
+     196
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ast",
+    "label": "AST (SGOT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     24
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "alt",
+    "label": "ALT (SGPT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     16
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ggt",
+    "label": "감마지티피 (γ-GTP)",
+    "unit": "U/L",
+    "ref": "8~35",
+    "vals": [
+     15
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tc",
+    "label": "총콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤199",
+    "vals": [
+     199
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hdl",
+    "label": "HDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≥41",
+    "vals": [
+     60
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ldl",
+    "label": "LDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤129",
+    "vals": [
+     114
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tg",
+    "label": "중성지방",
+    "unit": "mg/dL",
+    "ref": "≤149",
+    "vals": [
+     118
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "fpg",
+    "label": "공복혈당 (FBS)",
+    "unit": "mg/dL",
+    "ref": "70~99",
+    "vals": [
+     99
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "a1c",
+    "label": "당화혈색소 (HbA1c)",
+    "unit": "%",
+    "ref": "4~5.6",
+    "vals": [
+     6
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "cr",
+    "label": "크레아티닌",
+    "unit": "mg/dL",
+    "ref": "0.5~0.9",
+    "vals": [
+     0.86
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "egfr",
+    "label": "신사구체여과율 (eGFR)",
+    "unit": "mL/min/1.73m²",
+    "ref": "≥60",
+    "vals": [
+     62
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "tm": [
+   {
+    "k": "afp",
+    "label": "AFP",
+    "unit": "ng/mL",
+    "ref": "≤7",
+    "vals": [
+     3.3
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cea",
+    "label": "CEA",
+    "unit": "ng/mL",
+    "ref": "≤5",
+    "vals": [
+     2.8
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ca199",
+    "label": "CA19-9",
+    "unit": "U/mL",
+    "ref": "≤37",
+    "vals": [
+     16
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ca125",
+    "label": "CA125",
+    "unit": "U/mL",
+    "ref": "≤35",
+    "vals": [
+     10
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "sero": [
+   {
+    "k": "hbsag",
+    "label": "HBs Ag (B형간염 표면항원)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.42)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "antihbs",
+    "label": "Anti-HBs (B형간염 표면항체)",
+    "unit": "mIU/mL",
+    "ref": "≥10 양성",
+    "vals": [
+     "양성 (12.0)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hcv",
+    "label": "Anti-HCV (C형간염 항체)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.10)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "uprot",
+    "label": "요단백",
+    "unit": "",
+    "ref": "음성",
+    "vals": [
+     "음성"
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "text": [
+   {
+    "k": "egd",
+    "label": "위내시경",
+    "text": "만성 위축성 위염 (전정부). 조직검사 미시행."
+   },
+   {
+    "k": "mammo",
+    "label": "유방촬영",
+    "text": "지방형 유방 (A). BI-RADS 1."
+   },
+   {
+    "k": "dxa",
+    "label": "골밀도검사 (DXA)",
+    "text": "요추 T-score -2.7, 대퇴골 경부 T-score -2.6. 골다공증."
+   },
+   {
+    "k": "cxr",
+    "label": "흉부 X선",
+    "text": "척추 측만."
+   }
+  ],
+  "past": [],
+  "summary": [
+   "골다공증: 약물 치료 권유.",
+   "위축성 위염."
+  ]
+ },
+ {
+  "id": "c21",
+  "name": "김도윤",
+  "photo": false,
+  "style": "gc",
+  "sex": "M",
+  "birth": 1974,
+  "bm": 10,
+  "date": "2025-07-30",
+  "prior": [],
+  "kind": "직장 종합검진",
+  "meas": {
+   "height": 173,
+   "weight": 70,
+   "waist": 85,
+   "bp": "124/80"
+  },
+  "lab": [
+   {
+    "k": "hb",
+    "label": "혈색소 (Hb)",
+    "unit": "g/dL",
+    "ref": "13~17",
+    "vals": [
+     14.9
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "plt",
+    "label": "혈소판 (PLT)",
+    "unit": "10³/µL",
+    "ref": "150~370",
+    "vals": [
+     240
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ast",
+    "label": "AST (SGOT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     22
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "alt",
+    "label": "ALT (SGPT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     20
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ggt",
+    "label": "감마지티피 (γ-GTP)",
+    "unit": "U/L",
+    "ref": "11~63",
+    "vals": [
+     29
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tc",
+    "label": "총콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤199",
+    "vals": [
+     194
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hdl",
+    "label": "HDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≥41",
+    "vals": [
+     52
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ldl",
+    "label": "LDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤129",
+    "vals": [
+     118
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tg",
+    "label": "중성지방",
+    "unit": "mg/dL",
+    "ref": "≤149",
+    "vals": [
+     112
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "fpg",
+    "label": "공복혈당 (FBS)",
+    "unit": "mg/dL",
+    "ref": "70~99",
+    "vals": [
+     96
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "a1c",
+    "label": "당화혈색소 (HbA1c)",
+    "unit": "%",
+    "ref": "4~5.6",
+    "vals": [
+     5.6
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cr",
+    "label": "크레아티닌",
+    "unit": "mg/dL",
+    "ref": "0.7~1.2",
+    "vals": [
+     0.94
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "egfr",
+    "label": "신사구체여과율 (eGFR)",
+    "unit": "mL/min/1.73m²",
+    "ref": "≥60",
+    "vals": [
+     93
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "tm": [
+   {
+    "k": "afp",
+    "label": "AFP",
+    "unit": "ng/mL",
+    "ref": "≤7",
+    "vals": [
+     2.4
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cea",
+    "label": "CEA",
+    "unit": "ng/mL",
+    "ref": "≤5",
+    "vals": [
+     2.1
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ca199",
+    "label": "CA19-9",
+    "unit": "U/mL",
+    "ref": "≤37",
+    "vals": [
+     9
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "psa",
+    "label": "PSA",
+    "unit": "ng/mL",
+    "ref": "≤4",
+    "vals": [
+     0.8
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "sero": [
+   {
+    "k": "hbsag",
+    "label": "HBs Ag (B형간염 표면항원)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.31)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "antihbs",
+    "label": "Anti-HBs (B형간염 표면항체)",
+    "unit": "mIU/mL",
+    "ref": "≥10 양성",
+    "vals": [
+     "양성 (27.0)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hcv",
+    "label": "Anti-HCV (C형간염 항체)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.06)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "uprot",
+    "label": "요단백",
+    "unit": "",
+    "ref": "음성",
+    "vals": [
+     "음성"
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "text": [
+   {
+    "k": "cxr",
+    "label": "흉부 X선",
+    "text": "좌상엽 섬유화 결절성 음영. 비활동성 결핵 (과거 결핵 흔적) 의심."
+   },
+   {
+    "k": "egd",
+    "label": "위내시경",
+    "text": "만성 표재성 위염. 조직검사 미시행."
+   },
+   {
+    "k": "abd_us",
+    "label": "복부초음파",
+    "text": "특이 소견 없음."
+   }
+  ],
+  "past": [],
+  "summary": [
+   "흉부 X선: 비활동성 결핵 의심. 호흡기내과 진료 권유."
+  ]
+ },
+ {
+  "id": "c22",
+  "name": "권오성",
+  "photo": false,
+  "style": "gc",
+  "sex": "M",
+  "birth": 1965,
+  "bm": 3,
+  "date": "2026-06-18",
+  "prior": [],
+  "kind": "종합검진 (귀국 검진)",
+  "meas": {
+   "height": 170,
+   "weight": 68,
+   "waist": 86,
+   "bp": "132/82"
+  },
+  "lab": [
+   {
+    "k": "hb",
+    "label": "혈색소 (Hb)",
+    "unit": "g/dL",
+    "ref": "13~17",
+    "vals": [
+     14.9
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "plt",
+    "label": "혈소판 (PLT)",
+    "unit": "10³/µL",
+    "ref": "150~370",
+    "vals": [
+     231
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ast",
+    "label": "AST (SGOT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     24
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "alt",
+    "label": "ALT (SGPT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     22
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ggt",
+    "label": "감마지티피 (γ-GTP)",
+    "unit": "U/L",
+    "ref": "11~63",
+    "vals": [
+     48
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tc",
+    "label": "총콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤199",
+    "vals": [
+     196
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hdl",
+    "label": "HDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≥41",
+    "vals": [
+     44
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ldl",
+    "label": "LDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤129",
+    "vals": [
+     118
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tg",
+    "label": "중성지방",
+    "unit": "mg/dL",
+    "ref": "≤149",
+    "vals": [
+     168
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "fpg",
+    "label": "공복혈당 (FBS)",
+    "unit": "mg/dL",
+    "ref": "70~99",
+    "vals": [
+     97
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "a1c",
+    "label": "당화혈색소 (HbA1c)",
+    "unit": "%",
+    "ref": "4~5.6",
+    "vals": [
+     5.6
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cr",
+    "label": "크레아티닌",
+    "unit": "mg/dL",
+    "ref": "0.7~1.2",
+    "vals": [
+     0.96
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "egfr",
+    "label": "신사구체여과율 (eGFR)",
+    "unit": "mL/min/1.73m²",
+    "ref": "≥60",
+    "vals": [
+     86
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "tm": [
+   {
+    "k": "afp",
+    "label": "AFP",
+    "unit": "ng/mL",
+    "ref": "≤7",
+    "vals": [
+     2.3
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cea",
+    "label": "CEA",
+    "unit": "ng/mL",
+    "ref": "≤5",
+    "vals": [
+     4.1
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ca199",
+    "label": "CA19-9",
+    "unit": "U/mL",
+    "ref": "≤37",
+    "vals": [
+     11
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "psa",
+    "label": "PSA",
+    "unit": "ng/mL",
+    "ref": "≤4",
+    "vals": [
+     1
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "sero": [
+   {
+    "k": "hbsag",
+    "label": "HBs Ag (B형간염 표면항원)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.30)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "antihbs",
+    "label": "Anti-HBs (B형간염 표면항체)",
+    "unit": "mIU/mL",
+    "ref": "≥10 양성",
+    "vals": [
+     "양성 (28.0)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hcv",
+    "label": "Anti-HCV (C형간염 항체)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.07)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "uprot",
+    "label": "요단백",
+    "unit": "",
+    "ref": "음성",
+    "vals": [
+     "음성"
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "text": [
+   {
+    "k": "ldct",
+    "label": "저선량 흉부 CT",
+    "text": "좌하엽 9 mm 고형 결절, Lung-RADS 4A. 3개월 후 추적 CT 또는 PET-CT 권유. 경도 폐기종."
+   },
+   {
+    "k": "egd",
+    "label": "위내시경",
+    "text": "만성 표재성 위염. 조직검사 미시행."
+   }
+  ],
+  "past": [
+   {
+    "k": "colo",
+    "label": "대장내시경",
+    "date": "2022-05-10",
+    "text": "정상. 용종 없음."
+   }
+  ],
+  "summary": [
+   "폐 결절 9 mm (Lung-RADS 4A): 호흡기내과 진료, 3개월 후 CT 권유.",
+   "금연 권유."
+  ]
+ },
+ {
+  "id": "c23",
+  "name": "유정란",
+  "photo": false,
+  "style": "gc",
+  "sex": "F",
+  "birth": 1969,
+  "bm": 8,
+  "date": "2026-02-11",
+  "prior": [],
+  "kind": "종합검진",
+  "meas": {
+   "height": 158,
+   "weight": 54,
+   "waist": 74,
+   "bp": "118/74"
+  },
+  "lab": [
+   {
+    "k": "hb",
+    "label": "혈색소 (Hb)",
+    "unit": "g/dL",
+    "ref": "12~16",
+    "vals": [
+     12.8
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "plt",
+    "label": "혈소판 (PLT)",
+    "unit": "10³/µL",
+    "ref": "150~370",
+    "vals": [
+     240
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ast",
+    "label": "AST (SGOT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     20
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "alt",
+    "label": "ALT (SGPT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     15
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ggt",
+    "label": "감마지티피 (γ-GTP)",
+    "unit": "U/L",
+    "ref": "8~35",
+    "vals": [
+     14
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tc",
+    "label": "총콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤199",
+    "vals": [
+     204
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "hdl",
+    "label": "HDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≥41",
+    "vals": [
+     63
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ldl",
+    "label": "LDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤129",
+    "vals": [
+     118
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tg",
+    "label": "중성지방",
+    "unit": "mg/dL",
+    "ref": "≤149",
+    "vals": [
+     88
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "fpg",
+    "label": "공복혈당 (FBS)",
+    "unit": "mg/dL",
+    "ref": "70~99",
+    "vals": [
+     94
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "a1c",
+    "label": "당화혈색소 (HbA1c)",
+    "unit": "%",
+    "ref": "4~5.6",
+    "vals": [
+     5.5
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cr",
+    "label": "크레아티닌",
+    "unit": "mg/dL",
+    "ref": "0.5~0.9",
+    "vals": [
+     0.68
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "egfr",
+    "label": "신사구체여과율 (eGFR)",
+    "unit": "mL/min/1.73m²",
+    "ref": "≥60",
+    "vals": [
+     94
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "tm": [
+   {
+    "k": "afp",
+    "label": "AFP",
+    "unit": "ng/mL",
+    "ref": "≤7",
+    "vals": [
+     2.1
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cea",
+    "label": "CEA",
+    "unit": "ng/mL",
+    "ref": "≤5",
+    "vals": [
+     1.2
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ca199",
+    "label": "CA19-9",
+    "unit": "U/mL",
+    "ref": "≤37",
+    "vals": [
+     8
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ca125",
+    "label": "CA125",
+    "unit": "U/mL",
+    "ref": "≤35",
+    "vals": [
+     10
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "sero": [
+   {
+    "k": "hbsag",
+    "label": "HBs Ag (B형간염 표면항원)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.32)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "antihbs",
+    "label": "Anti-HBs (B형간염 표면항체)",
+    "unit": "mIU/mL",
+    "ref": "≥10 양성",
+    "vals": [
+     "양성 (40.2)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hcv",
+    "label": "Anti-HCV (C형간염 항체)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.05)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "uprot",
+    "label": "요단백",
+    "unit": "",
+    "ref": "음성",
+    "vals": [
+     "음성"
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "text": [
+   {
+    "k": "ldct",
+    "label": "저선량 흉부 CT",
+    "text": "흉부 CT: 좌하엽 7 mm 고형 결절. 그 외 특이 소견 없음."
+   },
+   {
+    "k": "egd",
+    "label": "위내시경",
+    "text": "만성 위축성 위염 (전정부). 조직검사 미시행."
+   }
+  ],
+  "past": [],
+  "summary": [
+   "폐 결절 7 mm: 6~12개월 후 추적 CT 권유."
+  ]
+ },
+ {
+  "id": "c24",
+  "name": "배수진",
+  "photo": false,
+  "style": "gc",
+  "sex": "F",
+  "birth": 1978,
+  "bm": 5,
+  "date": "2025-10-21",
+  "prior": [],
+  "kind": "종합검진",
+  "meas": {
+   "height": 162,
+   "weight": 55,
+   "waist": 70,
+   "bp": "112/72"
+  },
+  "lab": [
+   {
+    "k": "hb",
+    "label": "혈색소 (Hb)",
+    "unit": "g/dL",
+    "ref": "12~16",
+    "vals": [
+     13
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "plt",
+    "label": "혈소판 (PLT)",
+    "unit": "10³/µL",
+    "ref": "150~370",
+    "vals": [
+     252
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ast",
+    "label": "AST (SGOT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     18
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "alt",
+    "label": "ALT (SGPT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     14
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ggt",
+    "label": "감마지티피 (γ-GTP)",
+    "unit": "U/L",
+    "ref": "8~35",
+    "vals": [
+     13
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tc",
+    "label": "총콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤199",
+    "vals": [
+     188
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hdl",
+    "label": "HDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≥41",
+    "vals": [
+     66
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ldl",
+    "label": "LDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤129",
+    "vals": [
+     104
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tg",
+    "label": "중성지방",
+    "unit": "mg/dL",
+    "ref": "≤149",
+    "vals": [
+     70
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "fpg",
+    "label": "공복혈당 (FBS)",
+    "unit": "mg/dL",
+    "ref": "70~99",
+    "vals": [
+     90
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "a1c",
+    "label": "당화혈색소 (HbA1c)",
+    "unit": "%",
+    "ref": "4~5.6",
+    "vals": [
+     5.3
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cr",
+    "label": "크레아티닌",
+    "unit": "mg/dL",
+    "ref": "0.5~0.9",
+    "vals": [
+     0.66
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "egfr",
+    "label": "신사구체여과율 (eGFR)",
+    "unit": "mL/min/1.73m²",
+    "ref": "≥60",
+    "vals": [
+     102
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "tm": [
+   {
+    "k": "afp",
+    "label": "AFP",
+    "unit": "ng/mL",
+    "ref": "≤7",
+    "vals": [
+     1.8
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cea",
+    "label": "CEA",
+    "unit": "ng/mL",
+    "ref": "≤5",
+    "vals": [
+     0.9
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ca199",
+    "label": "CA19-9",
+    "unit": "U/mL",
+    "ref": "≤37",
+    "vals": [
+     7
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ca125",
+    "label": "CA125",
+    "unit": "U/mL",
+    "ref": "≤35",
+    "vals": [
+     13
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "sero": [
+   {
+    "k": "hbsag",
+    "label": "HBs Ag (B형간염 표면항원)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.28)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "antihbs",
+    "label": "Anti-HBs (B형간염 표면항체)",
+    "unit": "mIU/mL",
+    "ref": "≥10 양성",
+    "vals": [
+     "양성 (55.0)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hcv",
+    "label": "Anti-HCV (C형간염 항체)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.06)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "uprot",
+    "label": "요단백",
+    "unit": "",
+    "ref": "음성",
+    "vals": [
+     "음성"
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "text": [
+   {
+    "k": "ldct",
+    "label": "저선량 흉부 CT",
+    "text": "흉부 CT: 우상엽 4 mm 고형 결절."
+   },
+   {
+    "k": "mammo",
+    "label": "유방촬영",
+    "text": "치밀유방 (C). BI-RADS 1."
+   },
+   {
+    "k": "pap",
+    "label": "자궁경부세포검사",
+    "text": "Negative for intraepithelial lesion or malignancy."
+   },
+   {
+    "k": "egd",
+    "label": "위내시경",
+    "text": "정상 위 점막."
+   }
+  ],
+  "past": [],
+  "summary": [
+   "폐 미세 결절 4 mm: 1년 후 CT 권유."
+  ]
+ },
+ {
+  "id": "c25",
+  "name": "신예린",
+  "photo": false,
+  "style": "gc",
+  "sex": "F",
+  "birth": 1991,
+  "bm": 2,
+  "date": "2026-04-09",
+  "prior": [],
+  "kind": "종합검진 (여성)",
+  "meas": {
+   "height": 164,
+   "weight": 55,
+   "waist": 68,
+   "bp": "110/70"
+  },
+  "lab": [
+   {
+    "k": "hb",
+    "label": "혈색소 (Hb)",
+    "unit": "g/dL",
+    "ref": "12~16",
+    "vals": [
+     13.1
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "plt",
+    "label": "혈소판 (PLT)",
+    "unit": "10³/µL",
+    "ref": "150~370",
+    "vals": [
+     260
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ast",
+    "label": "AST (SGOT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     17
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "alt",
+    "label": "ALT (SGPT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     12
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ggt",
+    "label": "감마지티피 (γ-GTP)",
+    "unit": "U/L",
+    "ref": "8~35",
+    "vals": [
+     12
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tc",
+    "label": "총콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤199",
+    "vals": [
+     180
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hdl",
+    "label": "HDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≥41",
+    "vals": [
+     70
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ldl",
+    "label": "LDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤129",
+    "vals": [
+     96
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tg",
+    "label": "중성지방",
+    "unit": "mg/dL",
+    "ref": "≤149",
+    "vals": [
+     62
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "fpg",
+    "label": "공복혈당 (FBS)",
+    "unit": "mg/dL",
+    "ref": "70~99",
+    "vals": [
+     86
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "a1c",
+    "label": "당화혈색소 (HbA1c)",
+    "unit": "%",
+    "ref": "4~5.6",
+    "vals": [
+     5.2
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cr",
+    "label": "크레아티닌",
+    "unit": "mg/dL",
+    "ref": "0.5~0.9",
+    "vals": [
+     0.64
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "egfr",
+    "label": "신사구체여과율 (eGFR)",
+    "unit": "mL/min/1.73m²",
+    "ref": "≥60",
+    "vals": [
+     116
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "tm": [
+   {
+    "k": "afp",
+    "label": "AFP",
+    "unit": "ng/mL",
+    "ref": "≤7",
+    "vals": [
+     1.5
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cea",
+    "label": "CEA",
+    "unit": "ng/mL",
+    "ref": "≤5",
+    "vals": [
+     0.7
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ca199",
+    "label": "CA19-9",
+    "unit": "U/mL",
+    "ref": "≤37",
+    "vals": [
+     6
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ca125",
+    "label": "CA125",
+    "unit": "U/mL",
+    "ref": "≤35",
+    "vals": [
+     15
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "sero": [
+   {
+    "k": "hbsag",
+    "label": "HBs Ag (B형간염 표면항원)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.29)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "antihbs",
+    "label": "Anti-HBs (B형간염 표면항체)",
+    "unit": "mIU/mL",
+    "ref": "≥10 양성",
+    "vals": [
+     "양성 (98.0)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hcv",
+    "label": "Anti-HCV (C형간염 항체)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.05)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "uprot",
+    "label": "요단백",
+    "unit": "",
+    "ref": "음성",
+    "vals": [
+     "음성"
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "text": [
+   {
+    "k": "pap",
+    "label": "자궁경부세포검사",
+    "text": "Negative for intraepithelial lesion or malignancy (NILM). HPV 검사: 16형 양성."
+   },
+   {
+    "k": "breast_us",
+    "label": "유방초음파",
+    "text": "양측 유방 특이 소견 없음. BI-RADS 1."
+   },
+   {
+    "k": "egd",
+    "label": "위내시경",
+    "text": "정상 위 점막."
+   }
+  ],
+  "past": [],
+  "summary": [
+   "HPV 16형 양성: 산부인과 진료 (질확대경) 권유."
+  ]
+ },
+ {
+  "id": "c26",
+  "name": "쩐 티 투",
+  "photo": false,
+  "style": "gc",
+  "sex": "F",
+  "birth": 1984,
+  "bm": 6,
+  "date": "2025-09-17",
+  "prior": [],
+  "kind": "종합검진",
+  "meas": {
+   "height": 154,
+   "weight": 50,
+   "waist": 70,
+   "bp": "108/68"
+  },
+  "lab": [
+   {
+    "k": "hb",
+    "label": "혈색소 (Hb)",
+    "unit": "g/dL",
+    "ref": "12~16",
+    "vals": [
+     12.5
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "plt",
+    "label": "혈소판 (PLT)",
+    "unit": "10³/µL",
+    "ref": "150~370",
+    "vals": [
+     233
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ast",
+    "label": "AST (SGOT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     21
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "alt",
+    "label": "ALT (SGPT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     18
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ggt",
+    "label": "감마지티피 (γ-GTP)",
+    "unit": "U/L",
+    "ref": "8~35",
+    "vals": [
+     15
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tc",
+    "label": "총콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤199",
+    "vals": [
+     176
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hdl",
+    "label": "HDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≥41",
+    "vals": [
+     58
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ldl",
+    "label": "LDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤129",
+    "vals": [
+     102
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tg",
+    "label": "중성지방",
+    "unit": "mg/dL",
+    "ref": "≤149",
+    "vals": [
+     80
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "fpg",
+    "label": "공복혈당 (FBS)",
+    "unit": "mg/dL",
+    "ref": "70~99",
+    "vals": [
+     90
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "a1c",
+    "label": "당화혈색소 (HbA1c)",
+    "unit": "%",
+    "ref": "4~5.6",
+    "vals": [
+     5.4
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cr",
+    "label": "크레아티닌",
+    "unit": "mg/dL",
+    "ref": "0.5~0.9",
+    "vals": [
+     0.6
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "egfr",
+    "label": "신사구체여과율 (eGFR)",
+    "unit": "mL/min/1.73m²",
+    "ref": "≥60",
+    "vals": [
+     112
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "tm": [],
+  "sero": [
+   {
+    "k": "hbsag",
+    "label": "HBs Ag (B형간염 표면항원)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.33)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "antihbs",
+    "label": "Anti-HBs (B형간염 표면항체)",
+    "unit": "mIU/mL",
+    "ref": "≥10 양성",
+    "vals": [
+     "양성 (66.0)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hcv",
+    "label": "Anti-HCV (C형간염 항체)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.04)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "uprot",
+    "label": "요단백",
+    "unit": "",
+    "ref": "음성",
+    "vals": [
+     "음성"
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "text": [
+   {
+    "k": "pap",
+    "label": "자궁경부세포검사",
+    "text": "NILM (정상). HPV 고위험군 양성 (기타 고위험형, 16/18형 음성)."
+   },
+   {
+    "k": "mammo",
+    "label": "유방촬영",
+    "text": "치밀유방 (C). BI-RADS 1."
+   }
+  ],
+  "past": [],
+  "summary": [
+   "HPV 고위험군 양성: 1년 후 재검."
+  ]
+ },
+ {
+  "id": "c27",
+  "name": "김나경",
+  "photo": false,
+  "style": "gc",
+  "sex": "F",
+  "birth": 1987,
+  "bm": 12,
+  "date": "2025-03-14",
+  "prior": [],
+  "kind": "종합검진 (여성)",
+  "meas": {
+   "height": 160,
+   "weight": 53,
+   "waist": 68,
+   "bp": "106/66"
+  },
+  "lab": [
+   {
+    "k": "hb",
+    "label": "혈색소 (Hb)",
+    "unit": "g/dL",
+    "ref": "12~16",
+    "vals": [
+     12.6
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "plt",
+    "label": "혈소판 (PLT)",
+    "unit": "10³/µL",
+    "ref": "150~370",
+    "vals": [
+     247
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ast",
+    "label": "AST (SGOT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     16
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "alt",
+    "label": "ALT (SGPT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     11
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ggt",
+    "label": "감마지티피 (γ-GTP)",
+    "unit": "U/L",
+    "ref": "8~35",
+    "vals": [
+     10
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tc",
+    "label": "총콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤199",
+    "vals": [
+     172
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hdl",
+    "label": "HDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≥41",
+    "vals": [
+     64
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ldl",
+    "label": "LDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤129",
+    "vals": [
+     94
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tg",
+    "label": "중성지방",
+    "unit": "mg/dL",
+    "ref": "≤149",
+    "vals": [
+     68
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "fpg",
+    "label": "공복혈당 (FBS)",
+    "unit": "mg/dL",
+    "ref": "70~99",
+    "vals": [
+     88
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "a1c",
+    "label": "당화혈색소 (HbA1c)",
+    "unit": "%",
+    "ref": "4~5.6",
+    "vals": [
+     5.2
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cr",
+    "label": "크레아티닌",
+    "unit": "mg/dL",
+    "ref": "0.5~0.9",
+    "vals": [
+     0.62
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "egfr",
+    "label": "신사구체여과율 (eGFR)",
+    "unit": "mL/min/1.73m²",
+    "ref": "≥60",
+    "vals": [
+     118
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "tm": [
+   {
+    "k": "ca125",
+    "label": "CA125",
+    "unit": "U/mL",
+    "ref": "≤35",
+    "vals": [
+     12
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "sero": [
+   {
+    "k": "hbsag",
+    "label": "HBs Ag (B형간염 표면항원)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.31)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "antihbs",
+    "label": "Anti-HBs (B형간염 표면항체)",
+    "unit": "mIU/mL",
+    "ref": "≥10 양성",
+    "vals": [
+     "양성 (41.0)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hcv",
+    "label": "Anti-HCV (C형간염 항체)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.06)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "uprot",
+    "label": "요단백",
+    "unit": "",
+    "ref": "음성",
+    "vals": [
+     "음성"
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "text": [
+   {
+    "k": "pap",
+    "label": "자궁경부세포검사",
+    "text": "ASC-US (비정형 편평세포). HPV 검사 음성."
+   },
+   {
+    "k": "breast_us",
+    "label": "유방초음파",
+    "text": "양측 유방 낭종 (BI-RADS 2)."
+   }
+  ],
+  "past": [],
+  "summary": [
+   "자궁경부세포검사 ASC-US, HPV 음성: 3년 후 재검."
+  ]
+ },
+ {
+  "id": "c28",
+  "name": "남궁철",
+  "photo": false,
+  "style": "gc",
+  "sex": "M",
+  "birth": 1968,
+  "bm": 9,
+  "date": "2026-08-20",
+  "prior": [],
+  "kind": "종합검진 (귀국 검진)",
+  "meas": {
+   "height": 172,
+   "weight": 70,
+   "waist": 88,
+   "bp": "128/80"
+  },
+  "lab": [
+   {
+    "k": "hb",
+    "label": "혈색소 (Hb)",
+    "unit": "g/dL",
+    "ref": "13~17",
+    "vals": [
+     14.6
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "plt",
+    "label": "혈소판 (PLT)",
+    "unit": "10³/µL",
+    "ref": "150~370",
+    "vals": [
+     138
+    ],
+    "flags": [
+     "L"
+    ]
+   },
+   {
+    "k": "ast",
+    "label": "AST (SGOT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     52
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "alt",
+    "label": "ALT (SGPT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     48
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "ggt",
+    "label": "감마지티피 (γ-GTP)",
+    "unit": "U/L",
+    "ref": "11~63",
+    "vals": [
+     66
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "tc",
+    "label": "총콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤199",
+    "vals": [
+     172
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hdl",
+    "label": "HDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≥41",
+    "vals": [
+     46
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ldl",
+    "label": "LDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤129",
+    "vals": [
+     98
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tg",
+    "label": "중성지방",
+    "unit": "mg/dL",
+    "ref": "≤149",
+    "vals": [
+     130
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "fpg",
+    "label": "공복혈당 (FBS)",
+    "unit": "mg/dL",
+    "ref": "70~99",
+    "vals": [
+     102
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "a1c",
+    "label": "당화혈색소 (HbA1c)",
+    "unit": "%",
+    "ref": "4~5.6",
+    "vals": [
+     5.7
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "cr",
+    "label": "크레아티닌",
+    "unit": "mg/dL",
+    "ref": "0.7~1.2",
+    "vals": [
+     0.9
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "egfr",
+    "label": "신사구체여과율 (eGFR)",
+    "unit": "mL/min/1.73m²",
+    "ref": "≥60",
+    "vals": [
+     92
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "tm": [
+   {
+    "k": "afp",
+    "label": "AFP",
+    "unit": "ng/mL",
+    "ref": "≤7",
+    "vals": [
+     11.2
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "cea",
+    "label": "CEA",
+    "unit": "ng/mL",
+    "ref": "≤5",
+    "vals": [
+     2.4
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ca199",
+    "label": "CA19-9",
+    "unit": "U/mL",
+    "ref": "≤37",
+    "vals": [
+     14
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "psa",
+    "label": "PSA",
+    "unit": "ng/mL",
+    "ref": "≤4",
+    "vals": [
+     1.1
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "sero": [
+   {
+    "k": "hbsag",
+    "label": "HBs Ag (B형간염 표면항원)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "양성 (3,120.0)"
+    ],
+    "flags": [
+     "P"
+    ]
+   },
+   {
+    "k": "antihbs",
+    "label": "Anti-HBs (B형간염 표면항체)",
+    "unit": "mIU/mL",
+    "ref": "≥10 양성",
+    "vals": [
+     "음성 (1.0)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hcv",
+    "label": "Anti-HCV (C형간염 항체)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.08)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "uprot",
+    "label": "요단백",
+    "unit": "",
+    "ref": "음성",
+    "vals": [
+     "음성"
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "text": [
+   {
+    "k": "abd_us",
+    "label": "복부초음파",
+    "text": "간 실질 거침, 만성 간질환. 간 우엽 1.6 cm 저에코 고형 결절. 추가 검사 권유."
+   },
+   {
+    "k": "egd",
+    "label": "위내시경",
+    "text": "만성 표재성 위염. 조직검사 미시행."
+   }
+  ],
+  "past": [
+   {
+    "k": "colo",
+    "label": "대장내시경",
+    "date": "2023-08-02",
+    "text": "정상. 용종 없음."
+   }
+  ],
+  "summary": [
+   "B형간염, 간 결절 1.6 cm, AFP 11.2: 소화기내과 진료와 조영 CT 또는 MRI 권유."
+  ]
+ },
+ {
+  "id": "c29",
+  "name": "오은정",
+  "photo": false,
+  "style": "gc",
+  "sex": "F",
+  "birth": 1976,
+  "bm": 4,
+  "date": "2026-05-12",
+  "prior": [],
+  "kind": "종합검진",
+  "meas": {
+   "height": 161,
+   "weight": 60,
+   "waist": 78,
+   "bp": "120/76"
+  },
+  "lab": [
+   {
+    "k": "hb",
+    "label": "혈색소 (Hb)",
+    "unit": "g/dL",
+    "ref": "12~16",
+    "vals": [
+     13.2
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "plt",
+    "label": "혈소판 (PLT)",
+    "unit": "10³/µL",
+    "ref": "150~370",
+    "vals": [
+     255
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ast",
+    "label": "AST (SGOT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     21
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "alt",
+    "label": "ALT (SGPT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     19
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ggt",
+    "label": "감마지티피 (γ-GTP)",
+    "unit": "U/L",
+    "ref": "8~35",
+    "vals": [
+     18
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tc",
+    "label": "총콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤199",
+    "vals": [
+     205
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "hdl",
+    "label": "HDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≥41",
+    "vals": [
+     58
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ldl",
+    "label": "LDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤129",
+    "vals": [
+     126
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tg",
+    "label": "중성지방",
+    "unit": "mg/dL",
+    "ref": "≤149",
+    "vals": [
+     104
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "fpg",
+    "label": "공복혈당 (FBS)",
+    "unit": "mg/dL",
+    "ref": "70~99",
+    "vals": [
+     95
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "a1c",
+    "label": "당화혈색소 (HbA1c)",
+    "unit": "%",
+    "ref": "4~5.6",
+    "vals": [
+     5.6
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cr",
+    "label": "크레아티닌",
+    "unit": "mg/dL",
+    "ref": "0.5~0.9",
+    "vals": [
+     0.7
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "egfr",
+    "label": "신사구체여과율 (eGFR)",
+    "unit": "mL/min/1.73m²",
+    "ref": "≥60",
+    "vals": [
+     96
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "tm": [
+   {
+    "k": "afp",
+    "label": "AFP",
+    "unit": "ng/mL",
+    "ref": "≤7",
+    "vals": [
+     2
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cea",
+    "label": "CEA",
+    "unit": "ng/mL",
+    "ref": "≤5",
+    "vals": [
+     1.3
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ca199",
+    "label": "CA19-9",
+    "unit": "U/mL",
+    "ref": "≤37",
+    "vals": [
+     10
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ca125",
+    "label": "CA125",
+    "unit": "U/mL",
+    "ref": "≤35",
+    "vals": [
+     14
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "sero": [
+   {
+    "k": "hbsag",
+    "label": "HBs Ag (B형간염 표면항원)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.30)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "antihbs",
+    "label": "Anti-HBs (B형간염 표면항체)",
+    "unit": "mIU/mL",
+    "ref": "≥10 양성",
+    "vals": [
+     "양성 (22.0)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hcv",
+    "label": "Anti-HCV (C형간염 항체)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.05)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "uprot",
+    "label": "요단백",
+    "unit": "",
+    "ref": "음성",
+    "vals": [
+     "음성"
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "text": [
+   {
+    "k": "abd_us",
+    "label": "복부초음파",
+    "text": "간 우엽 혈관종 1.1 cm. 담낭 용종 1.2 cm. 외과 진료 권유."
+   },
+   {
+    "k": "egd",
+    "label": "위내시경",
+    "text": "정상 위 점막."
+   }
+  ],
+  "past": [],
+  "summary": [
+   "담낭 용종 12 mm: 외과 진료 권유.",
+   "간 혈관종 1.1 cm: 1년 후 초음파."
+  ]
+ },
+ {
+  "id": "c30",
+  "name": "심재호",
+  "photo": false,
+  "style": "gc",
+  "sex": "M",
+  "birth": 1960,
+  "bm": 7,
+  "date": "2025-11-06",
+  "prior": [],
+  "kind": "종합검진 (귀국 검진)",
+  "meas": {
+   "height": 168,
+   "weight": 71,
+   "waist": 92,
+   "bp": "136/84"
+  },
+  "lab": [
+   {
+    "k": "hb",
+    "label": "혈색소 (Hb)",
+    "unit": "g/dL",
+    "ref": "13~17",
+    "vals": [
+     14.4
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "plt",
+    "label": "혈소판 (PLT)",
+    "unit": "10³/µL",
+    "ref": "150~370",
+    "vals": [
+     210
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ast",
+    "label": "AST (SGOT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     24
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "alt",
+    "label": "ALT (SGPT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     21
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ggt",
+    "label": "감마지티피 (γ-GTP)",
+    "unit": "U/L",
+    "ref": "11~63",
+    "vals": [
+     33
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tc",
+    "label": "총콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤199",
+    "vals": [
+     182
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hdl",
+    "label": "HDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≥41",
+    "vals": [
+     44
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ldl",
+    "label": "LDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤129",
+    "vals": [
+     110
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tg",
+    "label": "중성지방",
+    "unit": "mg/dL",
+    "ref": "≤149",
+    "vals": [
+     140
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "fpg",
+    "label": "공복혈당 (FBS)",
+    "unit": "mg/dL",
+    "ref": "70~99",
+    "vals": [
+     99
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "a1c",
+    "label": "당화혈색소 (HbA1c)",
+    "unit": "%",
+    "ref": "4~5.6",
+    "vals": [
+     5.6
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cr",
+    "label": "크레아티닌",
+    "unit": "mg/dL",
+    "ref": "0.7~1.2",
+    "vals": [
+     1
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "egfr",
+    "label": "신사구체여과율 (eGFR)",
+    "unit": "mL/min/1.73m²",
+    "ref": "≥60",
+    "vals": [
+     78
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "tm": [
+   {
+    "k": "afp",
+    "label": "AFP",
+    "unit": "ng/mL",
+    "ref": "≤7",
+    "vals": [
+     2.6
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cea",
+    "label": "CEA",
+    "unit": "ng/mL",
+    "ref": "≤5",
+    "vals": [
+     2.9
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ca199",
+    "label": "CA19-9",
+    "unit": "U/mL",
+    "ref": "≤37",
+    "vals": [
+     12
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "psa",
+    "label": "PSA",
+    "unit": "ng/mL",
+    "ref": "≤4",
+    "vals": [
+     1.6
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "sero": [
+   {
+    "k": "hbsag",
+    "label": "HBs Ag (B형간염 표면항원)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.36)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "antihbs",
+    "label": "Anti-HBs (B형간염 표면항체)",
+    "unit": "mIU/mL",
+    "ref": "≥10 양성",
+    "vals": [
+     "양성 (19.0)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hcv",
+    "label": "Anti-HCV (C형간염 항체)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.09)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "uprot",
+    "label": "요단백",
+    "unit": "",
+    "ref": "음성",
+    "vals": [
+     "음성"
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "text": [
+   {
+    "k": "abd_us",
+    "label": "복부초음파",
+    "text": "복부 대동맥 직경 4.3 cm, 복부 대동맥류. 혈관외과 진료 권유."
+   },
+   {
+    "k": "egd",
+    "label": "위내시경",
+    "text": "만성 표재성 위염. 조직검사 미시행."
+   }
+  ],
+  "past": [],
+  "summary": [
+   "복부 대동맥류 4.3 cm: 혈관외과 진료, 1년마다 초음파."
+  ]
+ },
+ {
+  "id": "c31",
+  "name": "황금자",
+  "photo": false,
+  "style": "gc",
+  "sex": "F",
+  "birth": 1954,
+  "bm": 1,
+  "date": "2026-09-01",
+  "prior": [],
+  "kind": "종합검진 (귀국 검진)",
+  "meas": {
+   "height": 152,
+   "weight": 56,
+   "waist": 82,
+   "bp": "148/88"
+  },
+  "lab": [
+   {
+    "k": "hb",
+    "label": "혈색소 (Hb)",
+    "unit": "g/dL",
+    "ref": "12~16",
+    "vals": [
+     12.4
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "plt",
+    "label": "혈소판 (PLT)",
+    "unit": "10³/µL",
+    "ref": "150~370",
+    "vals": [
+     220
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ast",
+    "label": "AST (SGOT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     22
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "alt",
+    "label": "ALT (SGPT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     16
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ggt",
+    "label": "감마지티피 (γ-GTP)",
+    "unit": "U/L",
+    "ref": "8~35",
+    "vals": [
+     20
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tc",
+    "label": "총콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤199",
+    "vals": [
+     198
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hdl",
+    "label": "HDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≥41",
+    "vals": [
+     52
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ldl",
+    "label": "LDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤129",
+    "vals": [
+     116
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tg",
+    "label": "중성지방",
+    "unit": "mg/dL",
+    "ref": "≤149",
+    "vals": [
+     140
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "fpg",
+    "label": "공복혈당 (FBS)",
+    "unit": "mg/dL",
+    "ref": "70~99",
+    "vals": [
+     98
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "a1c",
+    "label": "당화혈색소 (HbA1c)",
+    "unit": "%",
+    "ref": "4~5.6",
+    "vals": [
+     5.8
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "cr",
+    "label": "크레아티닌",
+    "unit": "mg/dL",
+    "ref": "0.5~0.9",
+    "vals": [
+     0.82
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "egfr",
+    "label": "신사구체여과율 (eGFR)",
+    "unit": "mL/min/1.73m²",
+    "ref": "≥60",
+    "vals": [
+     70
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tsh",
+    "label": "TSH (갑상선자극호르몬)",
+    "unit": "µIU/mL",
+    "ref": "0.35~4.94",
+    "vals": [
+     2.2
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "tm": [
+   {
+    "k": "afp",
+    "label": "AFP",
+    "unit": "ng/mL",
+    "ref": "≤7",
+    "vals": [
+     2.5
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cea",
+    "label": "CEA",
+    "unit": "ng/mL",
+    "ref": "≤5",
+    "vals": [
+     2
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ca199",
+    "label": "CA19-9",
+    "unit": "U/mL",
+    "ref": "≤37",
+    "vals": [
+     12
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ca125",
+    "label": "CA125",
+    "unit": "U/mL",
+    "ref": "≤35",
+    "vals": [
+     9
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "sero": [
+   {
+    "k": "hbsag",
+    "label": "HBs Ag (B형간염 표면항원)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.40)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "antihbs",
+    "label": "Anti-HBs (B형간염 표면항체)",
+    "unit": "mIU/mL",
+    "ref": "≥10 양성",
+    "vals": [
+     "양성 (14.0)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hcv",
+    "label": "Anti-HCV (C형간염 항체)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.09)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "uprot",
+    "label": "요단백",
+    "unit": "",
+    "ref": "음성",
+    "vals": [
+     "음성"
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "text": [
+   {
+    "k": "ecg",
+    "label": "심전도",
+    "text": "심방세동, 심박수 96회. 순환기내과 진료 권유."
+   },
+   {
+    "k": "mammo",
+    "label": "유방촬영",
+    "text": "지방형 유방 (A). BI-RADS 1."
+   },
+   {
+    "k": "egd",
+    "label": "위내시경",
+    "text": "만성 위축성 위염 (전정부). 조직검사 미시행."
+   }
+  ],
+  "past": [
+   {
+    "k": "colo",
+    "label": "대장내시경",
+    "date": "2021-09-14",
+    "text": "정상. 용종 없음."
+   }
+  ],
+  "summary": [
+   "심방세동: 순환기내과 진료 권유.",
+   "고혈압 의심 (148/88)."
+  ]
+ },
+ {
+  "id": "c32",
+  "name": "조영민",
+  "photo": false,
+  "style": "gc",
+  "sex": "M",
+  "birth": 1970,
+  "bm": 10,
+  "date": "2026-03-25",
+  "prior": [],
+  "kind": "종합검진 (심장 정밀)",
+  "meas": {
+   "height": 174,
+   "weight": 74,
+   "waist": 88,
+   "bp": "128/80"
+  },
+  "lab": [
+   {
+    "k": "hb",
+    "label": "혈색소 (Hb)",
+    "unit": "g/dL",
+    "ref": "13~17",
+    "vals": [
+     15
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "plt",
+    "label": "혈소판 (PLT)",
+    "unit": "10³/µL",
+    "ref": "150~370",
+    "vals": [
+     228
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ast",
+    "label": "AST (SGOT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     24
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "alt",
+    "label": "ALT (SGPT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     26
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ggt",
+    "label": "감마지티피 (γ-GTP)",
+    "unit": "U/L",
+    "ref": "11~63",
+    "vals": [
+     30
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tc",
+    "label": "총콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤199",
+    "vals": [
+     204
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "hdl",
+    "label": "HDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≥41",
+    "vals": [
+     48
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ldl",
+    "label": "LDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤129",
+    "vals": [
+     128
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tg",
+    "label": "중성지방",
+    "unit": "mg/dL",
+    "ref": "≤149",
+    "vals": [
+     140
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "fpg",
+    "label": "공복혈당 (FBS)",
+    "unit": "mg/dL",
+    "ref": "70~99",
+    "vals": [
+     96
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "a1c",
+    "label": "당화혈색소 (HbA1c)",
+    "unit": "%",
+    "ref": "4~5.6",
+    "vals": [
+     5.6
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cr",
+    "label": "크레아티닌",
+    "unit": "mg/dL",
+    "ref": "0.7~1.2",
+    "vals": [
+     0.94
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "egfr",
+    "label": "신사구체여과율 (eGFR)",
+    "unit": "mL/min/1.73m²",
+    "ref": "≥60",
+    "vals": [
+     90
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "tm": [
+   {
+    "k": "afp",
+    "label": "AFP",
+    "unit": "ng/mL",
+    "ref": "≤7",
+    "vals": [
+     2.4
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cea",
+    "label": "CEA",
+    "unit": "ng/mL",
+    "ref": "≤5",
+    "vals": [
+     2.1
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ca199",
+    "label": "CA19-9",
+    "unit": "U/mL",
+    "ref": "≤37",
+    "vals": [
+     9
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "psa",
+    "label": "PSA",
+    "unit": "ng/mL",
+    "ref": "≤4",
+    "vals": [
+     0.9
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "sero": [
+   {
+    "k": "hbsag",
+    "label": "HBs Ag (B형간염 표면항원)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.31)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "antihbs",
+    "label": "Anti-HBs (B형간염 표면항체)",
+    "unit": "mIU/mL",
+    "ref": "≥10 양성",
+    "vals": [
+     "양성 (31.0)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hcv",
+    "label": "Anti-HCV (C형간염 항체)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.07)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "uprot",
+    "label": "요단백",
+    "unit": "",
+    "ref": "음성",
+    "vals": [
+     "음성"
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "text": [
+   {
+    "k": "cac",
+    "label": "관상동맥 석회화 CT",
+    "text": "관상동맥 석회화 점수 180 (Agatston). 경도에서 중등도 석회화."
+   },
+   {
+    "k": "egd",
+    "label": "위내시경",
+    "text": "정상 위 점막."
+   }
+  ],
+  "past": [],
+  "summary": [
+   "관상동맥 석회화 점수 180: 순환기내과 진료와 고지혈증 치료 권유."
+  ]
+ },
+ {
+  "id": "c33",
+  "name": "임동욱",
+  "photo": false,
+  "style": "gc",
+  "sex": "M",
+  "birth": 1966,
+  "bm": 2,
+  "date": "2026-01-15",
+  "prior": [],
+  "kind": "종합검진 (심장 정밀)",
+  "meas": {
+   "height": 171,
+   "weight": 70,
+   "waist": 86,
+   "bp": "136/84"
+  },
+  "lab": [
+   {
+    "k": "hb",
+    "label": "혈색소 (Hb)",
+    "unit": "g/dL",
+    "ref": "13~17",
+    "vals": [
+     14.7
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "plt",
+    "label": "혈소판 (PLT)",
+    "unit": "10³/µL",
+    "ref": "150~370",
+    "vals": [
+     219
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ast",
+    "label": "AST (SGOT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     22
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "alt",
+    "label": "ALT (SGPT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     20
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ggt",
+    "label": "감마지티피 (γ-GTP)",
+    "unit": "U/L",
+    "ref": "11~63",
+    "vals": [
+     27
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tc",
+    "label": "총콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤199",
+    "vals": [
+     225
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "hdl",
+    "label": "HDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≥41",
+    "vals": [
+     45
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ldl",
+    "label": "LDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤129",
+    "vals": [
+     145
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "tg",
+    "label": "중성지방",
+    "unit": "mg/dL",
+    "ref": "≤149",
+    "vals": [
+     150
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "fpg",
+    "label": "공복혈당 (FBS)",
+    "unit": "mg/dL",
+    "ref": "70~99",
+    "vals": [
+     99
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "a1c",
+    "label": "당화혈색소 (HbA1c)",
+    "unit": "%",
+    "ref": "4~5.6",
+    "vals": [
+     5.6
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cr",
+    "label": "크레아티닌",
+    "unit": "mg/dL",
+    "ref": "0.7~1.2",
+    "vals": [
+     0.95
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "egfr",
+    "label": "신사구체여과율 (eGFR)",
+    "unit": "mL/min/1.73m²",
+    "ref": "≥60",
+    "vals": [
+     86
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "tm": [
+   {
+    "k": "afp",
+    "label": "AFP",
+    "unit": "ng/mL",
+    "ref": "≤7",
+    "vals": [
+     2.2
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cea",
+    "label": "CEA",
+    "unit": "ng/mL",
+    "ref": "≤5",
+    "vals": [
+     2
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ca199",
+    "label": "CA19-9",
+    "unit": "U/mL",
+    "ref": "≤37",
+    "vals": [
+     10
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "psa",
+    "label": "PSA",
+    "unit": "ng/mL",
+    "ref": "≤4",
+    "vals": [
+     1.2
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "sero": [
+   {
+    "k": "hbsag",
+    "label": "HBs Ag (B형간염 표면항원)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.34)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "antihbs",
+    "label": "Anti-HBs (B형간염 표면항체)",
+    "unit": "mIU/mL",
+    "ref": "≥10 양성",
+    "vals": [
+     "양성 (17.0)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hcv",
+    "label": "Anti-HCV (C형간염 항체)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.06)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "uprot",
+    "label": "요단백",
+    "unit": "",
+    "ref": "음성",
+    "vals": [
+     "음성"
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "text": [
+   {
+    "k": "cac",
+    "label": "관상동맥 석회화 CT",
+    "text": "관상동맥 석회화 점수 0 (Agatston)."
+   },
+   {
+    "k": "egd",
+    "label": "위내시경",
+    "text": "정상 위 점막."
+   }
+  ],
+  "past": [],
+  "summary": [
+   "고콜레스테롤혈증 경계 (LDL 145). 관상동맥 석회화 없음."
+  ]
+ },
+ {
+  "id": "c34",
+  "name": "정다은",
+  "photo": false,
+  "style": "gc",
+  "sex": "F",
+  "birth": 1992,
+  "bm": 11,
+  "date": "2026-06-03",
+  "prior": [
+   "2025-12-02",
+   "2025-06-10"
+  ],
+  "kind": "종합검진 (여성 정밀)",
+  "meas": {
+   "height": 160,
+   "weight": 50,
+   "waist": 64,
+   "bp": "102/66"
+  },
+  "lab": [
+   {
+    "k": "hb",
+    "label": "혈색소 (Hb)",
+    "unit": "g/dL",
+    "ref": "12~16",
+    "vals": [
+     12.9,
+     13,
+     12.8
+    ],
+    "flags": [
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "k": "plt",
+    "label": "혈소판 (PLT)",
+    "unit": "10³/µL",
+    "ref": "150~370",
+    "vals": [
+     281,
+     270,
+     266
+    ],
+    "flags": [
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "k": "ast",
+    "label": "AST (SGOT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     17,
+     18,
+     16
+    ],
+    "flags": [
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "k": "alt",
+    "label": "ALT (SGPT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     11,
+     12,
+     10
+    ],
+    "flags": [
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "k": "tc",
+    "label": "총콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤199",
+    "vals": [
+     190,
+     185,
+     192
+    ],
+    "flags": [
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "k": "hdl",
+    "label": "HDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≥41",
+    "vals": [
+     66,
+     64,
+     65
+    ],
+    "flags": [
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "k": "ldl",
+    "label": "LDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤129",
+    "vals": [
+     108,
+     104,
+     110
+    ],
+    "flags": [
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "k": "tg",
+    "label": "중성지방",
+    "unit": "mg/dL",
+    "ref": "≤149",
+    "vals": [
+     60,
+     62,
+     58
+    ],
+    "flags": [
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "k": "fpg",
+    "label": "공복혈당 (FBS)",
+    "unit": "mg/dL",
+    "ref": "70~99",
+    "vals": [
+     88,
+     90,
+     86
+    ],
+    "flags": [
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "k": "a1c",
+    "label": "당화혈색소 (HbA1c)",
+    "unit": "%",
+    "ref": "4~5.6",
+    "vals": [
+     5.3,
+     5.3,
+     5.2
+    ],
+    "flags": [
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "k": "cr",
+    "label": "크레아티닌",
+    "unit": "mg/dL",
+    "ref": "0.5~0.9",
+    "vals": [
+     0.64
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "egfr",
+    "label": "신사구체여과율 (eGFR)",
+    "unit": "mL/min/1.73m²",
+    "ref": "≥60",
+    "vals": [
+     118
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "tm": [
+   {
+    "k": "afp",
+    "label": "AFP",
+    "unit": "ng/mL",
+    "ref": "≤7",
+    "vals": [
+     1.6
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cea",
+    "label": "CEA",
+    "unit": "ng/mL",
+    "ref": "≤5",
+    "vals": [
+     0.8
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ca199",
+    "label": "CA19-9",
+    "unit": "U/mL",
+    "ref": "≤37",
+    "vals": [
+     7
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ca125",
+    "label": "CA125",
+    "unit": "U/mL",
+    "ref": "≤35",
+    "vals": [
+     16
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "sero": [
+   {
+    "k": "hbsag",
+    "label": "HBs Ag (B형간염 표면항원)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.30)",
+     "음성",
+     "음성"
+    ],
+    "flags": [
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "k": "antihbs",
+    "label": "Anti-HBs (B형간염 표면항체)",
+    "unit": "mIU/mL",
+    "ref": "≥10 양성",
+    "vals": [
+     "양성 (34.0)",
+     "양성 (36.0)",
+     "양성 (38.0)"
+    ],
+    "flags": [
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "k": "hcv",
+    "label": "Anti-HCV (C형간염 항체)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.05)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "uprot",
+    "label": "요단백",
+    "unit": "",
+    "ref": "음성",
+    "vals": [
+     "음성"
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "text": [
+   {
+    "k": "breast_us",
+    "label": "유방초음파",
+    "text": "좌측 3시 방향 0.95 cm 저에코 결절 (C3, 이전 0.70 cm). 6개월 후 추적 또는 조직검사 고려."
+   },
+   {
+    "k": "pap",
+    "label": "자궁경부세포검사",
+    "text": "Negative for intraepithelial lesion or malignancy."
+   },
+   {
+    "k": "egd",
+    "label": "위내시경",
+    "text": "정상 위 점막."
+   }
+  ],
+  "past": [
+   {
+    "k": "breast_us",
+    "label": "유방초음파",
+    "date": "2025-06-10",
+    "text": "좌측 3시 방향 0.68 cm 저에코 결절 (C3)."
+   }
+  ],
+  "summary": [
+   "유방 결절 크기 증가 (0.70 → 0.95 cm): 유방외과 진료 권유."
+  ]
+ },
+ {
+  "id": "c35",
+  "name": "이미숙",
+  "photo": false,
+  "style": "gc",
+  "sex": "F",
+  "birth": 1982,
+  "bm": 7,
+  "date": "2026-04-22",
+  "prior": [],
+  "kind": "종합검진 (여성 정밀)",
+  "meas": {
+   "height": 163,
+   "weight": 57,
+   "waist": 72,
+   "bp": "114/72"
+  },
+  "lab": [
+   {
+    "k": "hb",
+    "label": "혈색소 (Hb)",
+    "unit": "g/dL",
+    "ref": "12~16",
+    "vals": [
+     13
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "plt",
+    "label": "혈소판 (PLT)",
+    "unit": "10³/µL",
+    "ref": "150~370",
+    "vals": [
+     245
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ast",
+    "label": "AST (SGOT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     19
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "alt",
+    "label": "ALT (SGPT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     14
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tc",
+    "label": "총콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤199",
+    "vals": [
+     196
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hdl",
+    "label": "HDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≥41",
+    "vals": [
+     61
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ldl",
+    "label": "LDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤129",
+    "vals": [
+     116
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tg",
+    "label": "중성지방",
+    "unit": "mg/dL",
+    "ref": "≤149",
+    "vals": [
+     88
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "fpg",
+    "label": "공복혈당 (FBS)",
+    "unit": "mg/dL",
+    "ref": "70~99",
+    "vals": [
+     91
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "a1c",
+    "label": "당화혈색소 (HbA1c)",
+    "unit": "%",
+    "ref": "4~5.6",
+    "vals": [
+     5.4
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cr",
+    "label": "크레아티닌",
+    "unit": "mg/dL",
+    "ref": "0.5~0.9",
+    "vals": [
+     0.66
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "egfr",
+    "label": "신사구체여과율 (eGFR)",
+    "unit": "mL/min/1.73m²",
+    "ref": "≥60",
+    "vals": [
+     104
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "tm": [
+   {
+    "k": "ca125",
+    "label": "CA125",
+    "unit": "U/mL",
+    "ref": "≤35",
+    "vals": [
+     14
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "sero": [
+   {
+    "k": "hbsag",
+    "label": "HBs Ag (B형간염 표면항원)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.32)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "antihbs",
+    "label": "Anti-HBs (B형간염 표면항체)",
+    "unit": "mIU/mL",
+    "ref": "≥10 양성",
+    "vals": [
+     "양성 (29.0)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hcv",
+    "label": "Anti-HCV (C형간염 항체)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.06)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "uprot",
+    "label": "요단백",
+    "unit": "",
+    "ref": "음성",
+    "vals": [
+     "음성"
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "text": [
+   {
+    "k": "breast_us",
+    "label": "유방초음파",
+    "text": "우측 2시 방향 0.72 cm 저에코 결절 (C3). 이전과 크기 변화 없음."
+   },
+   {
+    "k": "mammo",
+    "label": "유방촬영",
+    "text": "치밀유방 (C). BI-RADS 2."
+   },
+   {
+    "k": "pap",
+    "label": "자궁경부세포검사",
+    "text": "Negative for intraepithelial lesion or malignancy."
+   }
+  ],
+  "past": [
+   {
+    "k": "breast_us",
+    "label": "유방초음파",
+    "date": "2023-10-18",
+    "text": "우측 2시 방향 0.70 cm 저에코 결절 (C3)."
+   }
+  ],
+  "summary": [
+   "유방 결절 0.72 cm (C3): 크기 변화 없음."
+  ]
+ },
+ {
+  "id": "c36",
+  "name": "최병규",
+  "photo": false,
+  "style": "gc",
+  "sex": "M",
+  "birth": 1974,
+  "bm": 4,
+  "date": "2025-05-27",
+  "prior": [],
+  "kind": "국가건강검진 + 암검진",
+  "meas": {
+   "height": 173,
+   "weight": 74,
+   "waist": 88,
+   "bp": "126/80"
+  },
+  "lab": [
+   {
+    "k": "hb",
+    "label": "혈색소 (Hb)",
+    "unit": "g/dL",
+    "ref": "13~17",
+    "vals": [
+     15.1
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "plt",
+    "label": "혈소판 (PLT)",
+    "unit": "10³/µL",
+    "ref": "150~370",
+    "vals": [
+     236
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ast",
+    "label": "AST (SGOT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     25
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "alt",
+    "label": "ALT (SGPT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     28
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ggt",
+    "label": "감마지티피 (γ-GTP)",
+    "unit": "U/L",
+    "ref": "11~63",
+    "vals": [
+     36
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tc",
+    "label": "총콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤199",
+    "vals": [
+     198
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hdl",
+    "label": "HDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≥41",
+    "vals": [
+     47
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ldl",
+    "label": "LDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤129",
+    "vals": [
+     124
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tg",
+    "label": "중성지방",
+    "unit": "mg/dL",
+    "ref": "≤149",
+    "vals": [
+     140
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "fpg",
+    "label": "공복혈당 (FBS)",
+    "unit": "mg/dL",
+    "ref": "70~99",
+    "vals": [
+     96
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "a1c",
+    "label": "당화혈색소 (HbA1c)",
+    "unit": "%",
+    "ref": "4~5.6",
+    "vals": [
+     5.6
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cr",
+    "label": "크레아티닌",
+    "unit": "mg/dL",
+    "ref": "0.7~1.2",
+    "vals": [
+     0.98
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "egfr",
+    "label": "신사구체여과율 (eGFR)",
+    "unit": "mL/min/1.73m²",
+    "ref": "≥60",
+    "vals": [
+     88
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "tm": [],
+  "sero": [
+   {
+    "k": "hbsag",
+    "label": "HBs Ag (B형간염 표면항원)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "antihbs",
+    "label": "Anti-HBs (B형간염 표면항체)",
+    "unit": "mIU/mL",
+    "ref": "≥10 양성",
+    "vals": [
+     "양성"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "uprot",
+    "label": "요단백",
+    "unit": "",
+    "ref": "음성",
+    "vals": [
+     "음성"
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "text": [
+   {
+    "k": "fit",
+    "label": "분변잠혈검사 (FIT)",
+    "text": "양성."
+   },
+   {
+    "k": "egd",
+    "label": "위내시경",
+    "text": "만성 표재성 위염. 조직검사 미시행."
+   }
+  ],
+  "past": [],
+  "summary": [
+   "분변잠혈 양성: 대장내시경 권유."
+  ]
+ },
+ {
+  "id": "c37",
+  "name": "하윤서",
+  "photo": false,
+  "style": "gc",
+  "sex": "F",
+  "birth": 1985,
+  "bm": 2,
+  "date": "2026-06-30",
+  "prior": [],
+  "kind": "종합검진 (여성 정밀)",
+  "meas": {
+   "height": 165,
+   "weight": 57,
+   "waist": 70,
+   "bp": "110/70"
+  },
+  "lab": [
+   {
+    "k": "hb",
+    "label": "혈색소 (Hb)",
+    "unit": "g/dL",
+    "ref": "12~16",
+    "vals": [
+     13
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "plt",
+    "label": "혈소판 (PLT)",
+    "unit": "10³/µL",
+    "ref": "150~370",
+    "vals": [
+     250
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ast",
+    "label": "AST (SGOT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     18
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "alt",
+    "label": "ALT (SGPT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     13
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tc",
+    "label": "총콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤199",
+    "vals": [
+     182
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hdl",
+    "label": "HDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≥41",
+    "vals": [
+     64
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ldl",
+    "label": "LDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤129",
+    "vals": [
+     102
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tg",
+    "label": "중성지방",
+    "unit": "mg/dL",
+    "ref": "≤149",
+    "vals": [
+     70
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "fpg",
+    "label": "공복혈당 (FBS)",
+    "unit": "mg/dL",
+    "ref": "70~99",
+    "vals": [
+     88
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "a1c",
+    "label": "당화혈색소 (HbA1c)",
+    "unit": "%",
+    "ref": "4~5.6",
+    "vals": [
+     5.3
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cr",
+    "label": "크레아티닌",
+    "unit": "mg/dL",
+    "ref": "0.5~0.9",
+    "vals": [
+     0.66
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "egfr",
+    "label": "신사구체여과율 (eGFR)",
+    "unit": "mL/min/1.73m²",
+    "ref": "≥60",
+    "vals": [
+     108
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "tm": [
+   {
+    "k": "ca125",
+    "label": "CA125",
+    "unit": "U/mL",
+    "ref": "≤35",
+    "vals": [
+     13
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "sero": [
+   {
+    "k": "hbsag",
+    "label": "HBs Ag (B형간염 표면항원)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.30)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "antihbs",
+    "label": "Anti-HBs (B형간염 표면항체)",
+    "unit": "mIU/mL",
+    "ref": "≥10 양성",
+    "vals": [
+     "양성 (61.0)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hcv",
+    "label": "Anti-HCV (C형간염 항체)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.05)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "uprot",
+    "label": "요단백",
+    "unit": "",
+    "ref": "음성",
+    "vals": [
+     "음성"
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "text": [
+   {
+    "k": "breast_us",
+    "label": "유방초음파",
+    "text": "좌측 1시 방향 1.1 cm 불규칙한 저에코 종괴, BI-RADS 4A. 조직검사 권유."
+   },
+   {
+    "k": "mammo",
+    "label": "유방촬영",
+    "text": "치밀유방 (D). BI-RADS 0, 추가 검사 필요."
+   },
+   {
+    "k": "pap",
+    "label": "자궁경부세포검사",
+    "text": "Negative for intraepithelial lesion or malignancy."
+   }
+  ],
+  "past": [],
+  "summary": [
+   "좌측 유방 1.1 cm 종괴 (BI-RADS 4A): 조직검사 권유."
+  ]
+ },
+ {
+  "id": "c38",
+  "name": "백상현",
+  "photo": false,
+  "style": "gc",
+  "sex": "M",
+  "birth": 1963,
+  "bm": 5,
+  "date": "2026-03-03",
+  "prior": [
+   "2024-03-05"
+  ],
+  "kind": "종합검진 (귀국 검진)",
+  "meas": {
+   "height": 168,
+   "weight": 72,
+   "waist": 92,
+   "bp": "138/86"
+  },
+  "lab": [
+   {
+    "k": "hb",
+    "label": "혈색소 (Hb)",
+    "unit": "g/dL",
+    "ref": "13~17",
+    "vals": [
+     13.6,
+     14.4
+    ],
+    "flags": [
+     "",
+     ""
+    ]
+   },
+   {
+    "k": "plt",
+    "label": "혈소판 (PLT)",
+    "unit": "10³/µL",
+    "ref": "150~370",
+    "vals": [
+     214,
+     220
+    ],
+    "flags": [
+     "",
+     ""
+    ]
+   },
+   {
+    "k": "ast",
+    "label": "AST (SGOT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     22,
+     24
+    ],
+    "flags": [
+     "",
+     ""
+    ]
+   },
+   {
+    "k": "alt",
+    "label": "ALT (SGPT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     20,
+     22
+    ],
+    "flags": [
+     "",
+     ""
+    ]
+   },
+   {
+    "k": "tc",
+    "label": "총콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤199",
+    "vals": [
+     188,
+     196
+    ],
+    "flags": [
+     "",
+     ""
+    ]
+   },
+   {
+    "k": "hdl",
+    "label": "HDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≥41",
+    "vals": [
+     42,
+     44
+    ],
+    "flags": [
+     "",
+     ""
+    ]
+   },
+   {
+    "k": "ldl",
+    "label": "LDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤129",
+    "vals": [
+     112,
+     118
+    ],
+    "flags": [
+     "",
+     ""
+    ]
+   },
+   {
+    "k": "tg",
+    "label": "중성지방",
+    "unit": "mg/dL",
+    "ref": "≤149",
+    "vals": [
+     170,
+     160
+    ],
+    "flags": [
+     "H",
+     "H"
+    ]
+   },
+   {
+    "k": "fpg",
+    "label": "공복혈당 (FBS)",
+    "unit": "mg/dL",
+    "ref": "70~99",
+    "vals": [
+     108,
+     104
+    ],
+    "flags": [
+     "H",
+     "H"
+    ]
+   },
+   {
+    "k": "a1c",
+    "label": "당화혈색소 (HbA1c)",
+    "unit": "%",
+    "ref": "4~5.6",
+    "vals": [
+     6.1,
+     5.9
+    ],
+    "flags": [
+     "H",
+     "H"
+    ]
+   },
+   {
+    "k": "cr",
+    "label": "크레아티닌",
+    "unit": "mg/dL",
+    "ref": "0.7~1.2",
+    "vals": [
+     1.48,
+     1.1
+    ],
+    "flags": [
+     "H",
+     ""
+    ]
+   },
+   {
+    "k": "egfr",
+    "label": "신사구체여과율 (eGFR)",
+    "unit": "mL/min/1.73m²",
+    "ref": "≥60",
+    "vals": [
+     51,
+     72
+    ],
+    "flags": [
+     "L",
+     ""
+    ]
+   },
+   {
+    "k": "uric",
+    "label": "요산",
+    "unit": "mg/dL",
+    "ref": "3.4~7",
+    "vals": [
+     7.9,
+     7.2
+    ],
+    "flags": [
+     "H",
+     "H"
+    ]
+   }
+  ],
+  "tm": [
+   {
+    "k": "afp",
+    "label": "AFP",
+    "unit": "ng/mL",
+    "ref": "≤7",
+    "vals": [
+     2.6
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cea",
+    "label": "CEA",
+    "unit": "ng/mL",
+    "ref": "≤5",
+    "vals": [
+     2.5
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ca199",
+    "label": "CA19-9",
+    "unit": "U/mL",
+    "ref": "≤37",
+    "vals": [
+     12
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "psa",
+    "label": "PSA",
+    "unit": "ng/mL",
+    "ref": "≤4",
+    "vals": [
+     1.3
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "sero": [
+   {
+    "k": "hbsag",
+    "label": "HBs Ag (B형간염 표면항원)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.33)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "antihbs",
+    "label": "Anti-HBs (B형간염 표면항체)",
+    "unit": "mIU/mL",
+    "ref": "≥10 양성",
+    "vals": [
+     "양성 (20.0)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hcv",
+    "label": "Anti-HCV (C형간염 항체)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.08)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "uprot",
+    "label": "요단백",
+    "unit": "",
+    "ref": "음성",
+    "vals": [
+     "양성 (1+)",
+     "음성"
+    ],
+    "flags": [
+     "P",
+     ""
+    ]
+   }
+  ],
+  "text": [
+   {
+    "k": "abd_us",
+    "label": "복부초음파",
+    "text": "양측 신장 실질 에코 증가. 경도 지방간."
+   },
+   {
+    "k": "egd",
+    "label": "위내시경",
+    "text": "만성 표재성 위염. 조직검사 미시행."
+   }
+  ],
+  "past": [],
+  "summary": [
+   "신기능 저하 (eGFR 72 → 51), 단백뇨: 신장내과 진료 권유."
+  ]
+ },
+ {
+  "id": "c39",
+  "name": "안태준",
+  "photo": false,
+  "style": "gc",
+  "sex": "M",
+  "birth": 1979,
+  "bm": 9,
+  "date": "2026-07-14",
+  "prior": [
+   "2024-07-09"
+  ],
+  "kind": "종합검진",
+  "meas": {
+   "height": 175,
+   "weight": 84,
+   "waist": 96,
+   "bp": "132/84"
+  },
+  "lab": [
+   {
+    "k": "hb",
+    "label": "혈색소 (Hb)",
+    "unit": "g/dL",
+    "ref": "13~17",
+    "vals": [
+     15.4,
+     15.2
+    ],
+    "flags": [
+     "",
+     ""
+    ]
+   },
+   {
+    "k": "plt",
+    "label": "혈소판 (PLT)",
+    "unit": "10³/µL",
+    "ref": "150~370",
+    "vals": [
+     240,
+     236
+    ],
+    "flags": [
+     "",
+     ""
+    ]
+   },
+   {
+    "k": "ast",
+    "label": "AST (SGOT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     30,
+     28
+    ],
+    "flags": [
+     "",
+     ""
+    ]
+   },
+   {
+    "k": "alt",
+    "label": "ALT (SGPT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     42,
+     38
+    ],
+    "flags": [
+     "H",
+     ""
+    ]
+   },
+   {
+    "k": "tc",
+    "label": "총콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤199",
+    "vals": [
+     214,
+     206
+    ],
+    "flags": [
+     "H",
+     "H"
+    ]
+   },
+   {
+    "k": "hdl",
+    "label": "HDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≥41",
+    "vals": [
+     40,
+     41
+    ],
+    "flags": [
+     "L",
+     ""
+    ]
+   },
+   {
+    "k": "ldl",
+    "label": "LDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤129",
+    "vals": [
+     136,
+     130
+    ],
+    "flags": [
+     "H",
+     "H"
+    ]
+   },
+   {
+    "k": "tg",
+    "label": "중성지방",
+    "unit": "mg/dL",
+    "ref": "≤149",
+    "vals": [
+     220,
+     196
+    ],
+    "flags": [
+     "H",
+     "H"
+    ]
+   },
+   {
+    "k": "fpg",
+    "label": "공복혈당 (FBS)",
+    "unit": "mg/dL",
+    "ref": "70~99",
+    "vals": [
+     118,
+     112
+    ],
+    "flags": [
+     "H",
+     "H"
+    ]
+   },
+   {
+    "k": "a1c",
+    "label": "당화혈색소 (HbA1c)",
+    "unit": "%",
+    "ref": "4~5.6",
+    "vals": [
+     6.8,
+     6.6
+    ],
+    "flags": [
+     "H",
+     "H"
+    ]
+   },
+   {
+    "k": "cr",
+    "label": "크레아티닌",
+    "unit": "mg/dL",
+    "ref": "0.7~1.2",
+    "vals": [
+     0.9,
+     0.88
+    ],
+    "flags": [
+     "",
+     ""
+    ]
+   },
+   {
+    "k": "egfr",
+    "label": "신사구체여과율 (eGFR)",
+    "unit": "mL/min/1.73m²",
+    "ref": "≥60",
+    "vals": [
+     98,
+     101
+    ],
+    "flags": [
+     "",
+     ""
+    ]
+   }
+  ],
+  "tm": [
+   {
+    "k": "afp",
+    "label": "AFP",
+    "unit": "ng/mL",
+    "ref": "≤7",
+    "vals": [
+     2.2
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cea",
+    "label": "CEA",
+    "unit": "ng/mL",
+    "ref": "≤5",
+    "vals": [
+     1.8
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ca199",
+    "label": "CA19-9",
+    "unit": "U/mL",
+    "ref": "≤37",
+    "vals": [
+     9
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "sero": [
+   {
+    "k": "hbsag",
+    "label": "HBs Ag (B형간염 표면항원)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.29)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "antihbs",
+    "label": "Anti-HBs (B형간염 표면항체)",
+    "unit": "mIU/mL",
+    "ref": "≥10 양성",
+    "vals": [
+     "양성 (24.0)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "hcv",
+    "label": "Anti-HCV (C형간염 항체)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성 (0.07)"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "uprot",
+    "label": "요단백",
+    "unit": "",
+    "ref": "음성",
+    "vals": [
+     "음성"
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "text": [
+   {
+    "k": "abd_us",
+    "label": "복부초음파",
+    "text": "중등도 지방간."
+   },
+   {
+    "k": "egd",
+    "label": "위내시경",
+    "text": "정상 위 점막."
+   }
+  ],
+  "past": [],
+  "summary": [
+   "당뇨병 (당화혈색소 6.8%, 2년 전 6.6%): 내과 진료와 치료 권유."
+  ]
+ },
+ {
+  "id": "c40",
+  "name": "유순덕",
+  "photo": false,
+  "style": "old",
+  "sex": "F",
+  "birth": 1967,
+  "bm": 3,
+  "date": "2019-08-13",
+  "prior": [],
+  "kind": "국가건강검진 + 암검진",
+  "meas": {
+   "height": 156,
+   "weight": 54,
+   "waist": 74,
+   "bp": "122/78"
+  },
+  "lab": [
+   {
+    "k": "hb",
+    "label": "혈색소 (Hb)",
+    "unit": "g/dL",
+    "ref": "12~16",
+    "vals": [
+     12.9
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ast",
+    "label": "AST (SGOT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     20
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "alt",
+    "label": "ALT (SGPT)",
+    "unit": "U/L",
+    "ref": "≤40",
+    "vals": [
+     17
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "tc",
+    "label": "총콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤199",
+    "vals": [
+     214
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "hdl",
+    "label": "HDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≥41",
+    "vals": [
+     58
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "ldl",
+    "label": "LDL 콜레스테롤",
+    "unit": "mg/dL",
+    "ref": "≤129",
+    "vals": [
+     134
+    ],
+    "flags": [
+     "H"
+    ]
+   },
+   {
+    "k": "tg",
+    "label": "중성지방",
+    "unit": "mg/dL",
+    "ref": "≤149",
+    "vals": [
+     104
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "fpg",
+    "label": "공복혈당 (FBS)",
+    "unit": "mg/dL",
+    "ref": "70~99",
+    "vals": [
+     96
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "cr",
+    "label": "크레아티닌",
+    "unit": "mg/dL",
+    "ref": "0.5~0.9",
+    "vals": [
+     0.68
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "egfr",
+    "label": "신사구체여과율 (eGFR)",
+    "unit": "mL/min/1.73m²",
+    "ref": "≥60",
+    "vals": [
+     92
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "tm": [],
+  "sero": [
+   {
+    "k": "hbsag",
+    "label": "HBs Ag (B형간염 표면항원)",
+    "unit": "COI",
+    "ref": "<1.0 음성",
+    "vals": [
+     "음성"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "antihbs",
+    "label": "Anti-HBs (B형간염 표면항체)",
+    "unit": "mIU/mL",
+    "ref": "≥10 양성",
+    "vals": [
+     "양성"
+    ],
+    "flags": [
+     ""
+    ]
+   },
+   {
+    "k": "uprot",
+    "label": "요단백",
+    "unit": "",
+    "ref": "음성",
+    "vals": [
+     "음성"
+    ],
+    "flags": [
+     ""
+    ]
+   }
+  ],
+  "text": [
+   {
+    "k": "mammo",
+    "label": "유방촬영",
+    "text": "특이 소견 없음. BI-RADS 1."
+   },
+   {
+    "k": "pap",
+    "label": "자궁경부세포검사",
+    "text": "정상 (NILM)."
+   },
+   {
+    "k": "egd",
+    "label": "위내시경",
+    "text": "만성 표재성 위염."
+   }
+  ],
+  "past": [],
+  "summary": [
+   "정상 B (경계): 이상지질혈증 관리."
+  ]
+ }
+]

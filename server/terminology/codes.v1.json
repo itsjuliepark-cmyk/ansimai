@@ -1,0 +1,1863 @@
+{
+ "version": "v1",
+ "codes": [
+  {
+   "system": "ICD-10-CM",
+   "code": "B18.1",
+   "display": "",
+   "context": "Reconnect to hepatitis B care",
+   "from": [
+    "engine.js",
+    "item:hbv_relink",
+    "item:hcc_surv"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "B18.2",
+   "display": "",
+   "context": "",
+   "from": [
+    "engine.js"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "B96.81",
+   "display": "",
+   "context": "H. pylori test (breath or stool antigen)",
+   "from": [
+    "engine.js",
+    "item:hp_cured",
+    "item:hp_neg",
+    "item:hp_test",
+    "item:hp_treat"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "D13.1",
+   "display": "",
+   "context": "Gastric adenoma or dysplasia",
+   "from": [
+    "engine.js",
+    "finding:gastric_neoplasia"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "D18.03",
+   "display": "",
+   "context": "Liver lesion, described as benign (cyst or hemangioma)",
+   "from": [
+    "engine.js",
+    "finding:liver_lesion"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "D49.0",
+   "display": "",
+   "context": "",
+   "from": [
+    "engine.js"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "D50.9",
+   "display": "",
+   "context": "Iron deficiency anemia: upper and lower endoscopy",
+   "from": [
+    "engine.js",
+    "item:anemia"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "D64.9",
+   "display": "",
+   "context": "",
+   "from": [
+    "engine.js"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "E04.1",
+   "display": "",
+   "context": "Thyroid nodule 1.2 cm, K-TIRADS 4",
+   "from": [
+    "engine.js",
+    "finding:thy_nodule",
+    "item:thyroid_ok",
+    "item:thyroid_review"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "E11.9",
+   "display": "",
+   "context": "Diabetes criteria met twice: start care",
+   "from": [
+    "engine.js",
+    "item:dm_confirm"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "E78.00",
+   "display": "",
+   "context": "Discuss statin (10-year risk 10.3%)",
+   "from": [
+    "engine.js",
+    "item:ldl190",
+    "item:statin",
+    "item:statin_discuss"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "E78.01",
+   "display": "",
+   "context": "LDL 190+: high-intensity statin",
+   "from": [],
+   "status": "retired",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": "No longer emitted."
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "E78.5",
+   "display": "",
+   "context": "Diabetes: moderate-intensity statin",
+   "from": [
+    "engine.js",
+    "item:statin"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "F17.210",
+   "display": "",
+   "context": "Annual low-dose lung CT",
+   "from": [
+    "engine.js",
+    "item:ldct",
+    "item:quit"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "I25.10",
+   "display": "",
+   "context": "Coronary calcium 180: statin",
+   "from": [
+    "engine.js",
+    "item:statin",
+    "lexicon:cac_positive"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "I44.0",
+   "display": "",
+   "context": "Atrioventricular block, first degree",
+   "from": [
+    "lexicon:av_block_1"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "I48.91",
+   "display": "",
+   "context": "Atrial fibrillation on ECG",
+   "from": [
+    "engine.js",
+    "finding:af",
+    "item:afib"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "I70.0",
+   "display": "",
+   "context": "Atherosclerosis of aorta",
+   "from": [
+    "lexicon:aortic_sclerosis"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "I71.20",
+   "display": "",
+   "context": "Thoracic aortic aneurysm, without rupture, unspecified",
+   "from": [
+    "lexicon:taa"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "I71.40",
+   "display": "",
+   "context": "Aortic aneurysm 4.3 cm: surveillance ultrasound",
+   "from": [
+    "engine.js",
+    "item:aaa_surv",
+    "lexicon:aaa"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "J43.9",
+   "display": "",
+   "context": "Emphysema, unspecified",
+   "from": [
+    "lexicon:emphysema"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "K25.9",
+   "display": "",
+   "context": "",
+   "from": [
+    "engine.js"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "K29.30",
+   "display": "",
+   "context": "Chronic superficial gastritis without bleeding",
+   "from": [
+    "lexicon:gastritis_superficial"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "K29.40",
+   "display": "",
+   "context": "Chronic atrophic gastritis",
+   "from": [
+    "engine.js",
+    "finding:atrophic",
+    "item:atrophy_egd"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "K29.70",
+   "display": "",
+   "context": "Erosive gastritis",
+   "from": [
+    "engine.js",
+    "finding:erosive"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "K31.A1",
+   "display": "",
+   "context": "",
+   "from": [],
+   "status": "retired",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": "Header code (needs the 6th character). Listed from an engine.js literal; the parser emits K31.A11 to K31.A19 instead. No longer emitted."
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "K31.A11",
+   "display": "",
+   "context": "Gastric intestinal metaplasia (antrum)",
+   "from": [
+    "engine.js",
+    "finding:gim",
+    "item:gim_egd"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "K31.A12",
+   "display": "",
+   "context": "",
+   "from": [
+    "engine.js"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "K31.A15",
+   "display": "",
+   "context": "Gastric intestinal metaplasia (antrum, body)",
+   "from": [
+    "engine.js",
+    "finding:gim",
+    "item:gim_egd"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "K31.A19",
+   "display": "",
+   "context": "",
+   "from": [
+    "engine.js"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "K76.0",
+   "display": "",
+   "context": "Hepatic steatosis (mild)",
+   "from": [
+    "engine.js",
+    "finding:fatty",
+    "item:fib4_low",
+    "item:fib4_mid"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "K76.89",
+   "display": "",
+   "context": "Liver lesion, described as benign (cyst or hemangioma)",
+   "from": [
+    "engine.js"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "K76.9",
+   "display": "",
+   "context": "Liver disease, unspecified",
+   "from": [
+    "lexicon:liver_chronic"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "K80.20",
+   "display": "",
+   "context": "Calculus of gallbladder without cholecystitis without obstruction",
+   "from": [
+    "lexicon:gallstone"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "K82.4",
+   "display": "",
+   "context": "Gallbladder polyp 3 mm",
+   "from": [
+    "engine.js",
+    "finding:gb_polyp",
+    "item:gb_polyp",
+    "item:gb_polyp_small"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "K92.1",
+   "display": "",
+   "context": "",
+   "from": [
+    "engine.js"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "M41.9",
+   "display": "",
+   "context": "Scoliosis, unspecified",
+   "from": [
+    "lexicon:scoliosis"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "M81.0",
+   "display": "",
+   "context": "Discuss osteoporosis treatment",
+   "from": [
+    "engine.js",
+    "item:osteo_tx",
+    "lexicon:osteoporosis"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "M85.80",
+   "display": "",
+   "context": "Osteopenia: calculate FRAX",
+   "from": [
+    "engine.js",
+    "item:osteo_frax",
+    "lexicon:osteopenia"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "N18.31",
+   "display": "",
+   "context": "",
+   "from": [
+    "engine.js"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "N18.32",
+   "display": "",
+   "context": "",
+   "from": [
+    "engine.js"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "N18.4",
+   "display": "",
+   "context": "",
+   "from": [
+    "engine.js"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "N18.5",
+   "display": "",
+   "context": "",
+   "from": [
+    "engine.js"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "N28.1",
+   "display": "",
+   "context": "Cyst of kidney, acquired",
+   "from": [
+    "lexicon:renal_cyst"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "N63.0",
+   "display": "",
+   "context": "Follow-up breast ultrasound (BI-RADS 3, 6 months)",
+   "from": [
+    "engine.js",
+    "item:breast_us_bx",
+    "item:breast_us_fu",
+    "lexicon:breast_lump"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "R03.0",
+   "display": "",
+   "context": "Confirm hypertension with home BP",
+   "from": [
+    "engine.js",
+    "item:bp_confirm"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "R05.3",
+   "display": "",
+   "context": "",
+   "from": [
+    "engine.js"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "R13.10",
+   "display": "",
+   "context": "",
+   "from": [
+    "engine.js"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "R16.0",
+   "display": "",
+   "context": "Liver nodule 1.6 cm",
+   "from": [],
+   "status": "retired",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": "No longer emitted."
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "R17",
+   "display": "",
+   "context": "",
+   "from": [
+    "engine.js"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "R19.5",
+   "display": "",
+   "context": "Colonoscopy after positive stool test",
+   "from": [
+    "engine.js",
+    "item:colo_followon"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "R63.4",
+   "display": "",
+   "context": "",
+   "from": [
+    "engine.js"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "R73.03",
+   "display": "",
+   "context": "Prediabetes: yearly A1c",
+   "from": [
+    "engine.js",
+    "item:predm"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "R73.9",
+   "display": "",
+   "context": "",
+   "from": [
+    "engine.js"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "R76.11",
+   "display": "",
+   "context": "",
+   "from": [],
+   "status": "retired",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": "No longer emitted."
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "R76.12",
+   "display": "",
+   "context": "",
+   "from": [
+    "engine.js"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "R76.8",
+   "display": "",
+   "context": "Confirm hepatitis C with RNA test",
+   "from": [],
+   "status": "retired",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": "No longer emitted."
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "R76.89",
+   "display": "",
+   "context": "Confirm hepatitis C with RNA test",
+   "from": [
+    "engine.js",
+    "item:hcv_rna"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "R77.2",
+   "display": "",
+   "context": "AFP 11.2: repeat with liver ultrasound",
+   "from": [
+    "engine.js",
+    "item:afp_recheck"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "R80.9",
+   "display": "",
+   "context": "Kidney recheck with urine albumin",
+   "from": [
+    "engine.js",
+    "item:ckd"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "R87.610",
+   "display": "",
+   "context": "Colposcopy for an abnormal cervical result",
+   "from": [
+    "engine.js",
+    "item:cervix_abn",
+    "lexicon:ascus"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "R87.619",
+   "display": "",
+   "context": "",
+   "from": [
+    "engine.js"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "R87.810",
+   "display": "",
+   "context": "Cervical high risk human papillomavirus (HPV) DNA test positive",
+   "from": [
+    "lexicon:hpv_hr_pos"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "R91.1",
+   "display": "",
+   "context": "Lung nodule: 3-month CT (Lung-RADS 4A)",
+   "from": [
+    "engine.js",
+    "item:lung_nodule",
+    "item:lung_nodule_small",
+    "lexicon:lung_nodule"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "R91.8",
+   "display": "",
+   "context": "Other nonspecific abnormal finding of lung field",
+   "from": [
+    "engine.js",
+    "lexicon:lung_nodules_multi",
+    "lexicon:old_tb"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "R92.1",
+   "display": "",
+   "context": "Mammographic calcification found on diagnostic imaging of breast",
+   "from": [
+    "lexicon:breast_calc_benign"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "R92.30",
+   "display": "",
+   "context": "Dense breasts, unspecified",
+   "from": [
+    "engine.js",
+    "lexicon:breast_dense"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "R92.8",
+   "display": "",
+   "context": "Additional breast imaging",
+   "from": [
+    "engine.js",
+    "item:mammo_add",
+    "lexicon:birads_0"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "R93.2",
+   "display": "",
+   "context": "Liver nodule 1.6 cm",
+   "from": [
+    "engine.js",
+    "finding:liver_lesion",
+    "item:liver_lesion"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "R94.31",
+   "display": "",
+   "context": "Abnormal electrocardiogram [ECG] [EKG]",
+   "from": [
+    "lexicon:ecg_lvh"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "R94.6",
+   "display": "",
+   "context": "TSH mildly high (6.8): recheck",
+   "from": [
+    "engine.js",
+    "item:tsh_mild"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "R97.0",
+   "display": "",
+   "context": "",
+   "from": [
+    "engine.js"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "R97.20",
+   "display": "",
+   "context": "PSA 5.8: repeat and urology discussion",
+   "from": [
+    "engine.js",
+    "item:psa_high"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "R97.8",
+   "display": "",
+   "context": "",
+   "from": [
+    "engine.js"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "Z11.59",
+   "display": "",
+   "context": "One-time hepatitis C test",
+   "from": [
+    "engine.js",
+    "item:hcv_screen"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "Z11.6",
+   "display": "",
+   "context": "Ask about a stool test for liver fluke",
+   "from": [
+    "engine.js",
+    "item:fluke"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "Z11.7",
+   "display": "",
+   "context": "Latent TB blood test (IGRA)",
+   "from": [
+    "engine.js",
+    "item:igra"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "Z12.11",
+   "display": "",
+   "context": "Colorectal cancer screening",
+   "from": [
+    "engine.js",
+    "item:crc_76",
+    "item:crc_done",
+    "item:crc_due"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "Z12.31",
+   "display": "",
+   "context": "Mammogram up to date (next Sep 2027)",
+   "from": [
+    "engine.js",
+    "item:mammo_75",
+    "item:mammo_done",
+    "item:mammo_due"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "Z12.4",
+   "display": "",
+   "context": "Cervical screening up to date (next May 2029)",
+   "from": [
+    "engine.js",
+    "item:cervix_catchup",
+    "item:cervix_done",
+    "item:cervix_due",
+    "item:cervix_fu",
+    "item:cervix_stop"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "Z12.5",
+   "display": "",
+   "context": "",
+   "from": [
+    "engine.js"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "Z13.1",
+   "display": "",
+   "context": "Diabetes screening (A1c)",
+   "from": [
+    "engine.js",
+    "item:dm_screen"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "Z13.220",
+   "display": "",
+   "context": "Repeat lipid panel",
+   "from": [
+    "engine.js",
+    "item:lipid_panel"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "Z13.6",
+   "display": "",
+   "context": "One-time abdominal aortic aneurysm ultrasound",
+   "from": [
+    "engine.js",
+    "item:aaa"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "Z13.820",
+   "display": "",
+   "context": "Bone density scan",
+   "from": [
+    "engine.js",
+    "item:dxa"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "Z20.5",
+   "display": "",
+   "context": "",
+   "from": [
+    "engine.js"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "Z23",
+   "display": "",
+   "context": "Check shingles and pneumococcal vaccines",
+   "from": [
+    "engine.js",
+    "item:hbv_vaccine",
+    "item:vax_routine"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "Z80.0",
+   "display": "",
+   "context": "GIM surveillance EGD every 3 years",
+   "from": [
+    "engine.js",
+    "item:gim_egd",
+    "item:hcc_surv"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "Z80.1",
+   "display": "",
+   "context": "",
+   "from": [
+    "engine.js"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "Z80.3",
+   "display": "",
+   "context": "BRCA risk assessment for family history",
+   "from": [
+    "engine.js",
+    "item:brca",
+    "item:mammo_early"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "Z80.42",
+   "display": "",
+   "context": "",
+   "from": [
+    "engine.js"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "Z80.8",
+   "display": "",
+   "context": "",
+   "from": [
+    "engine.js"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "Z86.010",
+   "display": "",
+   "context": "Surveillance EGD after gastric adenoma resection (yearly)",
+   "from": [],
+   "status": "retired",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": "Check before approval: since FY2024 this is a header code (subdivided into Z86.0100 to Z86.0109) and it names colon polyps, but engine.js uses it for surveillance after gastric adenoma removal. No longer emitted."
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "Z86.0100",
+   "display": "",
+   "context": "Surveillance colonoscopy after polyp removal",
+   "from": [
+    "engine.js",
+    "item:crc_due"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "Z86.0101",
+   "display": "",
+   "context": "Personal history of adenomatous and serrated colon polyps",
+   "from": [
+    "lexicon:colon_adenoma"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "Z86.018",
+   "display": "",
+   "context": "Surveillance EGD after gastric adenoma resection (yearly)",
+   "from": [
+    "engine.js",
+    "item:gi_neoplasia"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "Z86.19",
+   "display": "",
+   "context": "Past hepatitis B infection (anti-HBc positive)",
+   "from": [
+    "engine.js",
+    "item:hbv_past"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "ICD-10-CM",
+   "code": "Z87.891",
+   "display": "",
+   "context": "Annual low-dose lung CT",
+   "from": [
+    "engine.js",
+    "item:ldct"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "LOINC",
+   "code": "10334-1",
+   "display": "",
+   "context": "Cancer Ag 125 [Units/volume] in Serum or Plasma",
+   "from": [
+    "lexicon:ca125"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "LOINC",
+   "code": "11524-6",
+   "display": "",
+   "context": "Electrocardiogram",
+   "from": [
+    "reader:ecg"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "LOINC",
+   "code": "13457-7",
+   "display": "",
+   "context": "LDL cholesterol",
+   "from": [],
+   "status": "retired",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": "No longer emitted."
+  },
+  {
+   "system": "LOINC",
+   "code": "13952-7",
+   "display": "",
+   "context": "Hepatitis B core antibody",
+   "from": [
+    "reader:antihbc"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "LOINC",
+   "code": "13954-3",
+   "display": "",
+   "context": "Hepatitis B e antigen",
+   "from": [
+    "reader:hbeag"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "LOINC",
+   "code": "1558-6",
+   "display": "",
+   "context": "Fasting glucose",
+   "from": [
+    "reader:fpg"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "LOINC",
+   "code": "16128-1",
+   "display": "",
+   "context": "Hepatitis C antibody",
+   "from": [
+    "reader:hcv"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "LOINC",
+   "code": "16935-9",
+   "display": "",
+   "context": "Hepatitis B surface antibody",
+   "from": [
+    "reader:antihbs"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "LOINC",
+   "code": "1742-6",
+   "display": "",
+   "context": "ALT",
+   "from": [
+    "reader:alt"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "LOINC",
+   "code": "1834-1",
+   "display": "",
+   "context": "Alpha-fetoprotein",
+   "from": [
+    "reader:afp"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "LOINC",
+   "code": "1920-8",
+   "display": "",
+   "context": "AST",
+   "from": [
+    "reader:ast"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "LOINC",
+   "code": "2039-6",
+   "display": "",
+   "context": "Carcinoembryonic antigen",
+   "from": [
+    "reader:cea"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "LOINC",
+   "code": "20454-5",
+   "display": "",
+   "context": "Urine protein (dipstick)",
+   "from": [
+    "reader:uprot"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "LOINC",
+   "code": "2085-9",
+   "display": "",
+   "context": "HDL cholesterol",
+   "from": [
+    "reader:hdl"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "LOINC",
+   "code": "2089-1",
+   "display": "",
+   "context": "LDL cholesterol",
+   "from": [
+    "reader:ldl"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "LOINC",
+   "code": "2093-3",
+   "display": "",
+   "context": "Total cholesterol",
+   "from": [
+    "reader:tc"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "LOINC",
+   "code": "2160-0",
+   "display": "",
+   "context": "Creatinine",
+   "from": [
+    "reader:cr"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "LOINC",
+   "code": "2276-4",
+   "display": "",
+   "context": "Ferritin",
+   "from": [
+    "reader:ferritin"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "LOINC",
+   "code": "2324-2",
+   "display": "",
+   "context": "GGT",
+   "from": [
+    "reader:ggt"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "LOINC",
+   "code": "24108-3",
+   "display": "",
+   "context": "CA 19-9",
+   "from": [
+    "reader:ca199"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "LOINC",
+   "code": "2571-8",
+   "display": "",
+   "context": "Triglycerides",
+   "from": [
+    "reader:tg"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "LOINC",
+   "code": "2857-1",
+   "display": "",
+   "context": "Prostate-specific antigen",
+   "from": [
+    "reader:psa"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "LOINC",
+   "code": "29463-7",
+   "display": "",
+   "context": "Body weight",
+   "from": [
+    "reader:weight"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "LOINC",
+   "code": "29771-3",
+   "display": "",
+   "context": "Fecal immunochemical test",
+   "from": [
+    "reader:fit"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "LOINC",
+   "code": "3016-3",
+   "display": "",
+   "context": "Thyroid-stimulating hormone",
+   "from": [
+    "reader:tsh"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "LOINC",
+   "code": "3084-1",
+   "display": "",
+   "context": "Uric acid",
+   "from": [
+    "reader:uric"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "LOINC",
+   "code": "39156-5",
+   "display": "",
+   "context": "Body mass index (BMI) [Ratio]",
+   "from": [
+    "lexicon:bmi"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "LOINC",
+   "code": "4548-4",
+   "display": "",
+   "context": "Hemoglobin A1c",
+   "from": [
+    "reader:a1c"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "LOINC",
+   "code": "5196-1",
+   "display": "",
+   "context": "Hepatitis B surface antigen",
+   "from": [
+    "reader:hbsag"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "LOINC",
+   "code": "62238-1",
+   "display": "",
+   "context": "eGFR",
+   "from": [],
+   "status": "retired",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": "No longer emitted."
+  },
+  {
+   "system": "LOINC",
+   "code": "6690-2",
+   "display": "",
+   "context": "White blood cell count",
+   "from": [
+    "reader:wbc"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "LOINC",
+   "code": "69405-9",
+   "display": "",
+   "context": "eGFR",
+   "from": [
+    "reader:egfr"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "LOINC",
+   "code": "718-7",
+   "display": "",
+   "context": "Hemoglobin",
+   "from": [
+    "reader:hb"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "LOINC",
+   "code": "777-3",
+   "display": "",
+   "context": "Platelet count",
+   "from": [
+    "reader:plt"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "LOINC",
+   "code": "787-2",
+   "display": "",
+   "context": "Mean corpuscular volume",
+   "from": [
+    "reader:mcv"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "LOINC",
+   "code": "8280-0",
+   "display": "",
+   "context": "Waist circumference",
+   "from": [
+    "reader:waist"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "LOINC",
+   "code": "8302-2",
+   "display": "",
+   "context": "Height",
+   "from": [
+    "reader:height"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "LOINC",
+   "code": "85354-9",
+   "display": "",
+   "context": "Blood pressure",
+   "from": [
+    "reader:bp"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  },
+  {
+   "system": "LOINC",
+   "code": "9318-7",
+   "display": "",
+   "context": "Urine albumin-to-creatinine ratio",
+   "from": [
+    "reader:uacr"
+   ],
+   "status": "pending",
+   "reviewer": null,
+   "reviewed_at": null,
+   "note": ""
+  }
+ ]
+}

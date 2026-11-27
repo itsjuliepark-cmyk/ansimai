@@ -1,0 +1,22 @@
+{
+  "name": "ansim",
+  "version": "1.3.0",
+  "private": true,
+  "description": "Ansim AI: personalized AI health coordinator for immigrants (demo, engine, report reader, care loop)",
+  "scripts": {
+    "build": "sh build.sh",
+    "serve": "python3 -m http.server 8765",
+    "test": "node test.js && node rdtest.js && node vignettes.js && node care_test.js && node fuzz2.js && node fuzz_app.js && node server/test.js && node server/api_test.js && node server/live_smoke.js",
+    "eval": "cd evals && sh build_page.sh && node run_engine.js && node inject.js --quiet && node ../server/eval40.js --quiet && node ../server/evalset_check.js",
+    "check": "npm run build && npm test && npm run eval",
+    "terms": "node server/terminology.js",
+    "serve:pilot": "node server/dev.js",
+    "smoke:live": "node server/live_smoke.js --live"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.14.0"
+  }
+}

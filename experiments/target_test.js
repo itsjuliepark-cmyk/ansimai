@@ -1,0 +1,20 @@
+const A = require('../engine.js'), Co = require('../cohort.js');
+const ms = Co.generate(A, 4000, 7);
+let t = Date.now();
+const res = ms.map(m => A.evaluate(m));
+Co.assignTruth(A, ms, res, 99);
+const obs = Co.bridgeSample(ms, res, 0.35, 7);
+const cal = Co.calibrate(A, ms, res, obs);
+const res2 = ms.map(m => A.evaluate(m, { calib: cal.calib }));
+// evaluate gains on members NOT in the Bridge sample (hold-out)
+const hold = ms.map((m, i) => !obs[i]);
+const msH = ms.filter((m, i) => hold[i]), r1 = res.filter((r, i) => hold[i]), r2 = res2.filter((r, i) => hold[i]);
+const g = Co.targeting(A, msH, r1, 'hbv', r2);
+const l = Co.targeting(A, msH, r1, 'ltbi');
+console.log('time', Date.now() - t, 'ms');
+console.log('HBV hold-out n', g.n, 'carriers', g.pos, 'AUC', JSON.stringify(g.auc));
+const at = (cv, f) => (cv[Math.round(f * g.steps)] * 100).toFixed(0) + '%';
+console.log('top 20%: ansim', at(g.curves.ansim, .2), 'tuned', at(g.curves.tuned, .2), 'oldest', at(g.curves.oldest, .2), 'random', at(g.curves.random, .2));
+console.log('LTBI n', l.n, 'pos', l.pos, 'AUC', JSON.stringify(l.auc), 'top20 ansim', (l.curves.ansim[4] * 100).toFixed(0), 'oldest', (l.curves.oldest[4] * 100).toFixed(0));
+console.log(cal.rows.slice(0, 8).map(r => `${r.key} n=${r.n} x=${r.x} p0=${(r.p0 * 100).toFixed(1)} obs=${r.obs != null ? (r.obs * 100).toFixed(1) : '-'} post=${(r.post * 100).toFixed(1)} [${(r.lo * 100).toFixed(1)}, ${(r.hi * 100).toFixed(1)}]`).join('\n'));
+console.log('fit', JSON.stringify(g.fit, (k, v) => typeof v === 'number' ? +v.toFixed(4) : v));

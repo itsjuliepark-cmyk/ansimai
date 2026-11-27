@@ -1,0 +1,28 @@
+{
+ "center": "Back Bay Hanbit Breast Imaging",
+ "exam_type": "Breast core biopsy, pathology",
+ "exam_date": "2026-11-09",
+ "result_date": "2026-11-12",
+ "origin": "us",
+ "marks_abnormal": false,
+ "summary": "Fibroadenoma, negative for atypia and malignancy. Concordant, benign. Follow-up left breast ultrasound in 6 months.",
+ "items": [
+  {
+   "key": "breast_bx",
+   "label": "Breast core biopsy, left 2:00",
+   "value": "Fibroadenoma. Negative for atypia and malignancy. Radiology-pathology correlation: concordant, benign.",
+   "value_ko": "좌측 유방 2시 방향, 유두에서 4 cm, 1.1 cm 결절: 섬유선종, 양성. 비정형 없음, 악성 없음. 영상 소견(BI-RADS 4A)과 일치.",
+   "unit": "",
+   "ref": "",
+   "flag": "",
+   "date": "",
+   "past": [],
+   "page": 1,
+   "img": 1,
+   "y": 0.55,
+   "source": "detail",
+   "confidence": 0.97
+  }
+ ],
+ "unreadable": []
+}

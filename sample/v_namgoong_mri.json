@@ -1,0 +1,28 @@
+{
+ "center": "Gwinnett Hanbit Imaging Center",
+ "exam_type": "MRI abdomen with and without contrast",
+ "exam_date": "2026-12-07",
+ "result_date": "2026-12-08",
+ "origin": "us",
+ "marks_abnormal": false,
+ "summary": "1.8 cm hemangioma, segment 6 (LI-RADS LR-1, definitely benign). No cirrhosis. No findings suspicious for hepatocellular carcinoma. Continue routine HCC surveillance.",
+ "items": [
+  {
+   "key": "liver_mri",
+   "label": "MRI abdomen (liver protocol)",
+   "value": "Segment 6 lesion 1.8 cm with peripheral nodular discontinuous enhancement and progressive fill-in: hemangioma (LI-RADS LR-1). No other focal lesion. No cirrhosis. Spleen 10.5 cm.",
+   "value_ko": "간 우엽 6분절에 1.8 cm 혈관종 (주변부 결절성 조영증강 후 점진적 채움, LI-RADS LR-1). 그 밖의 간 결절 없음. 간경변 소견 없음. 비장 크기 정상.",
+   "unit": "",
+   "ref": "",
+   "flag": "",
+   "date": "",
+   "past": [],
+   "page": 1,
+   "img": 1,
+   "y": 0.5,
+   "source": "detail",
+   "confidence": 0.96
+  }
+ ],
+ "unreadable": []
+}

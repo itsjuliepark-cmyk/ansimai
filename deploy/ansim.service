@@ -1,0 +1,24 @@
+# /etc/systemd/system/ansim.service: the pilot server (API, member page, review console, reading worker)
+[Unit]
+Description=Ansim pilot server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=ansim
+Group=ansim
+WorkingDirectory=/opt/ansim
+EnvironmentFile=/etc/ansim/ansim.env
+ExecStart=/usr/bin/node server/main.js serve
+Restart=always
+RestartSec=5
+# hardening: the app can write only its data folder
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ReadWritePaths=/var/lib/ansim /var/backups/ansim
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target
